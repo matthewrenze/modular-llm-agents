@@ -1,0 +1,298 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 11
+  max_steps: 20
+  max_items: 10
+  max_score: 5
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. On the table you can make out a cookbook. Look out! It's
+      a- oh, never mind, it's just a counter. The counter is vast. On the counter
+      you make out a tomato and a knife. You hear a noise behind you and spin around,
+      but you can't see anything other than a stove. I guess it's true what they say,
+      if you're looking for a stove, go to TextWorld. The stove is conventional. But
+      oh no! there's nothing on this piece of trash.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the required meal, I first need to learn the recipe from the
+      cookbook in the kitchen, so I should examine it.
+    action: 'examine cookbook
+
+      Thought: To cook the required meal, I first need to learn the recipe from the
+      cookbook in the kitchen, so I should examine it.
+
+      Action: examine cookbook'
+- step_id: 2
+  env_state:
+    feedback: You can't see any such thing.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. On the table you can make out a cookbook. Look out! It's
+      a- oh, never mind, it's just a counter. The counter is vast. On the counter
+      you make out a tomato and a knife. You hear a noise behind you and spin around,
+      but you can't see anything other than a stove. I guess it's true what they say,
+      if you're looking for a stove, go to TextWorld. The stove is conventional. But
+      oh no! there's nothing on this piece of trash.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The cookbook is on the table, so I should refer to it with its supporter
+      and examine it there to learn the recipe.
+    action: examine cookbook on table
+- step_id: 3
+  env_state:
+    feedback: I only understood you as far as wanting to examine the cookbook.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. On the table you can make out a cookbook. Look out! It's
+      a- oh, never mind, it's just a counter. The counter is vast. On the counter
+      you make out a tomato and a knife. You hear a noise behind you and spin around,
+      but you can't see anything other than a stove. I guess it's true what they say,
+      if you're looking for a stove, go to TextWorld. The stove is conventional. But
+      oh no! there's nothing on this piece of trash.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Examining the cookbook directly isn't working; taking it from the table
+      first should let me inspect it properly for the recipe.
+    action: take cookbook from table
+- step_id: 4
+  env_state:
+    feedback: You take the cookbook from the table.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. On the counter you make out
+      a tomato and a knife. You hear a noise behind you and spin around, but you can't
+      see anything other than a stove. I guess it's true what they say, if you're
+      looking for a stove, go to TextWorld. The stove is conventional. But oh no!
+      there's nothing on this piece of trash.
+    inventory: 'You are carrying: a cookbook.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that the cookbook is in my inventory, examining it should reveal
+      the recipe I need to follow.
+    action: examine cookbook
+- step_id: 5
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: tomato Directions: slice
+      the tomato roast the tomato prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. On the counter you make out
+      a tomato and a knife. You hear a noise behind you and spin around, but you can't
+      see anything other than a stove. I guess it's true what they say, if you're
+      looking for a stove, go to TextWorld. The stove is conventional. But oh no!
+      there's nothing on this piece of trash.
+    inventory: 'You are carrying: a cookbook.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires slicing and roasting the tomato, so I should first
+      take the knife from the counter to cut it.
+    action: take knife from counter
+- step_id: 6
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. On the counter you make out
+      a tomato. You hear a noise behind you and spin around, but you can't see anything
+      other than a stove. I guess it's true what they say, if you're looking for a
+      stove, go to TextWorld. The stove is conventional. But oh no! there's nothing
+      on this piece of trash.
+    inventory: 'You are carrying: a knife and a cookbook.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next I need the ingredient itself, so I should take the tomato from the
+      counter before slicing it.
+    action: take tomato from counter
+- step_id: 7
+  env_state:
+    feedback: You take the tomato from the counter. Your score has just gone up by
+      one point.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. But there isn't a thing on it.
+      You hear a noise behind you and spin around, but you can't see anything other
+      than a stove. I guess it's true what they say, if you're looking for a stove,
+      go to TextWorld. The stove is conventional. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a tomato, a knife and a cookbook.'
+    items: 3
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have the tomato and knife, so I should slice the tomato as the recipe
+      directs.
+    action: slice tomato with knife
+- step_id: 8
+  env_state:
+    feedback: You slice the tomato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. But there isn't a thing on it.
+      You hear a noise behind you and spin around, but you can't see anything other
+      than a stove. I guess it's true what they say, if you're looking for a stove,
+      go to TextWorld. The stove is conventional. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a sliced tomato, a knife and a cookbook.'
+    items: 3
+    score: 2
+    reward: 0.4
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe now says to roast the tomato, and the oven is the appropriate
+      tool for roasting.
+    action: cook sliced tomato with oven
+- step_id: 9
+  env_state:
+    feedback: You roasted the tomato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. But there isn't a thing on it.
+      You hear a noise behind you and spin around, but you can't see anything other
+      than a stove. I guess it's true what they say, if you're looking for a stove,
+      go to TextWorld. The stove is conventional. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a sliced roasted tomato, a knife and a cookbook.'
+    items: 3
+    score: 3
+    reward: 0.6
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The ingredient has been prepared according to the recipe, so I should
+      now combine it into the final dish.
+    action: prepare meal
+- step_id: 10
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. But there isn't a thing on it.
+      You hear a noise behind you and spin around, but you can't see anything other
+      than a stove. I guess it's true what they say, if you're looking for a stove,
+      go to TextWorld. The stove is conventional. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a meal, a knife and a cookbook.'
+    items: 3
+    score: 4
+    reward: 0.8
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared, and to finish the task I should eat it and enjoy
+      it.
+    action: eat meal
+- step_id: 11
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 5 out of a possible 5, in 9 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. You begin to take stock of what's here.
+      You can see a closed fridge here. As if things weren't amazing enough already,
+      you can even see an oven. Look out! It's a- oh, never mind, it's just a table.
+      The table is massive. But there isn't a thing on it. Look out! It's a- oh, never
+      mind, it's just a counter. The counter is vast. But there isn't a thing on it.
+      You hear a noise behind you and spin around, but you can't see anything other
+      than a stove. I guess it's true what they say, if you're looking for a stove,
+      go to TextWorld. The stove is conventional. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a knife and a cookbook.'
+    items: 2
+    score: 5
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete with full score, so I should quit the game.
+    action: quit

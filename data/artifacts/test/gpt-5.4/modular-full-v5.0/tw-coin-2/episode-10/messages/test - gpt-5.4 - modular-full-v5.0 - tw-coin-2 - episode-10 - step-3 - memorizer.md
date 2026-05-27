@@ -1,0 +1,27 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First of all, venture north. Once you manage that, make an attempt to move north. And then, make an attempt to go west. Following that, make an attempt to head west. After that, make an effort to go to the south. With that done, make an attempt to go to the west. With that accomplished, attempt to go west. And then, move west. If you can succeed at that, make an attempt to venture north. After that, retrieve the coin from the floor of the cookhouse. And once you've done that, you win!
+
+History:
+  Step 1: start → location = closet
+  Step 2: go north → location = lounge
+
+Memories:
+  closet: rooms = {north = lounge, west = ?}
+  lounge: rooms = {north = ?, south = closet, west = ?}
+
+Step: 3 of 20
+Environment:
+  Feedback: You arrive in a cellar. A typical one. You need an unblocked exit? You should try going east. You need an unguarded exit? You should try going south. You need an unguarded exit? You should try going west.
+  Location: Cellar
+  Description: You arrive in a cellar. A typical one. You need an unblocked exit? You should try going east. You need an unguarded exit? You should try going south. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+lounge: rooms = {north = cellar, south = closet, west = ?}
+cellar: rooms = {east = lounge, south = ?, west = ?}
+

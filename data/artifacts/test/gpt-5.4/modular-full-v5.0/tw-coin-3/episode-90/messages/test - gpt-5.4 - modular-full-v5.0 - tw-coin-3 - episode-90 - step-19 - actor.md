@@ -1,0 +1,164 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, try to venture east. With that over with, attempt to move east. After that, go north. And then, try to take a trip west. After that, go to the north. That done, travel west. Next, attempt to venture west. After that, make an effort to go to the south. And then, try to venture west. That done, go north. With that accomplished, attempt to travel west. Then, go to the north. Then, go north. Then, move east. Once you get around to doing that, attempt to go east. Then, take a trip north. Then, go north. Then, make an effort to head west. Next, make an effort to venture south. Okay, and then, venture east. That done, take a trip east. And then, go south. Next, travel west. And then, go south. And then, go to the west. With that done, head north. That done, attempt to go west. Okay, and then, venture south. And then, venture east. Next, attempt to head south. After that, go east. After that, head south. With that over with, make an effort to travel east. After that, make an attempt to go to the south. Next, move west. Okay, and then, venture north. Once you get around to doing that, venture west. Okay, and then, go north. Next, travel north. That done, make an effort to take a trip east. If you can get through with that, head east. After that, try to take a trip north. If you can finish that, make an effort to head west. Next, make an attempt to take a trip south. With that over with, go south. Then, make an effort to go to the west. That done, attempt to head north. And then, attempt to head north. Next, move north. And then, make an attempt to go north. With that accomplished, go north. Then, make an attempt to go to the north. Then, head north. Then, attempt to head north. And then, make an attempt to head west. Once you get through with that, move west. After that, attempt to go north. With that accomplished, attempt to head north. With that done, venture north. With that over with, attempt to head west. After that, make an attempt to head south. And then, go to the south. With that accomplished, venture east. Then, take a trip south. And then, take a trip west. And then, go west. After that, try to go south. With that done, make an effort to head east. With that done, attempt to move east. Following that, move south. After that, make an effort to travel west. After that, attempt to go south. With that accomplished, attempt to take a trip east. And then, go east. With that done, make an attempt to go to the east. With that done, make an effort to move north. And then, try to take a trip west. After that, try to take a trip south. With that done, take a trip west. And then, go north. After that, attempt to go to the east. After that, try to go north. Next, move west. With that accomplished, make an effort to take a trip west. With that done, try to take a trip north. After that, go east. After that, make an effort to travel north. Then, make an effort to move north. Okay, and then, make an effort to go east. If you can do that, pick up the coin from the floor of the roomy vault. Alright, thanks!
+
+History:
+  Step 1: start → location = workshop
+  Step 2: go east → location = pantry
+  Step 3: go east → location = unreasonably hot canteen
+  Step 4: go north → location = messy basement
+  Step 5: go west → location = spotless steam room
+  Step 6: go north → location = steamy dish-pit
+  Step 7: go west → location = spacious basement
+  Step 8: go west → location = luxurious steam room
+  Step 9: go south → location = hot canteen
+  Step 10: go west → location = cramped laundromat
+  Step 11: go north → location = recreation zone
+  Step 12: go west → location = salon
+  Step 13: go north → location = canteen
+  Step 14: go north → location = attic
+  Step 15: go east → location = gloomy closet
+  Step 16: go east → location = silent studio
+  Step 17: go north → location = parlor
+
+Step: 18 of 100
+Environment:
+  Feedback: You're not going to believe this, but you've just entered a sweaty cookery. You need an unblocked exit? You should try going east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded. You need an unguarded exit? You should try going west.
+  Location: Sweaty Cookery
+  Description: You're not going to believe this, but you've just entered a sweaty cookery. You need an unblocked exit? You should try going east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: We are following a fixed movement script; after completing the second north we are now in the sweaty cookery, and the next planned move is west. The room description confirms a west exit, so continue west to stay on route toward the roomy vault.
+  Action: go west
+
+Step: 19 of 100
+Environment:
+  Feedback: You arrive in a bedchamber. A relaxing kind of place. You try to gain information on your surroundings by using a technique you call "looking." You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unblocked. There is an exit to the south. Don't worry, it is unguarded. There is an unguarded exit to the west.
+  Location: Relaxing Bedchamber
+  Description: You arrive in a bedchamber. A relaxing kind of place. You try to gain information on your surroundings by using a technique you call "looking." You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unblocked. There is an exit to the south. Don't worry, it is unguarded. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  workshop: rooms = {east = pantry, south = ?, west = ?}
+  pantry: rooms = {east = unreasonably hot canteen, north = ?, south = ?, west = workshop}
+  unreasonably hot canteen: rooms = {east = ?, north = messy basement, south = ?, west = pantry}
+  messy basement: rooms = {east = ?, north = spotless steam room, south = ?, west = unreasonably hot canteen}
+  spotless steam room: rooms = {east = steamy dish-pit, north = ?, south = ?, west = messy basement}
+  steamy dish-pit: rooms = {east = ?, north = spacious basement, south = ?, west = spotless steam room}
+  spacious basement: rooms = {east = luxurious steam room, north = ?, south = steamy dish-pit, west = ?}
+  luxurious steam room: rooms = {east = ?, north = hot canteen, south = ?, west = spacious basement}
+  hot canteen: rooms = {east = ?, north = ?, south = luxurious steam room, west = cramped laundromat}
+  cramped laundromat: rooms = {east = recreation zone, north = ?, south = ?, west = hot canteen}
+  recreation zone: rooms = {east = salon, north = ?, south = cramped laundromat, west = ?}
+  salon: rooms = {east = canteen, north = ?, south = ?, west = recreation zone}
+  canteen: rooms = {east = ?, north = attic, south = ?, west = salon}
+  attic: rooms = {east = gloomy closet, north = ?, south = canteen, west = silent studio}
+  gloomy closet: rooms = {east = ?, north = ?, south = ?, west = attic}
+  silent studio: rooms = {east = attic, north = parlor, south = ?, west = ?}
+  parlor: rooms = {east = ?, north = ?, south = silent studio, west = sweaty cookery}
+  sweaty cookery: rooms = {east = relaxing bedchamber, north = ?, south = ?, west = parlor}
+  relaxing bedchamber: rooms = {east = ?, north = ?, south = ?, west = sweaty cookery}
+
+Plan:
+  - [ ] Follow the route to the roomy vault
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go west
+    - [x] Go west
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go north
+    - [x] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+  - [ ] Take the coin in the roomy vault
+    - [ ] Take the coin
+
+
+
+--- assistant ---
+go south
+

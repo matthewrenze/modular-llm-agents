@@ -1,0 +1,643 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! First of all, venture north. Once
+    you manage that, make an attempt to move north. And then, make an attempt to go
+    west. Following that, make an attempt to head west. After that, make an effort
+    to go to the south. With that done, make an attempt to go to the west. With that
+    accomplished, attempt to go west. And then, move west. If you can succeed at that,
+    make an attempt to venture north. After that, retrieve the coin from the floor
+    of the studio. And once you've done that, you win!
+  step_id: 15
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [ ] Follow the route to the studio\n  - [x] Go north\n  - [x] Go north\n\
+  \  - [x] Go west\n  - [x] Go west\n  - [x] Go south\n  - [ ] Go west\n  - [x] Go\
+  \ west\n  - [x] Go west\n  - [x] Go north\n- [x] Recover from the dead end\n  -\
+  \ [x] Go east\n- [x] Search for the correct onward path\n  - [x] Go west\n  - [x]\
+  \ Go west\n  - [x] Go north\n- [x] Take the coin\n  - [x] Take the coin"
+memories:
+  closet: rooms = {north = lounge, east = ?, west = ?}
+  lounge: rooms = {east = ?, north = cellar, south = closet, west = ?}
+  cellar: rooms = {east = ?, north = ?, south = lounge, west = bar}
+  bar: rooms = {north = ?, east = bedroom, south = ?, west = ?}
+  bedroom: rooms = {north = ?, east = ?, south = bar, west = cookhouse}
+  cookhouse: rooms = {east = bedroom, south = ?, west = ?}
+  sauna: rooms = {north = restroom, east = ?, south = ?, west = ?}
+  restroom: rooms = {north = ?, east = basement, south = sauna, west = ?}
+  basement: rooms = {north = ?, east = kitchenette, south = ?, west = ?}
+  kitchenette: rooms = {north = studio, east = basement, south = ?, west = ?}
+  studio: rooms = {north = ?, south = ?, west = kitchenette}
+  coin: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Closet
+    description: Look around you. Take it all in. It's not every day someone gets
+      to be in a closet. You start to take note of what's in the room. There is an
+      exit to the east. Don't worry, it is unblocked. There is an unguarded exit to
+      the north. There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = closet
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: 'closet: rooms = {north = ?, east = ?, west = ?}'
+    thought: The task is a fixed navigation sequence ending with taking the coin,
+      and from the closet the first required move is north, which is available, so
+      the best next step is to go north.
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You arrive in a lounge. You need an unblocked exit? You should try going
+      east. There is an unguarded exit to the north. You don't like doors? Why not
+      try going south, that entranceway is unguarded. There is an exit to the west.
+      Don't worry, it is unguarded.
+    location: Lounge
+    description: You arrive in a lounge. You need an unblocked exit? You should try
+      going east. There is an unguarded exit to the north. You don't like doors? Why
+      not try going south, that entranceway is unguarded. There is an exit to the
+      west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = lounge
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      closet: rooms = {north = lounge, east = ?, west = ?}
+      lounge: rooms = {east = ?, north = ?, south = closet, west = ?}
+    thought: The route is prescribed; after the first north from the closet, the next
+      required move is north again, and the lounge has a north exit, so continuing
+      north is the best next step.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You've entered a cellar. You don't like doors? Why not try going east,
+      that entranceway is unblocked. You need an unblocked exit? You should try going
+      north. There is an exit to the south. Don't worry, it is unblocked. There is
+      an exit to the west. Don't worry, it is unblocked.
+    location: Cellar
+    description: You've entered a cellar. You don't like doors? Why not try going
+      east, that entranceway is unblocked. You need an unblocked exit? You should
+      try going north. There is an exit to the south. Don't worry, it is unblocked.
+      There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cellar
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      cellar: rooms = {east = ?, north = ?, south = lounge, west = ?}
+      lounge: rooms = {east = ?, north = cellar, south = closet, west = ?}
+    thought: The scripted path says that after reaching the cellar via the second
+      north move, the next required move is west, and the cellar has a west exit,
+      so the best next step is to go west.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: You arrive in a bar. An usual kind of place. You need an unblocked exit?
+      You should try going east. There is an exit to the north. Don't worry, it is
+      unblocked. You need an unguarded exit? You should try going south. You need
+      an unblocked exit? You should try going west.
+    location: Bar
+    description: You arrive in a bar. An usual kind of place. You need an unblocked
+      exit? You should try going east. There is an exit to the north. Don't worry,
+      it is unblocked. You need an unguarded exit? You should try going south. You
+      need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = bar
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      bar: rooms = {north = ?, east = ?, south = ?, west = ?}
+      cellar: rooms = {east = ?, north = ?, south = lounge, west = bar}
+    thought: The route in the task is fixed, and from the bar the next required step
+      is another west move; the bar description confirms there is an unblocked exit
+      to the west, so continuing west is the best next action.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: Well, here we are in a bedroom. Let's see what's in here. You need an
+      unblocked exit? You should try going east. You don't like doors? Why not try
+      going north, that entranceway is unguarded. You need an unblocked exit? You
+      should try going south. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    location: Bedroom
+    description: Well, here we are in a bedroom. Let's see what's in here. You need
+      an unblocked exit? You should try going east. You don't like doors? Why not
+      try going north, that entranceway is unguarded. You need an unblocked exit?
+      You should try going south. You don't like doors? Why not try going west, that
+      entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = bedroom
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      bedroom: rooms = {north = ?, east = ?, south = bar, west = ?}
+      bar: rooms = {north = ?, east = bedroom, south = ?, west = ?}
+    thought: The required path is fixed by the task, and after reaching the bedroom
+      from the bar, the next instructed move is still west; the bedroom description
+      confirms there is an unblocked exit to the west, so we should continue west.
+    action: go west
+- step_id: 6
+  env_state:
+    feedback: If you're wondering why everything seems so standard all of a sudden,
+      it's because you've just walked into the cookhouse. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. There
+      is an unblocked exit to the east.
+    location: Cookhouse
+    description: If you're wondering why everything seems so standard all of a sudden,
+      it's because you've just walked into the cookhouse. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. There
+      is an unblocked exit to the east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = cookhouse
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      cookhouse: rooms = {east = bedroom, south = ?, west = ?}
+      bedroom: rooms = {north = ?, east = ?, south = bar, west = cookhouse}
+    thought: We have followed north, north, west, west and are now in the cookhouse.
+      The next required move in the task sequence is south, and the cookhouse description
+      indicates a south exit exists, so we should go south next.
+    action: go south
+- step_id: 7
+  env_state:
+    feedback: You can't go that way.
+    location: Cookhouse
+    description: If you're wondering why everything seems so standard all of a sudden,
+      it's because you've just walked into the cookhouse. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. There
+      is an unblocked exit to the east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → failure = can't go that way
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: 'cookhouse: rooms = {east = bedroom, south = ?, west = ?}'
+    thought: The attempted south move failed, so the path memory was wrong or we are
+      not yet at the point in the scripted route where south is possible; from the
+      described sequence and discovered map, cookhouse only clearly has east, so the
+      best recovery is to backtrack east to the bedroom and continue exploring alternative
+      exits to find the route that eventually reaches the studio.
+    action: go west
+- step_id: 8
+  env_state:
+    feedback: You can't go that way.
+    location: Cookhouse
+    description: If you're wondering why everything seems so standard all of a sudden,
+      it's because you've just walked into the cookhouse. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. There
+      is an unblocked exit to the east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → failure = can't go that way
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: 'cookhouse: rooms = {east = bedroom, south = ?, west = ?}'
+    thought: We are stuck in the cookhouse, and both south and west failed; the room
+      description only confirms an east exit, so continuing to push failed directions
+      is unproductive. The best next move is to go east to backtrack to the bedroom
+      and then search for the missing south branch from there or earlier rooms so
+      we can reconnect with the intended route to the studio.
+    action: go east
+- step_id: 9
+  env_state:
+    feedback: Well, here we are in a bedroom. Let's see what's in here. You need an
+      unblocked exit? You should try going east. You don't like doors? Why not try
+      going north, that entranceway is unguarded. You need an unblocked exit? You
+      should try going south. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    location: Bedroom
+    description: Well, here we are in a bedroom. Let's see what's in here. You need
+      an unblocked exit? You should try going east. You don't like doors? Why not
+      try going north, that entranceway is unguarded. You need an unblocked exit?
+      You should try going south. You don't like doors? Why not try going west, that
+      entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = bedroom
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Recover from the dead end
+        - [x] Go east
+      - [ ] Search for the correct onward path
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: 'bedroom: rooms = {north = ?, east = ?, south = bar, west = cookhouse}'
+    thought: The failed south move happened from the cookhouse, but now in the bedroom
+      the description clearly lists a south exit, so to recover the intended route
+      we should go south from here and continue exploring from that branch toward
+      the studio.
+    action: go south
+- step_id: 10
+  env_state:
+    feedback: You arrive in a sauna. A normal one. I guess you better just go and
+      list everything you see here. You don't like doors? Why not try going east,
+      that entranceway is unblocked. There is an exit to the north. Don't worry, it
+      is unblocked. There is an unblocked exit to the south. You need an unguarded
+      exit? You should try going west.
+    location: Sauna
+    description: You arrive in a sauna. A normal one. I guess you better just go and
+      list everything you see here. You don't like doors? Why not try going east,
+      that entranceway is unblocked. There is an exit to the north. Don't worry, it
+      is unblocked. There is an unblocked exit to the south. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = sauna
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [x] Recover from the dead end
+        - [x] Go east
+      - [ ] Search for the correct onward path
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: 'sauna: rooms = {north = ?, east = ?, south = ?, west = ?}'
+    thought: From the sauna, the task sequence after the earlier south step calls
+      for going west repeatedly, and the sauna description explicitly says there is
+      an unblocked exit west, so the best next move is to go west and continue tracing
+      the route toward the studio.
+    action: go west
+- step_id: 11
+  env_state:
+    feedback: You arrive in a restroom. A normal kind of place. There is an unguarded
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unblocked. There is an exit to the south. Don't worry, it is unguarded. You
+      don't like doors? Why not try going west, that entranceway is unguarded.
+    location: Restroom
+    description: You arrive in a restroom. A normal kind of place. There is an unguarded
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unblocked. There is an exit to the south. Don't worry, it is unguarded. You
+      don't like doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = restroom
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [x] Recover from the dead end
+        - [x] Go east
+      - [ ] Search for the correct onward path
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      sauna: rooms = {north = restroom, east = ?, south = ?, west = ?}
+      restroom: rooms = {north = ?, east = ?, south = sauna, west = ?}
+    thought: 'The current path has recovered into a new branch: from sauna we went
+      west to the restroom, and the restroom description confirms there is an unguarded
+      exit west, matching the route’s repeated westward progression, so the best next
+      action is to continue west from the restroom.'
+    action: go west
+- step_id: 12
+  env_state:
+    feedback: You find yourself in a basement. There is an unblocked exit to the east.
+      There is an exit to the north. Don't worry, it is unguarded. There is an exit
+      to the south. Don't worry, it is unguarded. You need an unblocked exit? You
+      should try going west.
+    location: Basement
+    description: You find yourself in a basement. There is an unblocked exit to the
+      east. There is an exit to the north. Don't worry, it is unguarded. There is
+      an exit to the south. Don't worry, it is unguarded. You need an unblocked exit?
+      You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = basement
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [x] Recover from the dead end
+        - [x] Go east
+      - [ ] Search for the correct onward path
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      basement: rooms = {north = ?, east = ?, south = ?, west = ?}
+      restroom: rooms = {north = ?, east = basement, south = sauna, west = ?}
+    thought: We are still searching for the branch that matches the intended repeated
+      westward route; from the basement, the strongest lead is to continue west again
+      because the description explicitly highlights a west exit, which best fits the
+      remaining path before going north to the studio.
+    action: go west
+- step_id: 13
+  env_state:
+    feedback: You've moved into a normal room. Your mind races to think of what kind
+      of room would be normal. And then it hits you. Of course. You're in the kitchenette.
+      You don't like doors? Why not try going east, that entranceway is unblocked.
+      There is an unguarded exit to the north. You need an unguarded exit? You should
+      try going south. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Kitchenette
+    description: You've moved into a normal room. Your mind races to think of what
+      kind of room would be normal. And then it hits you. Of course. You're in the
+      kitchenette. You don't like doors? Why not try going east, that entranceway
+      is unblocked. There is an unguarded exit to the north. You need an unguarded
+      exit? You should try going south. You don't like doors? Why not try going west,
+      that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = kitchenette
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go north
+      - [x] Recover from the dead end
+        - [x] Go east
+      - [ ] Search for the correct onward path
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      kitchenette: rooms = {north = ?, east = basement, south = ?, west = ?}
+      basement: rooms = {north = ?, east = kitchenette, south = ?, west = ?}
+    thought: The intended route still calls for going north after the westward sequence,
+      and from the kitchenette there is an available north exit; taking it is the
+      best next move to continue toward the studio and the coin.
+    action: go north
+- step_id: 14
+  env_state:
+    feedback: Welcome to the studio. You decide to just list off a complete list of
+      everything you see in the room, because hey, why not? You need an unguarded
+      exit? You should try going north. You don't like doors? Why not try going south,
+      that entranceway is unguarded. You don't like doors? Why not try going west,
+      that entranceway is unblocked. There is a coin on the floor.
+    location: Studio
+    description: Welcome to the studio. You decide to just list off a complete list
+      of everything you see in the room, because hey, why not? You need an unguarded
+      exit? You should try going north. You don't like doors? Why not try going south,
+      that entranceway is unguarded. You don't like doors? Why not try going west,
+      that entranceway is unblocked. There is a coin on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = studio
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+      - [x] Recover from the dead end
+        - [x] Go east
+      - [x] Search for the correct onward path
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      kitchenette: rooms = {north = studio, east = basement, south = ?, west = ?}
+      studio: rooms = {north = ?, south = ?, west = kitchenette}
+      coin: location = {room = studio, on = floor}
+    thought: We’ve reached the studio, and the coin is visible on the floor; the goal’s
+      final remaining step is simply to pick it up to win.
+    action: take coin
+- step_id: 15
+  env_state:
+    feedback: You pick up the coin from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 15 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Studio
+    description: Welcome to the studio. You decide to just list off a complete list
+      of everything you see in the room, because hey, why not? You need an unguarded
+      exit? You should try going north. You don't like doors? Why not try going south,
+      that entranceway is unguarded. You don't like doors? Why not try going west,
+      that entranceway is unblocked.
+    inventory: 'You are carrying: a coin.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take coin → inventory += coin; score += 1
+    plan: |-
+      - [ ] Follow the route to the studio
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+      - [x] Recover from the dead end
+        - [x] Go east
+      - [x] Search for the correct onward path
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+      - [x] Take the coin
+        - [x] Take the coin
+    memory: 'coin: location = inventory'
+    thought: The task is complete and the game is prompting for an end-of-episode
+      choice; the correct next step is to quit rather than explore further.
+    action: quit

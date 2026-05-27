@@ -1,0 +1,118 @@
+--- user ---
+Task: Welcome to another profound episode of TextWorld! Here is how to play! First off, if it's not too much trouble, I need you to make an effort to venture south. Next, go east. With that over with, make an attempt to travel south. With that accomplished, make an effort to venture west. Then, make an attempt to move south. Then, make an attempt to venture south. With that accomplished, make an attempt to go to the west. And then, move north. After that, take a trip north. Okay, and then, move west. With that over with, head north. If you can succeed at that, make an effort to head west. Then, make an effort to move north. Then, make an attempt to head east. Then, head east. After that, attempt to take a trip south. After that, make an attempt to venture west. And then, head north. After that, make an effort to move east. If you can get through with that, go to the north. And then, move west. And then, attempt to go to the north. After that, venture east. After that, go to the north. And then, attempt to take a trip west. With that over with, try to take a trip west. And then, make an effort to head south. With that done, go to the east. Following that, try to move east. That done, make an attempt to go to the east. Then, take a trip east. Then, go to the east. That done, try to move north. Then, make an attempt to go west. Following that, make an attempt to head south. With that over with, attempt to go east. After that, go east. If you can succeed at that, move east. And then, try to go to the east. With that done, head east. With that over with, travel north. Then, try to move east. And then, go east. With that done, make an effort to travel south. Then, move south. Okay, and then, try to go east. That done, make an attempt to go to the east. And then, head south. If you can finish that, travel east. With that over with, go to the south. With that over with, take a trip south. Then, try to head east. With that accomplished, make an effort to move south. And then, travel south. And then, move east. If you can get through with that, make an effort to move north. Then, take a trip north. After that, attempt to go west. Then, travel south. Then, venture east. Then, take a trip east. Then, go south. Once you manage that, move east. With that done, venture south. And then, make an attempt to go west. Then, travel north. With that accomplished, go to the west. Following that, go to the west. With that accomplished, make an attempt to move south. And then, pick-up the coin from the floor of the fun bar. Got that? Good!
+
+History:
+  Step 1: start → location = cookery
+  Step 2: go south → location = study
+  Step 3: go east → location = studio
+  Step 4: go south → location = hot kitchen
+
+Step: 5 of 100
+Environment:
+  Feedback: You're now in a steamy steam room. There is an exit to the east. Don't worry, it is unguarded. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Steamy Steam Room
+  Description: You're now in a steamy steam room. There is an exit to the east. Don't worry, it is unguarded. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: We should continue following the exact scripted route; from the steamy steam room the next required move is south, and the room description confirms an unguarded exit south, so proceeding south is the best next step.
+  Action: go south
+
+Step: 6 of 100
+Environment:
+  Feedback: You arrive in a kitchen. A steamy one. You begin to take stock of what's here. You need an unblocked exit? You should try going north. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Location: Steamy Kitchen
+  Description: You arrive in a kitchen. A steamy one. You begin to take stock of what's here. You need an unblocked exit? You should try going north. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  cookery: rooms = {south = study, west = ?}
+  study: rooms = {north = ?, east = studio, south = ?, west = cookery}
+  studio: rooms = {north = ?, south = hot kitchen, west = study}
+  hot kitchen: rooms = {north = ?, south = steamy steam room, west = studio}
+  steamy steam room: rooms = {east = steamy kitchen, south = ?, west = hot kitchen}
+  steamy kitchen: rooms = {north = ?, south = ?, west = steamy steam room}
+
+Plan:
+  - [ ] Follow the route to the fun bar
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+  - [ ] Take the coin in the fun bar
+    - [ ] Take the coin
+
+
+
+--- assistant ---
+go south
+

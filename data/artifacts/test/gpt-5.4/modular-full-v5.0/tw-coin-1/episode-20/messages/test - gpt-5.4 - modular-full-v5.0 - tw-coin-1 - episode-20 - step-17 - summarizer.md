@@ -1,0 +1,41 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First step, try to go to the west. With that accomplished, make an effort to venture south. Then, head east. Then, move south. And then, go south. And then, move south. Okay, and then, make an attempt to go to the east. And then, make an effort to take a trip east. And then, make an attempt to venture south. That done, attempt to head west. Once you get around to doing that, move north. With that over with, move north. After that, attempt to travel east. Then, move east. And then, venture north. And then, attempt to move west. Once you do that, make an attempt to head north. With that accomplished, try to venture east. Then, move east. Then, pick-up the coin from the floor of the pantry. And once you've done that, you win!
+
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = garage
+  Step 4: go east → location = closet
+  Step 5: go south → location = bathroom
+  Step 6: go south → location = basement
+  Step 7: go south → location = canteen
+  Step 8: go east → location = kitchenette
+  Step 9: go east → location = vault
+  Step 10: go south → location = workshop
+  Step 11: go west → location = cubicle
+  Step 12: go north → location = steam room
+  Step 13: go north → location = cellar
+  Step 14: go east → location = attic
+  Step 15: go east → location = shower
+  Step 16: go north → location = studio
+
+Step: 16 of 30
+Agent:
+  Thought: We are one step ahead of the written plan due to the prior move north succeeding into the studio; from the original route after north the next required move is west, and the studio description confirms a west exit, so the best next action is to go west.
+  Action: go west
+
+Step: 17 of 30
+Environment:
+  Feedback: Look at you, bigshot, walking into an office like it isn't some huge deal. You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unguarded.
+  Location: Office
+  Description: Look at you, bigshot, walking into an office like it isn't some huge deal. You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go west → location = office
+

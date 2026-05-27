@@ -1,0 +1,26 @@
+--- user ---
+Task: Who's got a virtual machine and is about to play through an exciting round of TextWorld? You do! First off, take a trip east. And then, attempt to take a trip east. With that over with, lift the pillow from the floor of the lounge. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = kitchenette
+
+Step: 1 of 20
+Agent:
+  Thought: The goal explicitly says first go east, then go east again, and only after that take the pillow in the lounge; from the kitchenette there is an east exit available, so the best next step is to follow the required sequence by moving east once.
+  Action: go east
+
+Step: 2 of 20
+Environment:
+  Feedback: Welcome to the parlor. You begin to take stock of what's here. You can make out an opened safe close by. The safe is empty, what a horrible day! You hear a noise behind you and spin around, but you can't see anything other than a mantle. The mantle is normal. However, the mantle, like an empty mantle, has nothing on it. There is an unblocked exit to the east. You don't like doors? Why not try going north, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Parlor
+  Description: Welcome to the parlor. You begin to take stock of what's here. You can make out an opened safe close by. The safe is empty, what a horrible day! You hear a noise behind you and spin around, but you can't see anything other than a mantle. The mantle is normal. However, the mantle, like an empty mantle, has nothing on it. There is an unblocked exit to the east. You don't like doors? Why not try going north, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go east → location = parlor
+

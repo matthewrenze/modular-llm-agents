@@ -1,0 +1,30 @@
+--- user ---
+Task: Get ready to pick stuff up and put it in places, because you've just entered TextWorld! Here is how to play! First of all, ensure that the chest drawer within the bedroom is open. After that, take the old key from the chest drawer. Having picked up the old key, look and see that the wooden door within the bedroom is unlocked with the old key. After that, ensure that the wooden door inside the bedroom is open. Then, try to head east. After that, make sure that the refrigerator is open. Having pulled open the refrigerator, pick up the half of a bag of chips from the refrigerator. Then, rest the half of a bag of chips on the stove. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = bedroom
+  Step 2: open chest drawer → chest drawer = open; score += 1
+  Step 3: take old key from chest drawer → inventory += old key; score += 1
+  Step 4: unlock wooden door with old key → wooden door = unlocked; score += 1
+  Step 5: open wooden door → wooden door = open; score += 1
+
+Step: 5 of 20
+Agent:
+  Thought: The wooden door is already open and going east is the next required step to reach the room with the refrigerator, so I should move east now.
+  Action: go east
+
+Step: 6 of 20
+Environment:
+  Feedback: You've just shown up in a kitchen. You make out a closed refrigerator. Look out! It's a- oh, never mind, it's just a counter. The counter is normal. But the thing is empty. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. What's the point of an empty stove? You make out a kitchen island. You see a note on the kitchen island. There is a closed screen door leading east. There is an open wooden door leading west. You need an unblocked exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You've just shown up in a kitchen. You make out a closed refrigerator. Look out! It's a- oh, never mind, it's just a counter. The counter is normal. But the thing is empty. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. What's the point of an empty stove? You make out a kitchen island. You see a note on the kitchen island. There is a closed screen door leading east. There is an open wooden door leading west. You need an unblocked exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 5 of 7
+  Done: False
+
+
+
+--- assistant ---
+go east → location = kitchen; score += 1
+

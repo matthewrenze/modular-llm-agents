@@ -1,0 +1,348 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! First of all, make an attempt to
+    venture east. Once you accomplish that, doublecheck that the door is wide open.
+    After you have pulled open the door, head south. With that accomplished, move
+    west. And then, head west. And then, make an effort to go to the west. After that,
+    venture south. Once you finish that, take the pear from the cabinet. And once
+    you've done that, you win!
+  step_id: 9
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Reach the cabinet with the pear\n  - [x] Go east\n  - [x] Open the door\n\
+  \  - [x] Go south\n  - [x] Go west\n  - [x] Go west\n  - [x] Go west\n  - [x] Go\
+  \ south\n- [x] Take the pear from the cabinet\n  - [x] Take the pear from the cabinet"
+memories:
+  bar: rooms = {east = vault}
+  vault: rooms = {west = bar, south = scullery}, doors = {south = door}
+  door: location = vault, direction = south, state = open
+  scullery: rooms = {north = vault, west = launderette}
+  launderette: rooms = {east = scullery, west = bedroom}
+  bedroom: rooms = {east = launderette, north = ?, south = ?, west = garage}
+  garage: rooms = {east = bedroom, north = ?, south = study}
+  study: rooms = {east = garage, north = ?}
+  pear: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Bar
+    description: Look at that placard! What does it say? It says Welcome to the bar?
+      Well that's cool. There is an exit to the east. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = bar
+    plan: |-
+      - [ ] Reach the cabinet with the pear
+        - [ ] Go east
+        - [ ] Open the door
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: 'bar: rooms = {east = ?}'
+    thought: The task gives an explicit route, and from the bar I can already go east
+      via the unblocked exit, so the best next step is to go east and then handle
+      opening the door afterward.
+    action: go east
+- step_id: 2
+  env_state:
+    feedback: You arrive in a vault. A typical kind of place. You see a locker. Something
+      scurries by right in the corner of your eye. Probably nothing. You can see a
+      toolbox. You can make out an opened trunk. Empty! What kind of nightmare TextWorld
+      is this? You see a workbench. Unfortunately, there isn't a thing on it. There
+      is a closed door leading south. There is an exit to the west. Don't worry, it
+      is unblocked.
+    location: Vault
+    description: You arrive in a vault. A typical kind of place. You see a locker.
+      Something scurries by right in the corner of your eye. Probably nothing. You
+      can see a toolbox. You can make out an opened trunk. Empty! What kind of nightmare
+      TextWorld is this? You see a workbench. Unfortunately, there isn't a thing on
+      it. There is a closed door leading south. There is an exit to the west. Don't
+      worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = vault
+    plan: |-
+      - [ ] Reach the cabinet with the pear
+        - [x] Go east
+        - [ ] Open the door
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: |-
+      bar: rooms = {east = vault}
+      vault: rooms = {west = bar, south = ?}, doors = {south = door}
+      door: location = vault, direction = south, state = {closed}
+    thought: The next required subgoal is to ensure the south door is open; I’m in
+      the vault and the description shows a closed door leading south, so I should
+      open that door before continuing south along the prescribed route.
+    action: open door
+- step_id: 3
+  env_state:
+    feedback: You open door.
+    location: Vault
+    description: You arrive in a vault. A typical kind of place. You see a locker.
+      Something scurries by right in the corner of your eye. Probably nothing. You
+      can see a toolbox. You can make out an opened trunk. Empty! What kind of nightmare
+      TextWorld is this? You see a workbench. Unfortunately, there isn't a thing on
+      it. There is an open door leading south. There is an exit to the west. Don't
+      worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open door → door = open
+    plan: |-
+      - [ ] Reach the cabinet with the pear
+        - [x] Go east
+        - [x] Open the door
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: 'door: location = vault, direction = south, state = open'
+    thought: The door is now open, matching the required step before moving south,
+      so the best next move is to go south through it and continue following the route
+      toward the cabinet.
+    action: go south
+- step_id: 4
+  env_state:
+    feedback: Look at you, bigshot, walking into a scullery like it isn't some huge
+      deal. Let's see what's in here. You see a gleam over in a corner, where you
+      can see a saucepan. But the thing is empty, unfortunately. There is an open
+      door leading north. There is an open portal leading west.
+    location: Scullery
+    description: Look at you, bigshot, walking into a scullery like it isn't some
+      huge deal. Let's see what's in here. You see a gleam over in a corner, where
+      you can see a saucepan. But the thing is empty, unfortunately. There is an open
+      door leading north. There is an open portal leading west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = scullery
+    plan: |-
+      - [ ] Reach the cabinet with the pear
+        - [x] Go east
+        - [x] Open the door
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: |-
+      vault: rooms = {west = bar, south = scullery}, doors = {south = door}
+      scullery: rooms = {north = vault, west = ?}
+    thought: We are in the scullery and the task’s route says to go west three times
+      next, then south, then take the pear from the cabinet. There is an open portal
+      leading west here, so the best next step is to go west and continue the required
+      path.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: You've entered a launderette. Okay, just remember what you're here to
+      do, and everything will go great. There is an open portal leading east. There
+      is an open passageway leading west.
+    location: Launderette
+    description: You've entered a launderette. Okay, just remember what you're here
+      to do, and everything will go great. There is an open portal leading east. There
+      is an open passageway leading west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = launderette
+    plan: |-
+      - [ ] Reach the cabinet with the pear
+        - [x] Go east
+        - [x] Open the door
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: |-
+      scullery: rooms = {north = vault, west = launderette}
+      launderette: rooms = {east = scullery, west = ?}
+    thought: The walkthrough requires continuing west twice more from here before
+      going south, and the launderette has an open passageway leading west, so the
+      best next step is to go west and stay on the required route toward the cabinet
+      with the pear.
+    action: go west
+- step_id: 6
+  env_state:
+    feedback: Well, here we are in the bedroom. If you haven't noticed it already,
+      there seems to be something there by the wall, it's a basket. There is an open
+      passageway leading east. There is an exit to the north. Don't worry, it is unblocked.
+      You don't like doors? Why not try going south, that entranceway is unblocked.
+      There is an exit to the west. Don't worry, it is unguarded.
+    location: Bedroom
+    description: Well, here we are in the bedroom. If you haven't noticed it already,
+      there seems to be something there by the wall, it's a basket. There is an open
+      passageway leading east. There is an exit to the north. Don't worry, it is unblocked.
+      You don't like doors? Why not try going south, that entranceway is unblocked.
+      There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = bedroom
+    plan: |-
+      - [ ] Reach the cabinet with the pear
+        - [x] Go east
+        - [x] Open the door
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: |-
+      launderette: rooms = {east = scullery, west = bedroom}
+      bedroom: rooms = {east = launderette, north = ?, south = ?, west = ?}
+    thought: The walkthrough still calls for one more move west before heading south,
+      and the bedroom has an unguarded exit to the west, so the best next step is
+      to go west to stay aligned with the required sequence toward the cabinet and
+      pear.
+    action: go west
+- step_id: 7
+  env_state:
+    feedback: Well, here we are in a garage. There is an unguarded exit to the east.
+      You need an unblocked exit? You should try going north. There is an unguarded
+      exit to the south.
+    location: Garage
+    description: Well, here we are in a garage. There is an unguarded exit to the
+      east. You need an unblocked exit? You should try going north. There is an unguarded
+      exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = garage
+    plan: |-
+      - [ ] Reach the cabinet with the pear
+        - [x] Go east
+        - [x] Open the door
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: |-
+      bedroom: rooms = {east = launderette, north = ?, south = ?, west = garage}
+      garage: rooms = {east = bedroom, north = ?, south = ?}
+    thought: The required movement sequence has been followed through the third west,
+      and from the garage the walkthrough says the next step is to go south, which
+      is available here; that should bring us closer to the cabinet containing the
+      pear.
+    action: go south
+- step_id: 8
+  env_state:
+    feedback: You've just shown up in a study. You try to gain information on your
+      surroundings by using a technique you call "looking." You see an opened cabinet,
+      which looks ordinary, close by. The cabinet contains a pear. There is an exit
+      to the east. Don't worry, it is unguarded. There is an exit to the north. Don't
+      worry, it is unguarded.
+    location: Study
+    description: You've just shown up in a study. You try to gain information on your
+      surroundings by using a technique you call "looking." You see an opened cabinet,
+      which looks ordinary, close by. The cabinet contains a pear. There is an exit
+      to the east. Don't worry, it is unguarded. There is an exit to the north. Don't
+      worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = study
+    plan: |-
+      - [x] Reach the cabinet with the pear
+        - [x] Go east
+        - [x] Open the door
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+      - [ ] Take the pear from the cabinet
+        - [ ] Take the pear from the cabinet
+    memory: |-
+      study: rooms = {east = garage, north = ?}
+      garage: rooms = {east = bedroom, north = ?, south = study}
+      pear: location = {room = study, in = cabinet}
+    thought: The walkthrough is complete up to reaching the study, and the pear is
+      visible inside the opened cabinet here, so the next step is simply to take the
+      pear from the cabinet to satisfy the win condition.
+    action: take pear from cabinet
+- step_id: 9
+  env_state:
+    feedback: You take the pear from the cabinet. Your score has just gone up by one
+      point. *** The End *** You scored 1 out of a possible 1, in 9 turns. Would you
+      like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Study
+    description: You've just shown up in a study. You try to gain information on your
+      surroundings by using a technique you call "looking." You see an opened cabinet,
+      which looks ordinary, close by. The cabinet is empty! What a waste of a day!
+      There is an exit to the east. Don't worry, it is unguarded. There is an exit
+      to the north. Don't worry, it is unguarded.
+    inventory: 'You are carrying: a pear.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take pear from cabinet → inventory += pear; score += 1
+    plan: |-
+      - [x] Reach the cabinet with the pear
+        - [x] Go east
+        - [x] Open the door
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+      - [x] Take the pear from the cabinet
+        - [x] Take the pear from the cabinet
+    memory: 'pear: location = inventory'
+    thought: The task is complete and the game is prompting for an end-of-episode
+      choice, so the best next action is to quit.
+    action: quit

@@ -1,0 +1,180 @@
+--- user ---
+Task: Welcome to another profound episode of TextWorld! Here is how to play! First off, if it's not too much trouble, I need you to make an effort to venture south. Next, go east. With that over with, make an attempt to travel south. With that accomplished, make an effort to venture west. Then, make an attempt to move south. Then, make an attempt to venture south. With that accomplished, make an attempt to go to the west. And then, move north. After that, take a trip north. Okay, and then, move west. With that over with, head north. If you can succeed at that, make an effort to head west. Then, make an effort to move north. Then, make an attempt to head east. Then, head east. After that, attempt to take a trip south. After that, make an attempt to venture west. And then, head north. After that, make an effort to move east. If you can get through with that, go to the north. And then, move west. And then, attempt to go to the north. After that, venture east. After that, go to the north. And then, attempt to take a trip west. With that over with, try to take a trip west. And then, make an effort to head south. With that done, go to the east. Following that, try to move east. That done, make an attempt to go to the east. Then, take a trip east. Then, go to the east. That done, try to move north. Then, make an attempt to go west. Following that, make an attempt to head south. With that over with, attempt to go east. After that, go east. If you can succeed at that, move east. And then, try to go to the east. With that done, head east. With that over with, travel north. Then, try to move east. And then, go east. With that done, make an effort to travel south. Then, move south. Okay, and then, try to go east. That done, make an attempt to go to the east. And then, head south. If you can finish that, travel east. With that over with, go to the south. With that over with, take a trip south. Then, try to head east. With that accomplished, make an effort to move south. And then, travel south. And then, move east. If you can get through with that, make an effort to move north. Then, take a trip north. After that, attempt to go west. Then, travel south. Then, venture east. Then, take a trip east. Then, go south. Once you manage that, move east. With that done, venture south. And then, make an attempt to go west. Then, travel north. With that accomplished, go to the west. Following that, go to the west. With that accomplished, make an attempt to move south. And then, pick-up the coin from the floor of the fun bar. Got that? Good!
+
+History:
+  Step 1: start → location = cookery
+  Step 2: go south → location = study
+  Step 3: go east → location = studio
+  Step 4: go south → location = hot kitchen
+  Step 5: go west → location = steamy steam room
+  Step 6: go south → location = steamy kitchen
+  Step 7: go south → location = austere office
+  Step 8: go west → location = messy closet
+  Step 9: go north → location = serious cubicle
+  Step 10: go north → location = absurdly hot kitchen
+  Step 11: go west → location = cubicle
+  Step 12: go north → location = shower
+  Step 13: go west → location = bedchamber
+  Step 14: go north → location = dish-pit
+  Step 15: go east → location = closet
+  Step 16: go east → location = stuffed cellar
+  Step 17: go south → location = ugly spare room
+  Step 18: go west → location = office
+  Step 19: go north → location = sauna
+  Step 20: go east → location = launderette
+  Step 21: go north → location = canteen
+  Step 22: go west → location = damp steam room
+  Step 23: go north → location = roomy pantry
+  Step 24: go east → location = serious workshop
+  Step 25: go north → location = gloomy pantry
+  Step 26: go west → location = forgotten pantry
+  Step 27: go west → location = austere workshop
+  Step 28: go south → location = still office
+  Step 29: go east → location = silent studio
+  Step 30: go east → location = cramped cellar
+  Step 31: go east → location = silent cubicle
+  Step 32: go east → location = serious office
+  Step 33: go east → location = cramped spare room
+  Step 34: go north → location = spare room
+  Step 35: go west → location = silent study
+
+Step: 36 of 100
+Environment:
+  Feedback: You are in a recreation zone. A standard kind of place. There is an unblocked exit to the east. There is an unblocked exit to the north. There is an unblocked exit to the west.
+  Location: Recreation Zone
+  Description: You are in a recreation zone. A standard kind of place. There is an unblocked exit to the east. There is an unblocked exit to the north. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: We are following a fixed navigation script and have completed the step that moved us south into the recreation zone; the next required move in the route is east, and the room description confirms an east exit is available, so we should continue by going east.
+  Action: go east
+
+Step: 37 of 100
+Environment:
+  Feedback: You are in an attic. An ugly one. There is an exit to the east. Don't worry, it is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an unblocked exit to the west.
+  Location: Ugly Attic
+  Description: You are in an attic. An ugly one. There is an exit to the east. Don't worry, it is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  cookery: rooms = {south = study, west = ?}
+  study: rooms = {north = ?, east = studio, south = ?, west = cookery}
+  studio: rooms = {north = ?, south = hot kitchen, west = study}
+  hot kitchen: rooms = {north = ?, south = steamy steam room, west = studio}
+  steamy steam room: rooms = {east = steamy kitchen, south = ?, west = hot kitchen}
+  steamy kitchen: rooms = {north = austere office, south = ?, west = steamy steam room}
+  austere office: rooms = {north = ?, south = steamy kitchen, west = messy closet}
+  messy closet: rooms = {north = ?, east = austere office, west = serious cubicle}
+  serious cubicle: rooms = {north = absurdly hot kitchen, south = ?, east = messy closet, west = cubicle}
+  absurdly hot kitchen: rooms = {north = ?, south = serious cubicle, west = ?}
+  cubicle: rooms = {north = ?, east = serious cubicle, south = shower, west = ?}
+  shower: rooms = {north = bedchamber, south = cubicle, west = ?}
+  bedchamber: rooms = {north = dish-pit, east = ?, south = shower, west = ?}
+  dish-pit: rooms = {north = ?, east = closet, south = bedchamber}
+  closet: rooms = {north = ?, east = stuffed cellar, west = dish-pit}
+  stuffed cellar: rooms = {east = ugly spare room, south = ?, west = closet}
+  ugly spare room: rooms = {north = office, south = ?, west = stuffed cellar}
+  office: rooms = {north = ?, east = sauna, south = ugly spare room, west = ?}
+  sauna: rooms = {north = ?, east = launderette, south = ?, west = office}
+  launderette: rooms = {north = ?, south = canteen, west = sauna}
+  canteen: rooms = {north = launderette, south = ?, east = damp steam room, west = ?}
+  damp steam room: rooms = {north = roomy pantry, east = ?, west = canteen}
+  roomy pantry: rooms = {north = ?, east = serious workshop, south = damp steam room}
+  serious workshop: rooms = {north = gloomy pantry, south = ?, west = roomy pantry}
+  gloomy pantry: rooms = {north = forgotten pantry, south = serious workshop, east = ?, west = ?}
+  forgotten pantry: rooms = {east = austere workshop, south = gloomy pantry, west = ?}
+  austere workshop: rooms = {east = still office, south = ?, west = forgotten pantry}
+  still office: rooms = {north = ?, east = silent studio, west = austere workshop}
+  silent studio: rooms = {east = cramped cellar, south = ?, west = still office}
+  cramped cellar: rooms = {east = silent cubicle, south = ?, west = silent studio}
+  silent cubicle: rooms = {north = ?, east = cramped cellar, west = serious office}
+  serious office: rooms = {east = silent cubicle, south = ?, west = cramped spare room}
+  cramped spare room: rooms = {north = ?, south = ?, east = serious office, west = spare room}
+  spare room: rooms = {east = ?, south = ?, west = cramped spare room}
+  silent study: rooms = {north = recreation zone, east = ?, south = ?}
+  recreation zone: rooms = {north = ?, east = ugly attic, south = silent study, west = ?}
+  ugly attic: rooms = {north = ?, east = ?, west = recreation zone}
+
+Plan:
+  - [ ] Follow the route to the fun bar
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go south
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go east
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+  - [ ] Take the coin in the fun bar
+    - [ ] Take the coin
+
+
+
+--- assistant ---
+go east
+

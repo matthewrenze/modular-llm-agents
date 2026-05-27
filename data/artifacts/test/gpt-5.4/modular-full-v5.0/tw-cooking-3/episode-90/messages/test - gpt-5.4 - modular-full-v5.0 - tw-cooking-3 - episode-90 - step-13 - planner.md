@@ -1,0 +1,120 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = shed
+  Step 2: open barn door → barn door = open
+  Step 3: go west → location = backyard
+  Step 4: go north → location = garden
+  Step 5: go south → location = backyard
+  Step 6: open screen door → screen door = open
+  Step 7: go west → location = kitchen
+  Step 8: examine cookbook → failure = recipe revealed
+  Step 9: take knife from table → inventory += knife
+  Step 10: take yellow apple from counter → inventory += yellow apple; score += 1
+  Step 11: open fridge → fridge = open
+  Step 12: go east → location = backyard
+
+Memories:
+  shed: rooms = {west = backyard}, doors = {west = barn door}
+  barn door: location = shed, direction = west, state = open
+  backyard: rooms = {east = shed, west = kitchen, north = garden}, doors = {east = barn door, west = screen door}
+  screen door: location = kitchen, direction = east, state = open
+  carrot: location = inventory
+  garden: rooms = {south = backyard}, exits = {south}
+  purple potato: location = {room = garden, on = floor}, state = raw
+  yellow potato: location = {room = garden, on = floor}, state = raw
+  yellow onion: location = {room = garden, on = floor}
+  bbq: location = backyard, state = closed
+  kitchen: rooms = {east = backyard, north = ?, south = ?}, doors = {east = screen door, north = frosted-glass door}
+  frosted-glass door: location = kitchen, direction = north, state = closed
+  knife: location = inventory
+  cookbook: location = {room = kitchen, on = counter}
+  yellow bell pepper: location = {room = kitchen, on = counter}
+  recipe 1: ingredients = {block of cheese, yellow potato, purple potato, carrot, yellow apple}, steps = {1. slice the block of cheese, 2. fry the block of cheese, 3. slice the yellow potato, 4. roast the yellow potato, 5. chop the purple potato, 6. roast the purple potato, 7. dice the carrot, 8. grill the carrot, 9. dice the yellow apple, 10. fry the yellow apple, 11. prepare meal}
+  yellow apple: location = inventory
+  fridge: location = kitchen, state = open
+
+Plan:
+  - [x] Find the kitchen
+    - [x] Open the barn door
+    - [x] Go west
+    - [x] Go north
+    - [x] Go south
+    - [x] Open the screen door
+    - [x] Go west
+  - [x] Read the cookbook
+    - [x] Examine cookbook
+  - [ ] Gather the recipe ingredients
+    - [x] Take knife from table
+    - [ ] Take yellow potato
+    - [ ] Take purple potato
+    - [x] Take yellow apple from counter
+    - [x] Go east
+    - [ ] Go north
+    - [ ] Take block of cheese
+  - [ ] Prepare the meal
+    - [ ] Slice block of cheese with knife
+    - [ ] Cook block of cheese with stove
+    - [ ] Slice yellow potato with knife
+    - [ ] Cook yellow potato with oven
+    - [ ] Chop purple potato with knife
+    - [ ] Cook purple potato with oven
+    - [ ] Dice carrot with knife
+    - [ ] Cook carrot with bbq
+    - [ ] Dice yellow apple with knife
+    - [ ] Cook yellow apple with stove
+    - [ ] Prepare meal
+  - [ ] Eat the meal
+    - [ ] Eat meal
+
+Step: 12 of 96
+Agent:
+  Thought: We need more ingredients and the actor just wandered back to the backyard; the best recovery is to go north to the garden now to collect the yellow potato and purple potato while nearby, since both are confirmed there and we still have 2 inventory slots left.
+  Action: go north
+
+Step: 13 of 96
+Environment:
+  Feedback: You're now in a garden. You need an exit without a door? You should try going south. There is a raw purple potato, a raw yellow potato and a yellow onion on the floor.
+  Location: Garden
+  Description: You're now in a garden. You need an exit without a door? You should try going south. There is a raw purple potato, a raw yellow potato and a yellow onion on the floor.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+- [x] Find the kitchen
+  - [x] Open the barn door
+  - [x] Go west
+  - [x] Go north
+  - [x] Go south
+  - [x] Open the screen door
+  - [x] Go west
+- [x] Read the cookbook
+  - [x] Examine cookbook
+- [ ] Gather the recipe ingredients
+  - [x] Take knife from table
+  - [ ] Take yellow potato
+  - [ ] Take purple potato
+  - [x] Take yellow apple from counter
+  - [x] Go east
+  - [x] Go north
+  - [ ] Take block of cheese
+- [ ] Prepare the meal
+  - [ ] Slice block of cheese with knife
+  - [ ] Cook block of cheese with stove
+  - [ ] Slice yellow potato with knife
+  - [ ] Cook yellow potato with oven
+  - [ ] Chop purple potato with knife
+  - [ ] Cook purple potato with oven
+  - [ ] Dice carrot with knife
+  - [ ] Cook carrot with bbq
+  - [ ] Dice yellow apple with knife
+  - [ ] Cook yellow apple with stove
+  - [ ] Prepare meal
+- [ ] Eat the meal
+  - [ ] Eat meal
+

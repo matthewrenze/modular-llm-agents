@@ -1,0 +1,31 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = shed
+  Step 2: open barn door → barn door = open
+  Step 3: go east → location = backyard
+  Step 4: go south → location = garden
+  Step 5: go north → location = backyard
+
+Step: 5 of 100
+Agent:
+  Thought: We need open patio door.
+The next obstacle toward the kitchen is the closed patio door to the east in the backyard, so the best move is to open that door before going east and looking for the cookbook.
+  Action: open patio door
+
+Step: 6 of 100
+Environment:
+  Feedback: You open patio door.
+  Location: Backyard
+  Description: You're now in a backyard. You begin to take stock of what's in the room. You make out a patio table. The patio table is stylish. But oh no! there's nothing on this piece of trash. It would have been so cool if there was stuff on the patio table. You make out a patio chair. But the thing hasn't got anything on it. You make out a closed BBQ, which looks recent, in the room. There is an open patio door leading east. There is an open barn door leading west. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+open patio door → patio door = open
+

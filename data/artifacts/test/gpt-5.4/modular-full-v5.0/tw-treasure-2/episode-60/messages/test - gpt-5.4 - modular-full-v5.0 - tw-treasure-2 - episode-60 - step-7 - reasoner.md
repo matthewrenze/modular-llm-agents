@@ -1,0 +1,56 @@
+--- user ---
+Task: Who's got a virtual machine and is about to play through an profound round of TextWorld? You do! Here is your task for today. First off, if it's not too much trouble, I need you to make an effort to go to the west. With that accomplished, attempt to head north. After that, open the door within the bedchamber. Then, try to travel east. Then, make an effort to go north. Following that, lift the cushion from the floor of the salon. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = vault
+  Step 2: go west → location = sauna
+  Step 3: go north → location = bedchamber
+  Step 4: open door → door = open
+  Step 5: go east → location = playroom
+
+Step: 6 of 20
+Environment:
+  Feedback: I never took you for the sort of person who would show up in a salon, but I guess I was wrong. You start to take note of what's in the room. You see a closed dresser, which looks typical, in the room. You can see a locker. Something scurries by right in the corner of your eye. Probably nothing. You don't like doors? Why not try going south, that entranceway is unguarded. There is a cushion on the floor.
+  Location: Salon
+  Description: I never took you for the sort of person who would show up in a salon, but I guess I was wrong. You start to take note of what's in the room. You see a closed dresser, which looks typical, in the room. You can see a locker. Something scurries by right in the corner of your eye. Probably nothing. You don't like doors? Why not try going south, that entranceway is unguarded. There is a cushion on the floor.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: The route is complete and the cushion is here on the salon floor, so the next step is to take the cushion from the floor to finish the task.
+  Action: take cushion from floor
+
+Step: 7 of 20
+Environment:
+  Feedback: You pick up the cushion from the ground. Your score has just gone up by one point. *** The End *** You scored 1 out of a possible 1, in 7 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+  Location: Salon
+  Description: I never took you for the sort of person who would show up in a salon, but I guess I was wrong. You start to take note of what's in the room. You see a closed dresser, which looks typical, in the room. You can see a locker. Something scurries by right in the corner of your eye. Probably nothing. You don't like doors? Why not try going south, that entranceway is unguarded.
+  Inventory: You are carrying: a cushion.
+  Capacity: 1 of 10 items
+  Score: 1 of 1
+  Done: True
+Memories:
+  vault: rooms = {north = ?, east = ?, west = sauna}
+  sauna: rooms = {east = ?, north = bedchamber, west = vault}
+  bedchamber: rooms = {north = ?, south = sauna, east = playroom}, doors = {east = door}
+  door: location = bedchamber, direction = east, state = open
+  playroom: rooms = {west = bedchamber, east = ?, north = ?, south = salon}, doors = {west = door}
+  salon: rooms = {north = playroom}
+  cushion: location = inventory
+
+Plan:
+  - [x] Reach the salon
+    - [x] Go west
+    - [x] Go north
+    - [x] Open the door
+    - [x] Go east
+    - [x] Go north
+  - [x] Take the cushion
+    - [x] Take the cushion
+
+
+
+--- assistant ---
+The task is already complete with full score and Done = True, and the game is prompting for QUIT/RESTART/UNDO, so the best next step is to quit cleanly.
+

@@ -1,0 +1,375 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 16
+  max_steps: 27
+  max_items: 2
+  max_score: 7
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a raw yellow potato, a
+      yellow apple, a cookbook and a knife. You make out a stove. The stove is conventional.
+      But there isn't a thing on it.
+    inventory: 'You are carrying: a white onion and a red onion.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the required meal, I first need to learn the recipe from the
+      cookbook in the kitchen, so I should examine it now.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: yellow potato white onion
+      Directions: slice the yellow potato roast the yellow potato slice the white
+      onion fry the white onion prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a raw yellow potato, a
+      yellow apple, a cookbook and a knife. You make out a stove. The stove is conventional.
+      But there isn't a thing on it.
+    inventory: 'You are carrying: a white onion and a red onion.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: 'I know the recipe now: I need the yellow potato and must process both
+      it and the white onion. Since my inventory is full, I should free space by dropping
+      the unnecessary red onion.'
+    action: drop red onion
+- step_id: 3
+  env_state:
+    feedback: You drop the red onion on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a raw yellow potato, a
+      yellow apple, a cookbook and a knife. You make out a stove. The stove is conventional.
+      But there isn't a thing on it. There is a red onion on the floor.
+    inventory: 'You are carrying: a white onion.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the yellow potato for the recipe, and now I have room to carry
+      it, so I should take it from the counter.
+    action: take yellow potato from counter
+- step_id: 4
+  env_state:
+    feedback: You take the yellow potato from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple, a cookbook
+      and a knife. You make out a stove. The stove is conventional. But there isn't
+      a thing on it. There is a red onion on the floor.
+    inventory: 'You are carrying: a raw yellow potato and a white onion.'
+    items: 2
+    score: 1
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires slicing the yellow potato first, but I need the knife
+      in hand and my inventory is full, so I should temporarily drop the white onion.
+    action: drop white onion
+- step_id: 5
+  env_state:
+    feedback: You drop the white onion on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple, a cookbook
+      and a knife. You make out a stove. The stove is conventional. But there isn't
+      a thing on it. There is a white onion and a red onion on the floor.
+    inventory: 'You are carrying: a raw yellow potato.'
+    items: 1
+    score: 1
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To slice the potato, I need the knife from the counter, and I now have
+      space to carry it.
+    action: take knife from counter
+- step_id: 6
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a white onion and a red onion on the floor.
+    inventory: 'You are carrying: a knife and a raw yellow potato.'
+    items: 2
+    score: 1
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have the knife and the raw yellow potato in my inventory, so I can
+      now slice the potato as the recipe directs.
+    action: slice yellow potato with knife
+- step_id: 7
+  env_state:
+    feedback: You slice the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a white onion and a red onion on the floor.
+    inventory: 'You are carrying: a knife and a sliced raw yellow potato.'
+    items: 2
+    score: 2
+    reward: 0.2857142857142857
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next recipe step is to roast the sliced yellow potato, and the oven
+      is the appropriate tool for roasting.
+    action: cook yellow potato with oven
+- step_id: 8
+  env_state:
+    feedback: You roasted the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a white onion and a red onion on the floor.
+    inventory: 'You are carrying: a knife and a sliced roasted yellow potato.'
+    items: 2
+    score: 3
+    reward: 0.42857142857142855
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need to process the white onion, so I should free one inventory
+      slot by putting down the finished potato for the moment.
+    action: drop yellow potato
+- step_id: 9
+  env_state:
+    feedback: You drop the yellow potato on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a sliced roasted yellow potato, a white onion and a red onion on
+      the floor.
+    inventory: 'You are carrying: a knife.'
+    items: 1
+    score: 3
+    reward: 0.42857142857142855
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With space available, I should pick up the white onion from the floor
+      so I can slice it next.
+    action: take white onion from floor
+- step_id: 10
+  env_state:
+    feedback: You pick up the white onion from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a sliced roasted yellow potato and a red onion on the floor.
+    inventory: 'You are carrying: a white onion and a knife.'
+    items: 2
+    score: 3
+    reward: 0.42857142857142855
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have both the white onion and the knife, so I can slice the white
+      onion as required by the recipe.
+    action: slice white onion with knife
+- step_id: 11
+  env_state:
+    feedback: You slice the white onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a sliced roasted yellow potato and a red onion on the floor.
+    inventory: 'You are carrying: a sliced white onion and a knife.'
+    items: 2
+    score: 4
+    reward: 0.5714285714285714
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next recipe step is to fry the sliced white onion, and the stove
+      is the correct tool for frying.
+    action: cook white onion with stove
+- step_id: 12
+  env_state:
+    feedback: You fried the white onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a sliced roasted yellow potato and a red onion on the floor.
+    inventory: 'You are carrying: a sliced fried white onion and a knife.'
+    items: 2
+    score: 5
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To prepare the meal, I need both cooked ingredients in my inventory,
+      so I should drop the knife to free a slot.
+    action: drop knife
+- step_id: 13
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a knife, a sliced roasted yellow potato and a red onion on the
+      floor.
+    inventory: 'You are carrying: a sliced fried white onion.'
+    items: 1
+    score: 5
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the cooked yellow potato in my inventory alongside the fried white
+      onion before I can prepare the meal, so I should pick it up from the floor.
+    action: take yellow potato from floor
+- step_id: 14
+  env_state:
+    feedback: You pick up the yellow potato from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a knife and a red onion on the floor.
+    inventory: 'You are carrying: a sliced roasted yellow potato and a sliced fried
+      white onion.'
+    items: 2
+    score: 5
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have both prepared ingredients required by the recipe, so I should
+      combine them into the meal.
+    action: prepare meal
+- step_id: 15
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a knife and a red onion on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 6
+    reward: 0.8571428571428571
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared, and the task says to enjoy it once done, so I should
+      eat the meal now.
+    action: eat meal
+- step_id: 16
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 7 out of a possible 7, in 16 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh,
+      great. Here's a table. But there isn't a thing on it. You make out a counter.
+      The counter is vast. On the counter you can make out a yellow apple and a cookbook.
+      You make out a stove. The stove is conventional. But there isn't a thing on
+      it. There is a knife and a red onion on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 7
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task with a perfect score, so I should quit the game.
+    action: quit

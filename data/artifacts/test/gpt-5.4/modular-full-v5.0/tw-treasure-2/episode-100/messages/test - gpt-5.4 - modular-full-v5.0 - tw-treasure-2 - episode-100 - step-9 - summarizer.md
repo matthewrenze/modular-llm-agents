@@ -1,0 +1,33 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First of all, you could, like, open the passageway. After that, make an effort to head south. If you can get through with that, look and see that the hatch in the bedroom is opened. Then, move south. Following that, make an effort to go to the west. With that done, make an attempt to go to the west. Then, head south. And then, move east. And then, try to head east. Once you accomplish that, retrieve the broccoli from the floor of the bedchamber. Alright, thanks!
+
+History:
+  Step 1: start → location = canteen
+  Step 2: open passageway → passageway = open
+  Step 3: go south → location = bedroom
+  Step 4: open hatch → hatch = open
+  Step 5: go south → location = spare room
+  Step 6: go west → location = salon
+  Step 7: go west → location = cellar
+  Step 8: go south → location = office
+
+Step: 8 of 20
+Agent:
+  Thought: We’ve completed the required south move from the cellar and are now in the office; the task’s next instructed move is east, and the office description confirms an open exit east, so we should go east to continue the route toward the bedchamber and broccoli.
+  Action: go east
+
+Step: 9 of 20
+Environment:
+  Feedback: You are in a workshop. A normal one. You begin to take stock of what's in the room. You make out a desk. The desk is typical. The desk appears to be empty. Hm. Oh well You don't like doors? Why not try going east, that entranceway is unblocked. There is an unblocked exit to the north. You need an unblocked exit? You should try going west.
+  Location: Workshop
+  Description: You are in a workshop. A normal one. You begin to take stock of what's in the room. You make out a desk. The desk is typical. The desk appears to be empty. Hm. Oh well You don't like doors? Why not try going east, that entranceway is unblocked. There is an unblocked exit to the north. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go east → location = workshop
+

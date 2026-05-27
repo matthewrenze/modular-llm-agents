@@ -1,0 +1,19 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History: N/A
+
+Step: 1 of 20
+Environment:
+  Location: Kitchen
+  Description: You are in a kitchen. A standard one. You can make out a fridge. The fridge contains a raw egg and a raw chicken wing. Oh, great. Here's an oven. Empty! What kind of nightmare TextWorld is this? You make out a table. Wow, isn't TextWorld just the best? The table is massive. But the thing is empty, unfortunately. You make out a counter. The counter is vast. On the counter you make out a red apple, a red hot pepper, a yellow apple and a cookbook. You make out a stove. The stove is conventional. But the thing is empty. What, you think everything in TextWorld should have stuff on it?
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 4
+  Done: False
+
+
+
+--- assistant ---
+start → location = kitchen
+

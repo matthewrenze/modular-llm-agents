@@ -1,0 +1,424 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! First of all, venture north. Once
+    you manage that, make an attempt to move north. And then, make an attempt to go
+    west. Following that, make an attempt to head west. After that, make an effort
+    to go to the south. With that done, make an attempt to go to the west. With that
+    accomplished, attempt to go west. And then, move west. If you can succeed at that,
+    make an attempt to venture north. After that, retrieve the coin from the floor
+    of the cookhouse. And once you've done that, you win!
+  step_id: 11
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Follow the route to the cookhouse\n  - [x] Go north\n  - [x] Go north\n\
+  \  - [x] Go west\n  - [x] Go west\n  - [x] Go south\n  - [x] Go west\n  - [x] Go\
+  \ west\n  - [x] Go west\n  - [x] Go north\n- [x] Take the coin\n  - [x] Take the\
+  \ coin"
+memories:
+  closet: rooms = {north = lounge, west = ?}
+  lounge: rooms = {north = cellar, south = closet, west = ?}
+  cellar: rooms = {east = lounge, south = ?, west = bar}
+  bar: rooms = {east = cellar, north = ?, west = dish-pit}
+  dish-pit: rooms = {east = bar, north = steam room, south = ?}
+  steam room: rooms = {north = kitchen, south = dish-pit, west = ?}
+  kitchen: rooms = {east = sauna, south = steam room, west = ?}
+  sauna: rooms = {east = ?, south = ?, west = kitchen}
+  bedroom: rooms = {east = sauna, north = cookhouse, south = ?}
+  cookhouse: rooms = {south = ?, west = ?}
+  coin: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Closet
+    description: You find yourself in a closet. A normal one. You begin looking for
+      stuff. You don't like doors? Why not try going north, that entranceway is unguarded.
+      You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = closet
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: 'closet: rooms = {north = ?, west = ?}'
+    thought: The task gives an explicit route; from the closet the first required
+      move is north, so the best next step is to go north and begin following the
+      path to the cookhouse.
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: Well how about that, you are in the place we're calling the lounge.
+      You decide to start listing off everything you see in the room, as if you were
+      in a text adventure. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an unblocked exit to the south. You need an unguarded
+      exit? You should try going west.
+    location: Lounge
+    description: Well how about that, you are in the place we're calling the lounge.
+      You decide to start listing off everything you see in the room, as if you were
+      in a text adventure. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an unblocked exit to the south. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = lounge
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      closet: rooms = {north = lounge, west = ?}
+      lounge: rooms = {north = ?, south = closet, west = ?}
+    thought: The route is fixed by the objective, and after the first north move I
+      am now in the lounge where north is available, so the best next step is to continue
+      following the sequence by going north again.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You arrive in a cellar. A typical one. You need an unblocked exit? You
+      should try going east. You need an unguarded exit? You should try going south.
+      You need an unguarded exit? You should try going west.
+    location: Cellar
+    description: You arrive in a cellar. A typical one. You need an unblocked exit?
+      You should try going east. You need an unguarded exit? You should try going
+      south. You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cellar
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      lounge: rooms = {north = cellar, south = closet, west = ?}
+      cellar: rooms = {east = lounge, south = ?, west = ?}
+    thought: The objective gives a strict movement sequence, and I’ve completed the
+      two north moves; from the cellar, west is available and is the next required
+      step, so I should continue the route by going west.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: You find yourself in a bar. A typical one. You need an unguarded exit?
+      You should try going east. There is an exit to the north. Don't worry, it is
+      unblocked. There is an unguarded exit to the west.
+    location: Bar
+    description: You find yourself in a bar. A typical one. You need an unguarded
+      exit? You should try going east. There is an exit to the north. Don't worry,
+      it is unblocked. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = bar
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      cellar: rooms = {east = lounge, south = ?, west = bar}
+      bar: rooms = {east = cellar, north = ?, west = ?}
+    thought: The route requires another west move after reaching the bar; west is
+      available here, so continue following the prescribed path by going west.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: You are in a dish-pit. An ordinary kind of place. There is an unguarded
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unguarded. You need an unblocked exit? You should try going south.
+    location: Dish-Pit
+    description: You are in a dish-pit. An ordinary kind of place. There is an unguarded
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unguarded. You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = dish-pit
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      dish-pit: rooms = {east = bar, north = ?, south = ?}
+      bar: rooms = {east = cellar, north = ?, west = dish-pit}
+    thought: The prescribed path says that after reaching the dish-pit, the next move
+      is south; south is available here, so continue following the route by going
+      south.
+    action: go south
+- step_id: 6
+  env_state:
+    feedback: You are in a steam room. A normal kind of place. You start to take note
+      of what's in the room. You need an unguarded exit? You should try going north.
+      There is an unguarded exit to the south. There is an unblocked exit to the west.
+    location: Steam Room
+    description: You are in a steam room. A normal kind of place. You start to take
+      note of what's in the room. You need an unguarded exit? You should try going
+      north. There is an unguarded exit to the south. There is an unblocked exit to
+      the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = steam room
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      steam room: rooms = {north = ?, south = dish-pit, west = ?}
+      dish-pit: rooms = {east = bar, north = steam room, south = ?}
+    thought: The route requires three west moves after the south move; from the steam
+      room there is an unblocked exit to the west, so the best next step is to continue
+      following the path by going west.
+    action: go west
+- step_id: 7
+  env_state:
+    feedback: You've just shown up in a kitchen. You begin to take stock of what's
+      here. There is an unblocked exit to the east. You need an unguarded exit? You
+      should try going south. There is an exit to the west. Don't worry, it is unblocked.
+    location: Kitchen
+    description: You've just shown up in a kitchen. You begin to take stock of what's
+      here. There is an unblocked exit to the east. You need an unguarded exit? You
+      should try going south. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = kitchen
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      kitchen: rooms = {east = ?, south = steam room, west = ?}
+      steam room: rooms = {north = kitchen, south = dish-pit, west = ?}
+    thought: We need to keep following the prescribed path; we've already completed
+      the first west-after-south by reaching the kitchen, and the kitchen has an unblocked
+      exit to the west, so the best next step is to go west again.
+    action: go west
+- step_id: 8
+  env_state:
+    feedback: You arrive in a sauna. You need an unblocked exit? You should try going
+      east. There is an unguarded exit to the south. You don't like doors? Why not
+      try going west, that entranceway is unguarded.
+    location: Sauna
+    description: You arrive in a sauna. You need an unblocked exit? You should try
+      going east. There is an unguarded exit to the south. You don't like doors? Why
+      not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = sauna
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      kitchen: rooms = {east = sauna, south = steam room, west = ?}
+      sauna: rooms = {east = ?, south = ?, west = kitchen}
+    thought: The route requires one more west move from here, and the sauna description
+      confirms there is an unguarded exit to the west, so we should continue west
+      to stay on the prescribed path toward the cookhouse.
+    action: go west
+- step_id: 9
+  env_state:
+    feedback: You've entered a bedroom. You begin looking for stuff. There is an unblocked
+      exit to the east. You need an unblocked exit? You should try going north. You
+      don't like doors? Why not try going south, that entranceway is unguarded.
+    location: Bedroom
+    description: You've entered a bedroom. You begin looking for stuff. There is an
+      unblocked exit to the east. You need an unblocked exit? You should try going
+      north. You don't like doors? Why not try going south, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = bedroom
+    plan: |-
+      - [ ] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      bedroom: rooms = {east = sauna, north = ?, south = ?}
+      sauna: rooms = {east = ?, south = ?, west = kitchen}
+    thought: The prescribed route now calls for going north from the bedroom, and
+      the description confirms there is an unblocked exit to the north, so we should
+      continue north to stay on the path toward the cookhouse and the coin.
+    action: go north
+- step_id: 10
+  env_state:
+    feedback: You are in a cookhouse. A standard one. You don't like doors? Why not
+      try going south, that entranceway is unblocked. There is an exit to the west.
+      Don't worry, it is unblocked. There is a coin on the floor.
+    location: Cookhouse
+    description: You are in a cookhouse. A standard one. You don't like doors? Why
+      not try going south, that entranceway is unblocked. There is an exit to the
+      west. Don't worry, it is unblocked. There is a coin on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cookhouse
+    plan: |-
+      - [x] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+      - [ ] Take the coin
+        - [ ] Take the coin
+    memory: |-
+      cookhouse: rooms = {south = ?, west = ?}
+      bedroom: rooms = {east = sauna, north = cookhouse, south = ?}
+      coin: location = {room = cookhouse, on = floor}
+    thought: We have reached the cookhouse and the coin is on the floor here, so the
+      next step is to take the coin to complete the goal.
+    action: take coin
+- step_id: 11
+  env_state:
+    feedback: You pick up the coin from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 11 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Cookhouse
+    description: You are in a cookhouse. A standard one. You don't like doors? Why
+      not try going south, that entranceway is unblocked. There is an exit to the
+      west. Don't worry, it is unblocked.
+    inventory: 'You are carrying: a coin.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take coin → inventory += coin; score += 1
+    plan: |-
+      - [x] Follow the route to the cookhouse
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+      - [x] Take the coin
+        - [x] Take the coin
+    memory: 'coin: location = inventory'
+    thought: 'The task is complete: score is 1/1 and Done is true, so the only sensible
+      next step is to quit the game.'
+    action: quit

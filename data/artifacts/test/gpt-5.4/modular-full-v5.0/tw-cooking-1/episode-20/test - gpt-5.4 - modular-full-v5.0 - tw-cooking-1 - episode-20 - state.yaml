@@ -1,0 +1,226 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 5
+  max_steps: 20
+  max_items: 10
+  max_score: 3
+  max_reward: 1.0
+  success: true
+plan: "- [x] Read the recipe\n  - [x] Examine the cookbook\n- [x] Prepare the meal\n\
+  \  - [x] Take the chopped parsley from the fridge\n  - [x] Prepare meal\n- [x] Eat\
+  \ the meal\n  - [x] Eat the meal"
+memories:
+  kitchen: rooms = {}
+  fridge: location = kitchen
+  oven: location = kitchen
+  table: location = kitchen
+  counter: location = kitchen
+  stove: location = kitchen
+  cookbook: location = {room = kitchen, on = table}
+  knife: location = {room = kitchen, on = counter}
+  red onion: location = {room = kitchen, in = fridge}
+  red hot pepper: location = {room = kitchen, in = fridge}
+  white onion: location = {room = kitchen, in = fridge}
+  raw egg: location = {room = kitchen, in = fridge}
+  carrot: location = {room = kitchen, in = fridge}
+  water: location = {room = kitchen, in = fridge}
+  recipe 1: ingredients = {parsley}, steps = {1. chop the parsley, 2. prepare meal}
+  meal: location = eaten
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. The
+      fridge contains a chopped parsley, a red onion, a red hot pepper, a white onion,
+      a raw egg, a carrot and some water. You see an oven. The oven is empty! This
+      is the worst thing that could possibly happen, ever! You bend down to tie your
+      shoe. When you stand up, you notice a table! The table is massive. On the table
+      you make out a cookbook. Classic TextWorld. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you can see a knife. You see a stove. The stove is conventional. But there isn't
+      a thing on it.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = kitchen
+    plan: |-
+      - [ ] Read the recipe
+        - [ ] Examine the cookbook
+      - [ ] Prepare the meal
+        - [ ] Take the raw egg from the fridge
+        - [ ] Take the water from the fridge
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: |-
+      kitchen: rooms = {}
+      fridge: location = kitchen
+      oven: location = kitchen
+      table: location = kitchen
+      counter: location = kitchen
+      stove: location = kitchen
+      cookbook: location = {room = kitchen, on = table}
+      knife: location = {room = kitchen, on = counter}
+      chopped parsley: location = {room = kitchen, in = fridge}
+      red onion: location = {room = kitchen, in = fridge}
+      red hot pepper: location = {room = kitchen, in = fridge}
+      white onion: location = {room = kitchen, in = fridge}
+      raw egg: location = {room = kitchen, in = fridge}
+      carrot: location = {room = kitchen, in = fridge}
+      water: location = {room = kitchen, in = fridge}
+    thought: I need the exact recipe before preparing anything, and the cookbook is
+      right here on the table, so the best next step is to examine the cookbook.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: parsley Directions: chop
+      the parsley prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. The
+      fridge contains a chopped parsley, a red onion, a red hot pepper, a white onion,
+      a raw egg, a carrot and some water. You see an oven. The oven is empty! This
+      is the worst thing that could possibly happen, ever! You bend down to tie your
+      shoe. When you stand up, you notice a table! The table is massive. On the table
+      you make out a cookbook. Classic TextWorld. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you can see a knife. You see a stove. The stove is conventional. But there isn't
+      a thing on it.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: 'examine cookbook → failure = recipe read: parsley, chop parsley, prepare
+      meal'
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [ ] Prepare the meal
+        - [ ] Take the chopped parsley from the fridge
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: 'recipe 1: ingredients = {parsley}, steps = {1. chop the parsley, 2. prepare
+      meal}'
+    thought: 'The recipe requires parsley and says to chop it, but the available ingredient
+      is already "chopped parsley" in the fridge, so we should simply collect it now
+      and then prepare the meal.
+
+      The recipe needs parsley, and the fridge already contains chopped parsley, so
+      the best next step is to take the chopped parsley from the fridge so we can
+      prepare the meal immediately after.'
+    action: take chopped parsley from fridge
+- step_id: 3
+  env_state:
+    feedback: You take the parsley from the fridge. Your score has just gone up by
+      one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. The
+      fridge contains a red onion, a red hot pepper, a white onion, a raw egg, a carrot
+      and some water. You see an oven. The oven is empty! This is the worst thing
+      that could possibly happen, ever! You bend down to tie your shoe. When you stand
+      up, you notice a table! The table is massive. On the table you make out a cookbook.
+      Classic TextWorld. You rest your hand against a wall, but you miss the wall
+      and fall onto a counter. The counter is vast. On the counter you can see a knife.
+      You see a stove. The stove is conventional. But there isn't a thing on it.
+    inventory: 'You are carrying: a chopped parsley.'
+    items: 1
+    score: 1
+    reward: 0.3333333333333333
+    is_done: false
+  agent_state:
+    summary: take chopped parsley from fridge → inventory += chopped parsley; score
+      += 1
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [ ] Prepare the meal
+        - [x] Take the chopped parsley from the fridge
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: 'chopped parsley: location = inventory'
+    thought: We already have the required ingredient in the needed state—chopped parsley—in
+      inventory, and the recipe’s only remaining step before finishing is to prepare
+      the meal, after which we can eat it.
+    action: prepare meal
+- step_id: 4
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. The
+      fridge contains a red onion, a red hot pepper, a white onion, a raw egg, a carrot
+      and some water. You see an oven. The oven is empty! This is the worst thing
+      that could possibly happen, ever! You bend down to tie your shoe. When you stand
+      up, you notice a table! The table is massive. On the table you make out a cookbook.
+      Classic TextWorld. You rest your hand against a wall, but you miss the wall
+      and fall onto a counter. The counter is vast. On the counter you can see a knife.
+      You see a stove. The stove is conventional. But there isn't a thing on it.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 2
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: prepare meal → inventory += meal; score += 1
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [x] Prepare the meal
+        - [x] Take the chopped parsley from the fridge
+        - [x] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: |-
+      chopped parsley:
+      meal: location = inventory
+    thought: The meal is already prepared and in inventory; the only remaining objective
+      is to eat it to finish the task.
+    action: eat meal
+- step_id: 5
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 3 out of a possible 3, in 5 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. The
+      fridge contains a red onion, a red hot pepper, a white onion, a raw egg, a carrot
+      and some water. You see an oven. The oven is empty! This is the worst thing
+      that could possibly happen, ever! You bend down to tie your shoe. When you stand
+      up, you notice a table! The table is massive. On the table you make out a cookbook.
+      Classic TextWorld. You rest your hand against a wall, but you miss the wall
+      and fall onto a counter. The counter is vast. On the counter you can see a knife.
+      You see a stove. The stove is conventional. But there isn't a thing on it.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 3
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: eat meal → inventory -= meal; score += 1
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [x] Prepare the meal
+        - [x] Take the chopped parsley from the fridge
+        - [x] Prepare meal
+      - [x] Eat the meal
+        - [x] Eat the meal
+    memory: 'meal: location = eaten'
+    thought: The task is complete with full score and the game is awaiting a post-game
+      choice, so the best next action is to quit to end the episode cleanly.
+    action: quit

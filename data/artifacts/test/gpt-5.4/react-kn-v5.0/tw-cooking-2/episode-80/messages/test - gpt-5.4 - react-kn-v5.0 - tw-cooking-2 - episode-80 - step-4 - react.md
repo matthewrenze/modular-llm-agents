@@ -1,0 +1,68 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 64
+Environment:
+  Location: Kitchen
+  Description: You've entered a kitchen. You hear a noise behind you and spin around, but you can't see anything other than a fridge. You can see a closed oven. You can see a table. On the table you see a cookbook. You can see a counter. The counter is vast. On the counter you see a yellow apple, a tomato, a red hot pepper, a green hot pepper and a knife. Something scurries by right in the corner of your eye. Probably nothing. You rest your hand against a wall, but you miss the wall and fall onto a stove. But the thing is empty, unfortunately. Silly stove, silly, empty, good for nothing stove.
+  Inventory: You are carrying: a yellow onion, a raw purple potato, a white onion, a raw yellow potato, a raw white tuna and a red onion.
+  Capacity: 6 of 5 items
+  Score: 0 of 15
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the correct meal, I should first read the cookbook on the table to learn the recipe and required preparation steps.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 64
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: carrot orange bell pepper purple potato yellow onion yellow apple Directions: dice the carrot fry the carrot chop the orange bell pepper fry the orange bell pepper chop the purple potato roast the purple potato dice the yellow onion fry the yellow onion slice the yellow apple roast the yellow apple prepare meal
+  Location: Kitchen
+  Description: You've entered a kitchen. You hear a noise behind you and spin around, but you can't see anything other than a fridge. You can see a closed oven. You can see a table. On the table you see a cookbook. You can see a counter. The counter is vast. On the counter you see a yellow apple, a tomato, a red hot pepper, a green hot pepper and a knife. Something scurries by right in the corner of your eye. Probably nothing. You rest your hand against a wall, but you miss the wall and fall onto a stove. But the thing is empty, unfortunately. Silly stove, silly, empty, good for nothing stove.
+  Inventory: You are carrying: a yellow onion, a raw purple potato, a white onion, a raw yellow potato, a raw white tuna and a red onion.
+  Capacity: 6 of 5 items
+  Score: 0 of 15
+  Done: False
+
+
+
+--- assistant ---
+Thought: I have some needed ingredients already, including the yellow onion and purple potato, and I see the yellow apple and knife here; first I should take the knife so I can prepare ingredients.
+Action: take knife from counter
+
+--- user ---
+Step: 3 of 64
+Environment:
+  Feedback: You're carrying too many things already.
+  Location: Kitchen
+  Description: You've entered a kitchen. You hear a noise behind you and spin around, but you can't see anything other than a fridge. You can see a closed oven. You can see a table. On the table you see a cookbook. You can see a counter. The counter is vast. On the counter you see a yellow apple, a tomato, a red hot pepper, a green hot pepper and a knife. Something scurries by right in the corner of your eye. Probably nothing. You rest your hand against a wall, but you miss the wall and fall onto a stove. But the thing is empty, unfortunately. Silly stove, silly, empty, good for nothing stove.
+  Inventory: You are carrying: a yellow onion, a raw purple potato, a white onion, a raw yellow potato, a raw white tuna and a red onion.
+  Capacity: 6 of 5 items
+  Score: 0 of 15
+  Done: False
+
+
+
+--- assistant ---
+Thought: I'm over capacity, so I should drop an unneeded item; the raw white tuna is not part of the recipe and is the best thing to discard first.
+Action: drop raw white tuna
+
+--- user ---
+Step: 4 of 64
+Environment:
+  Feedback: You drop the white tuna on the ground.
+  Location: Kitchen
+  Description: You've entered a kitchen. You hear a noise behind you and spin around, but you can't see anything other than a fridge. You can see a closed oven. You can see a table. On the table you see a cookbook. You can see a counter. The counter is vast. On the counter you see a yellow apple, a tomato, a red hot pepper, a green hot pepper and a knife. Something scurries by right in the corner of your eye. Probably nothing. You rest your hand against a wall, but you miss the wall and fall onto a stove. But the thing is empty, unfortunately. Silly stove, silly, empty, good for nothing stove. There is a raw white tuna on the floor.
+  Inventory: You are carrying: a yellow onion, a raw purple potato, a white onion, a raw yellow potato and a red onion.
+  Capacity: 5 of 5 items
+  Score: 0 of 15
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now that I have room, I should take the knife from the counter to perform the required cutting tasks.
+Action: take knife from counter
+

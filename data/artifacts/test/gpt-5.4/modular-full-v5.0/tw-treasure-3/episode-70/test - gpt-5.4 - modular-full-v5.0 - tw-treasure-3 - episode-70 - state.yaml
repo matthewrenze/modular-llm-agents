@@ -1,0 +1,702 @@
+task_state:
+  task: Who's got a virtual machine and is about to play through an life changing
+    round of TextWorld? You do! Here is your task for today. First of all, try to
+    go to the east. Following that, go south. With that over with, head west. If you
+    can get around to doing that, make an effort to venture west. With that over with,
+    go west. And then, take a trip south. And then, move south. With that accomplished,
+    try to move east. After that, go to the north. That done, attempt to go to the
+    east. Following that, venture east. Next, head east. And then, make an effort
+    to venture north. And then, lift the loaf of bread from the floor of the cellar.
+    Once that's all handled, you can stop!
+  step_id: 15
+  max_steps: 21
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Follow the route to the cellar\n  - [x] Go east\n  - [x] Go south\n \
+  \ - [x] Go west\n  - [x] Go west\n  - [x] Go west\n  - [x] Go south\n  - [x] Go\
+  \ south\n  - [x] Go east\n  - [x] Go north\n  - [x] Go east\n  - [x] Go east\n \
+  \ - [x] Go east\n  - [x] Go north\n- [x] Take the loaf of bread\n  - [x] Take the\
+  \ loaf of bread from the floor"
+memories:
+  laundry place: rooms = {east = spare room, west = ?}
+  spare room: rooms = {south = shower, west = laundry place}
+  shower: rooms = {north = bedchamber, south = ?, east = ?, west = spare room}
+  bedchamber: rooms = {east = ?, south = ?, west = shower, north = salon}
+  salon: rooms = {north = ?, south = bedchamber, east = playroom, west = ?}
+  playroom: rooms = {east = ?, south = pantry, west = salon}
+  pantry: rooms = {north = ?, south = lounge, east = playroom}
+  lounge: rooms = {north = laundromat, east = pantry}
+  laundromat: rooms = {north = cookery, east = ?, west = ?}
+  cubicle: rooms = {north = ?, south = cookery, east = ?, west = ?}
+  cookhouse: rooms = {north = cubicle, south = laundromat, east = steam room, west
+    = ?}
+  steam room: rooms = {north = ?, south = cellar, west = cookhouse}
+  cellar: rooms = {north = steam room, south = ?, west = ?}
+  loaf of bread: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Laundry Place
+    description: You arrive in a laundry place. You can barely contain your excitement.
+      You make out a trunk. I mean, just wow! Isn't TextWorld just the best? You don't
+      like doors? Why not try going east, that entranceway is unblocked. You need
+      an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = laundry place
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: 'laundry place: rooms = {east = ?, west = ?}'
+    thought: The task is a fixed navigation sequence ending with taking bread in the
+      cellar; from the laundry place the first required move is east, which is available,
+      so we should start following the route exactly by going east.
+    action: go east
+- step_id: 2
+  env_state:
+    feedback: Well, here we are in the spare room. You can make out a safe. What a
+      letdown! The safe is empty! You can see a stand. But there isn't a thing on
+      it. There is an unblocked exit to the south. You need an unblocked exit? You
+      should try going west.
+    location: Spare Room
+    description: Well, here we are in the spare room. You can make out a safe. What
+      a letdown! The safe is empty! You can see a stand. But there isn't a thing on
+      it. There is an unblocked exit to the south. You need an unblocked exit? You
+      should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = spare room
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      laundry place: rooms = {east = spare room, west = ?}
+      spare room: rooms = {south = ?, west = laundry place}
+    thought: We are following a prescribed path. From the spare room, the next required
+      move is south, and the description confirms there is an unblocked exit to the
+      south, so we should continue by going south.
+    action: go south
+- step_id: 3
+  env_state:
+    feedback: You are in a shower. A standard one. Let's see what's in here. You scan
+      the room, seeing a basket. Empty! What kind of nightmare TextWorld is this?
+      You can see a case. The case is empty, what a horrible day! You can make out
+      a closed cabinet close by. You need an unblocked exit? You should try going
+      east. There is an unguarded exit to the north. There is an exit to the south.
+      Don't worry, it is unguarded. You need an unblocked exit? You should try going
+      west.
+    location: Shower
+    description: You are in a shower. A standard one. Let's see what's in here. You
+      scan the room, seeing a basket. Empty! What kind of nightmare TextWorld is this?
+      You can see a case. The case is empty, what a horrible day! You can make out
+      a closed cabinet close by. You need an unblocked exit? You should try going
+      east. There is an unguarded exit to the north. There is an exit to the south.
+      Don't worry, it is unguarded. You need an unblocked exit? You should try going
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = shower
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      spare room: rooms = {south = shower, west = laundry place}
+      shower: rooms = {north = ?, south = ?, east = ?, west = spare room}
+    thought: We are still executing the given path step by step; from the shower the
+      next required move is west, and the description explicitly says west is an unblocked
+      exit, so we should go west now.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: I am sorry to announce that you are now in the bedchamber. You make
+      out an opened portmanteau. The portmanteau is empty, what a horrible day! You
+      make out a couch. Unfortunately, there isn't a thing on it. You don't like doors?
+      Why not try going east, that entranceway is unguarded. You need an unguarded
+      exit? You should try going south. You need an unblocked exit? You should try
+      going west.
+    location: Bedchamber
+    description: I am sorry to announce that you are now in the bedchamber. You make
+      out an opened portmanteau. The portmanteau is empty, what a horrible day! You
+      make out a couch. Unfortunately, there isn't a thing on it. You don't like doors?
+      Why not try going east, that entranceway is unguarded. You need an unguarded
+      exit? You should try going south. You need an unblocked exit? You should try
+      going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = bedchamber
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      bedchamber: rooms = {east = ?, south = ?, west = shower}
+      shower: rooms = {north = bedchamber, south = ?, east = ?, west = spare room}
+    thought: We are following the prescribed route exactly. We have completed east,
+      south, west, and are now in the bedchamber; the next required move is west again,
+      and west is available here, so the best next step is to go west.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: You arrive in a salon. A standard kind of place. You don't like doors?
+      Why not try going east, that entranceway is unguarded. You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an unblocked
+      exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+    location: Salon
+    description: You arrive in a salon. A standard kind of place. You don't like doors?
+      Why not try going east, that entranceway is unguarded. You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an unblocked
+      exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = salon
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      bedchamber: rooms = {east = ?, south = ?, west = shower, north = salon}
+      salon: rooms = {north = ?, south = bedchamber, east = ?, west = ?}
+    thought: We have followed the route through east, south, west, west and are now
+      in the salon; the next required move is west again, and west is available here,
+      so we should continue by going west.
+    action: go west
+- step_id: 6
+  env_state:
+    feedback: You are in a playroom. A normal kind of place. You need an unblocked
+      exit? You should try going east. There is an exit to the south. Don't worry,
+      it is unblocked.
+    location: Playroom
+    description: You are in a playroom. A normal kind of place. You need an unblocked
+      exit? You should try going east. There is an exit to the south. Don't worry,
+      it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = playroom
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      playroom: rooms = {east = ?, south = ?, west = salon}
+      salon: rooms = {north = ?, south = bedchamber, east = playroom, west = ?}
+    thought: We have completed the first five required moves and are now in the playroom;
+      the next step in the prescribed route is to go south, and the playroom has an
+      unblocked south exit, so we should continue south.
+    action: go south
+- step_id: 7
+  env_state:
+    feedback: You are in a standard kind of place. That is to say, you're in a pantry.
+      The room seems oddly familiar, as though it were only superficially different
+      from the other rooms in the building. You make out a shelf. The shelf is typical.
+      But the thing hasn't got anything on it. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unblocked.
+      There is an exit to the south. Don't worry, it is unguarded.
+    location: Pantry
+    description: You are in a standard kind of place. That is to say, you're in a
+      pantry. The room seems oddly familiar, as though it were only superficially
+      different from the other rooms in the building. You make out a shelf. The shelf
+      is typical. But the thing hasn't got anything on it. There is an exit to the
+      east. Don't worry, it is unblocked. There is an exit to the north. Don't worry,
+      it is unblocked. There is an exit to the south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = pantry
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      pantry: rooms = {north = ?, south = ?, east = playroom}
+      playroom: rooms = {east = ?, south = pantry, west = salon}
+    thought: We are in the pantry after completing the first south from playroom;
+      the scripted route says the next move is to go south again, and the pantry description
+      confirms an unblocked south exit, so continue south to stay on the required
+      path.
+    action: go south
+- step_id: 8
+  env_state:
+    feedback: This might come as a shock to you, but you've just walked into a lounge.
+      You don't like doors? Why not try going east, that entranceway is unguarded.
+      There is an unguarded exit to the north.
+    location: Lounge
+    description: This might come as a shock to you, but you've just walked into a
+      lounge. You don't like doors? Why not try going east, that entranceway is unguarded.
+      There is an unguarded exit to the north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = lounge
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      pantry: rooms = {north = ?, south = lounge, east = playroom}
+      lounge: rooms = {north = ?, east = pantry}
+    thought: We’ve completed the route through the second south and are now in the
+      lounge; per the required path the next move is to go east, and the lounge description
+      confirms an unguarded east exit, so continue east.
+    action: go east
+- step_id: 9
+  env_state:
+    feedback: You've just walked into a laundromat. If you haven't noticed it already,
+      there seems to be something there by the wall, it's a bench. The bench is normal.
+      The bench appears to be empty. Hm. Oh well You need an unguarded exit? You should
+      try going east. You need an unguarded exit? You should try going north. You
+      need an unblocked exit? You should try going west.
+    location: Laundromat
+    description: You've just walked into a laundromat. If you haven't noticed it already,
+      there seems to be something there by the wall, it's a bench. The bench is normal.
+      The bench appears to be empty. Hm. Oh well You need an unguarded exit? You should
+      try going east. You need an unguarded exit? You should try going north. You
+      need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = laundromat
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      laundromat: rooms = {north = ?, east = ?, west = ?}
+      lounge: rooms = {north = laundromat, east = pantry}
+    thought: The last required move east succeeded and put us in the laundromat; according
+      to the route, the next step is go north, and the laundromat description explicitly
+      lists an unguarded north exit, so we should continue north.
+    action: go north
+- step_id: 10
+  env_state:
+    feedback: You arrive in a cookery. A typical kind of place. Let's see what's in
+      here. You lean against the wall, inadvertently pressing a secret button. The
+      wall opens up to reveal a rack. The rack is ordinary. But the thing hasn't got
+      anything on it. You need an unguarded exit? You should try going east. There
+      is an exit to the north. Don't worry, it is unguarded. There is an unblocked
+      exit to the south. You need an unblocked exit? You should try going west.
+    location: Cookery
+    description: You arrive in a cookery. A typical kind of place. Let's see what's
+      in here. You lean against the wall, inadvertently pressing a secret button.
+      The wall opens up to reveal a rack. The rack is ordinary. But the thing hasn't
+      got anything on it. You need an unguarded exit? You should try going east. There
+      is an exit to the north. Don't worry, it is unguarded. There is an unblocked
+      exit to the south. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cookery
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      cookery: rooms = {north = ?, south = laundromat, east = ?, west = ?}
+      laundromat: rooms = {north = cookery, east = ?, west = ?}
+    thought: We're on the prescribed route and have completed the north move into
+      the cookery; the next required action is go east, and the cookery description
+      explicitly says there is an unguarded east exit, so we should continue east.
+    action: go east
+- step_id: 11
+  env_state:
+    feedback: Well, here we are in a cubicle. You see a mantelpiece. Make a note of
+      this, you might have to put stuff on or in it later on. The mantelpiece is usual.
+      But the thing is empty. You need an unguarded exit? You should try going east.
+      There is an unblocked exit to the north. There is an exit to the south. Don't
+      worry, it is unblocked. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    location: Cubicle
+    description: Well, here we are in a cubicle. You see a mantelpiece. Make a note
+      of this, you might have to put stuff on or in it later on. The mantelpiece is
+      usual. But the thing is empty. You need an unguarded exit? You should try going
+      east. There is an unblocked exit to the north. There is an exit to the south.
+      Don't worry, it is unblocked. You don't like doors? Why not try going west,
+      that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = cubicle
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      cookery: rooms = {north = cubicle, south = laundromat, east = ?, west = ?}
+      cubicle: rooms = {north = ?, south = cookery, east = ?, west = ?}
+    thought: We are still following the required path exactly; from the cubicle, the
+      next instructed move is go east, and the room description confirms there is
+      an east exit, so we should continue east.
+    action: go east
+- step_id: 12
+  env_state:
+    feedback: You arrive in a cookhouse. An ordinary kind of place. You decide to
+      start listing off everything you see in the room, as if you were in a text adventure.
+      You make out a closed freezer. Oh, great. Here's a table. The table appears
+      to be empty. Hey, want to see a saucepan? Look over there, a saucepan. Looks
+      like someone's already been here and taken everything off it, though. There
+      is an exit to the east. Don't worry, it is unblocked. There is an exit to the
+      north. Don't worry, it is unblocked. There is an unblocked exit to the south.
+      There is an exit to the west. Don't worry, it is unblocked.
+    location: Cookhouse
+    description: You arrive in a cookhouse. An ordinary kind of place. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You make out a closed freezer. Oh, great. Here's a table. The table
+      appears to be empty. Hey, want to see a saucepan? Look over there, a saucepan.
+      Looks like someone's already been here and taken everything off it, though.
+      There is an exit to the east. Don't worry, it is unblocked. There is an exit
+      to the north. Don't worry, it is unblocked. There is an unblocked exit to the
+      south. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = cookhouse
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      cookery:
+      cookhouse: rooms = {north = cubicle, south = laundromat, east = ?, west = ?}
+    thought: We have completed the first two east moves after reaching the cookery/cubicle
+      area, and the task’s next required step from the current cookhouse is the third
+      consecutive east; the room description confirms an east exit is available, so
+      continue east to stay on the prescribed route toward the cellar.
+    action: go east
+- step_id: 13
+  env_state:
+    feedback: You've just walked into a steam room. You try to gain information on
+      your surroundings by using a technique you call "looking." You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an exit to
+      the south. Don't worry, it is unguarded. There is an unblocked exit to the west.
+    location: Steam Room
+    description: You've just walked into a steam room. You try to gain information
+      on your surroundings by using a technique you call "looking." You don't like
+      doors? Why not try going north, that entranceway is unblocked. There is an exit
+      to the south. Don't worry, it is unguarded. There is an unblocked exit to the
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = steam room
+    plan: |-
+      - [ ] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      steam room: rooms = {north = ?, south = ?, west = cookhouse}
+      cookhouse: rooms = {north = cubicle, south = laundromat, east = steam room, west = ?}
+    thought: The route says that after the third consecutive east move, the next required
+      move is north; from the steam room there is an unblocked north exit, so we should
+      go north to continue following the prescribed path toward the cellar and the
+      loaf of bread.
+    action: go north
+- step_id: 14
+  env_state:
+    feedback: Ah, the cellar. This is some kind of cellar, really great typical vibes
+      in this place, a wonderful typical atmosphere. You decide to just list off a
+      complete list of everything you see in the room, because hey, why not? There
+      is an open gateway leading north. There is an exit to the south. Don't worry,
+      it is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+      There is a loaf of bread on the floor.
+    location: Cellar
+    description: Ah, the cellar. This is some kind of cellar, really great typical
+      vibes in this place, a wonderful typical atmosphere. You decide to just list
+      off a complete list of everything you see in the room, because hey, why not?
+      There is an open gateway leading north. There is an exit to the south. Don't
+      worry, it is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+      There is a loaf of bread on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cellar
+    plan: |-
+      - [x] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+      - [ ] Take the loaf of bread
+        - [ ] Take the loaf of bread from the floor
+    memory: |-
+      cellar: rooms = {north = steam room, south = ?, west = ?}
+      steam room: rooms = {north = ?, south = cellar, west = cookhouse}
+      loaf of bread: location = {room = cellar, on = floor}
+    thought: 'We need provide reasoning only.
+
+      We have completed the full navigation sequence and are now in the cellar, where
+      the loaf of bread is explicitly on the floor; the task’s final required step
+      is to pick it up, so the best next action is to take the loaf of bread from
+      the floor.'
+    action: take loaf of bread from floor
+- step_id: 15
+  env_state:
+    feedback: You pick up the loaf of bread from the ground. Your score has just gone
+      up by one point. *** The End *** You scored 1 out of a possible 1, in 15 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Cellar
+    description: Ah, the cellar. This is some kind of cellar, really great typical
+      vibes in this place, a wonderful typical atmosphere. You decide to just list
+      off a complete list of everything you see in the room, because hey, why not?
+      There is an open gateway leading north. There is an exit to the south. Don't
+      worry, it is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: 'You are carrying: a loaf of bread.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take loaf of bread from floor → inventory += loaf of bread; score +=
+      1
+    plan: |-
+      - [x] Follow the route to the cellar
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+      - [x] Take the loaf of bread
+        - [x] Take the loaf of bread from the floor
+    memory: 'loaf of bread: location = inventory'
+    thought: 'The task is complete: score is 1/1, Done is true, and the game is prompting
+      for QUIT, so the best next action is to quit to end the episode cleanly.'
+    action: quit

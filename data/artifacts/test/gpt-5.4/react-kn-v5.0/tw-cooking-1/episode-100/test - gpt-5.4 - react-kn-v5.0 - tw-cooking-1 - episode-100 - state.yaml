@@ -1,0 +1,336 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 13
+  max_steps: 20
+  max_items: 1
+  max_score: 5
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red hot
+      pepper, a red onion, an orange bell pepper and a knife. You make out a stove.
+      Make a note of this, you might have to put stuff on or in it later on. Unfortunately,
+      there isn't a thing on it. It would have been so cool if there was stuff on
+      the stove.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the required meal, I first need to read the cookbook to learn
+      the recipe and preparation steps.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: red hot pepper Directions:
+      dice the red hot pepper fry the red hot pepper prepare meal'
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red hot
+      pepper, a red onion, an orange bell pepper and a knife. You make out a stove.
+      Make a note of this, you might have to put stuff on or in it later on. Unfortunately,
+      there isn't a thing on it. It would have been so cool if there was stuff on
+      the stove.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe needs only the red hot pepper, and with limited inventory
+      I should first take it from the counter.
+    action: take red hot pepper from counter
+- step_id: 3
+  env_state:
+    feedback: You take the red hot pepper from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion,
+      an orange bell pepper and a knife. You make out a stove. Make a note of this,
+      you might have to put stuff on or in it later on. Unfortunately, there isn't
+      a thing on it. It would have been so cool if there was stuff on the stove.
+    inventory: 'You are carrying: a red hot pepper.'
+    items: 1
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife to dice the pepper, but my inventory is full, so I should
+      free a slot by dropping the pepper temporarily.
+    action: drop red hot pepper
+- step_id: 4
+  env_state:
+    feedback: You drop the red hot pepper on the ground.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion,
+      an orange bell pepper and a knife. You make out a stove. Make a note of this,
+      you might have to put stuff on or in it later on. Unfortunately, there isn't
+      a thing on it. It would have been so cool if there was stuff on the stove. There
+      is a red hot pepper on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that I have a free inventory slot, I should take the knife so I can
+      process the pepper.
+    action: take knife from counter
+- step_id: 5
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove. There is a red
+      hot pepper on the floor.
+    inventory: 'You are carrying: a knife.'
+    items: 1
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To dice the pepper with only one inventory slot, I should try dicing
+      the red hot pepper on the floor using the knife I’m holding.
+    action: dice red hot pepper with knife
+- step_id: 6
+  env_state:
+    feedback: You need to take the red hot pepper first.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove. There is a red
+      hot pepper on the floor.
+    inventory: 'You are carrying: a knife.'
+    items: 1
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Since the pepper must be in my inventory to dice it, I should drop the
+      knife, take the pepper, then I can retrieve the knife afterward.
+    action: drop knife
+- step_id: 7
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove. There is a knife
+      and a red hot pepper on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I need the red hot pepper in my inventory so I can dice it later.
+    action: take red hot pepper
+- step_id: 8
+  env_state:
+    feedback: You pick up the red hot pepper from the ground.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove. There is a knife
+      on the floor.
+    inventory: 'You are carrying: a red hot pepper.'
+    items: 1
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife to dice the pepper, so with one slot I should test whether
+      I can take the knife from the floor while still holding the pepper if it swaps
+      or allows the action.
+    action: take knife
+- step_id: 9
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove.
+    inventory: 'You are carrying: a knife and a red hot pepper.'
+    items: 2
+    score: 1
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Great, I can carry both items, so now I should dice the red hot pepper
+      with the knife.
+    action: dice red hot pepper with knife
+- step_id: 10
+  env_state:
+    feedback: You dice the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove.
+    inventory: 'You are carrying: a knife and a diced red hot pepper.'
+    items: 2
+    score: 2
+    reward: 0.4
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe says to fry the diced red hot pepper, and the stove is the
+      appropriate tool for frying.
+    action: cook diced red hot pepper with stove
+- step_id: 11
+  env_state:
+    feedback: You fried the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove.
+    inventory: 'You are carrying: a knife and a diced fried red hot pepper.'
+    items: 2
+    score: 3
+    reward: 0.6
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The ingredient is fully prepared, so the next step is to assemble it
+      into the final meal.
+    action: prepare meal
+- step_id: 12
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove.
+    inventory: 'You are carrying: a meal and a knife.'
+    items: 2
+    score: 4
+    reward: 0.8
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task says to enjoy the meal once prepared, so I should eat it now.
+    action: eat meal
+- step_id: 13
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 5 out of a possible 5, in 13 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You make another one of your grand eccentric entrances into a kitchen.
+      What's that over there? It looks like it's a fridge, so there's that. You see
+      an oven. You see a table. I guess it's true what they say, if you're looking
+      for a table, go to TextWorld. You see a cookbook on the table. You can make
+      out a counter. The counter is vast. On the counter you can make out a red onion
+      and an orange bell pepper. You make out a stove. Make a note of this, you might
+      have to put stuff on or in it later on. Unfortunately, there isn't a thing on
+      it. It would have been so cool if there was stuff on the stove.
+    inventory: 'You are carrying: a knife.'
+    items: 1
+    score: 5
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task and the game is over, so I should quit.
+    action: quit

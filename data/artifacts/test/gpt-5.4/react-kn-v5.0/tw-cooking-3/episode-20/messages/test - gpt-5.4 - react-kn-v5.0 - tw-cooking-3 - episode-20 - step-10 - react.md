@@ -1,0 +1,170 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 67
+Environment:
+  Location: Bathroom
+  Description: You've entered a bathroom. You can see a toilet. The toilet is white. The toilet appears to be empty. You don't like doors? Why not try going east, that entranceway is not blocked by one.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to get to the kitchen and read the cookbook for the recipe. From the bathroom, the only available exit is east, so I should go east first to explore toward the kitchen.
+Action: go east
+
+--- user ---
+Step: 2 of 67
+Environment:
+  Feedback: Well how about that, you are in the place we're calling the corridor. You can barely contain your excitement. You need an exit without a door? You should try going south. You need an exit without a door? You should try going west.
+  Location: Corridor
+  Description: Well how about that, you are in the place we're calling the corridor. You can barely contain your excitement. You need an exit without a door? You should try going south. You need an exit without a door? You should try going west.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to find the kitchen to check the cookbook. From the corridor I can go south or west; west only returns to the bathroom, so I should explore south.
+Action: go south
+
+--- user ---
+Step: 3 of 67
+Environment:
+  Feedback: You find yourself in a bedroom. A normal kind of place. Oh wow! Is that what I think it is? It is! It's a bed. The bed is large. However, the bed, like an empty bed, has nothing on it. There is an exit to the north. Don't worry, there is no door. There is an exit to the west. Don't worry, there is no door.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal kind of place. Oh wow! Is that what I think it is? It is! It's a bed. The bed is large. However, the bed, like an empty bed, has nothing on it. There is an exit to the north. Don't worry, there is no door. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The bedroom is not useful for cooking. I should continue exploring, and the new direction here is west.
+Action: go west
+
+--- user ---
+Step: 4 of 67
+Environment:
+  Feedback: You've just shown up in a livingroom. You make out a sofa. The sofa is comfy. But the thing hasn't got anything on it. What, you think everything in TextWorld should have stuff on it? You need an exit without a door? You should try going east. You don't like doors? Why not try going west, that entranceway is not blocked by one.
+  Location: Livingroom
+  Description: You've just shown up in a livingroom. You make out a sofa. The sofa is comfy. But the thing hasn't got anything on it. What, you think everything in TextWorld should have stuff on it? You need an exit without a door? You should try going east. You don't like doors? Why not try going west, that entranceway is not blocked by one.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I still need the kitchen and cookbook. The unexplored direction from the livingroom is west, so I should go there.
+Action: go west
+
+--- user ---
+Step: 5 of 67
+Environment:
+  Feedback: You find yourself in a kitchen. A normal kind of place. Oh, great. Here's a fridge. The light flickers for a second, but nothing else happens. You make out a closed conventional looking oven close by. You rest your hand against a wall, but you miss the wall and fall onto a table. The table is massive. On the table you make out a cookbook. Look over there! a counter. On the counter you make out a green hot pepper, a red hot pepper, a raw yellow potato, a raw purple potato and a knife. You can see a stove. The stove is conventional. But the thing is empty. There is a closed frosted-glass door leading west. You need an exit without a door? You should try going east.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A normal kind of place. Oh, great. Here's a fridge. The light flickers for a second, but nothing else happens. You make out a closed conventional looking oven close by. You rest your hand against a wall, but you miss the wall and fall onto a table. The table is massive. On the table you make out a cookbook. Look over there! a counter. On the counter you make out a green hot pepper, a red hot pepper, a raw yellow potato, a raw purple potato and a knife. You can see a stove. The stove is conventional. But the thing is empty. There is a closed frosted-glass door leading west. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I found the kitchen, and the task says to check the cookbook for the recipe first. I should examine the cookbook.
+Action: examine cookbook
+
+--- user ---
+Step: 6 of 67
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: green hot pepper orange bell pepper carrot white onion red hot pepper Directions: dice the green hot pepper fry the green hot pepper chop the orange bell pepper fry the orange bell pepper dice the carrot fry the carrot slice the white onion fry the white onion dice the red hot pepper fry the red hot pepper prepare meal
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A normal kind of place. Oh, great. Here's a fridge. The light flickers for a second, but nothing else happens. You make out a closed conventional looking oven close by. You rest your hand against a wall, but you miss the wall and fall onto a table. The table is massive. On the table you make out a cookbook. Look over there! a counter. On the counter you make out a green hot pepper, a red hot pepper, a raw yellow potato, a raw purple potato and a knife. You can see a stove. The stove is conventional. But the thing is empty. There is a closed frosted-glass door leading west. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe needs ingredients and the knife is required for prep. I already have the carrot, and I can start by taking the knife from the counter.
+Action: take knife from counter
+
+--- user ---
+Step: 7 of 67
+Environment:
+  Feedback: You take the knife from the counter.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A normal kind of place. Oh, great. Here's a fridge. The light flickers for a second, but nothing else happens. You make out a closed conventional looking oven close by. You rest your hand against a wall, but you miss the wall and fall onto a table. The table is massive. On the table you make out a cookbook. Look over there! a counter. On the counter you make out a green hot pepper, a red hot pepper, a raw yellow potato and a raw purple potato. You can see a stove. The stove is conventional. But the thing is empty. There is a closed frosted-glass door leading west. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a knife, a carrot and a yellow apple.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to collect the recipe ingredients in the kitchen before preparing and cooking them. The green hot pepper is on the counter, so I should take it.
+Action: take green hot pepper from counter
+
+--- user ---
+Step: 8 of 67
+Environment:
+  Feedback: You take the green hot pepper from the counter. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A normal kind of place. Oh, great. Here's a fridge. The light flickers for a second, but nothing else happens. You make out a closed conventional looking oven close by. You rest your hand against a wall, but you miss the wall and fall onto a table. The table is massive. On the table you make out a cookbook. Look over there! a counter. On the counter you make out a red hot pepper, a raw yellow potato and a raw purple potato. You can see a stove. The stove is conventional. But the thing is empty. There is a closed frosted-glass door leading west. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a green hot pepper, a knife, a carrot and a yellow apple.
+  Capacity: 4 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The other hot pepper needed by the recipe is also on the counter, and I still have room for one more item, so I should take the red hot pepper now.
+Action: take red hot pepper from counter
+
+--- user ---
+Step: 9 of 67
+Environment:
+  Feedback: You take the red hot pepper from the counter. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A normal kind of place. Oh, great. Here's a fridge. The light flickers for a second, but nothing else happens. You make out a closed conventional looking oven close by. You rest your hand against a wall, but you miss the wall and fall onto a table. The table is massive. On the table you make out a cookbook. Look over there! a counter. On the counter you make out a raw yellow potato and a raw purple potato. You can see a stove. The stove is conventional. But the thing is empty. There is a closed frosted-glass door leading west. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a red hot pepper, a green hot pepper, a knife, a carrot and a yellow apple.
+  Capacity: 5 of 5 items
+  Score: 2 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: My inventory is full, and the yellow apple is not part of the recipe. I should free a slot by dropping the yellow apple in the kitchen.
+Action: drop yellow apple
+
+--- user ---
+Step: 10 of 67
+Environment:
+  Feedback: You drop the yellow apple on the ground.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A normal kind of place. Oh, great. Here's a fridge. The light flickers for a second, but nothing else happens. You make out a closed conventional looking oven close by. You rest your hand against a wall, but you miss the wall and fall onto a table. The table is massive. On the table you make out a cookbook. Look over there! a counter. On the counter you make out a raw yellow potato and a raw purple potato. You can see a stove. The stove is conventional. But the thing is empty. There is a closed frosted-glass door leading west. You need an exit without a door? You should try going east. There is a yellow apple on the floor.
+  Inventory: You are carrying: a red hot pepper, a green hot pepper, a knife and a carrot.
+  Capacity: 4 of 5 items
+  Score: 2 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The remaining recipe ingredients, orange bell pepper and white onion, are not visible here. The closed frosted-glass door to the west likely leads to another area, so I should open it.
+Action: open frosted-glass door
+

@@ -1,0 +1,85 @@
+--- user ---
+Task: Who's got a virtual machine and is about to play through an life changing round of TextWorld? You do! Here is your task for today. First of all, try to go to the east. Following that, go south. With that over with, head west. If you can get around to doing that, make an effort to venture west. With that over with, go west. And then, take a trip south. And then, move south. With that accomplished, try to move east. After that, go to the north. That done, attempt to go to the east. Following that, venture east. Next, head east. And then, make an effort to venture north. And then, lift the loaf of bread from the floor of the cellar. Once that's all handled, you can stop!
+Step: 1 of 21
+Environment:
+  Location: Laundry Place
+  Description: You arrive in a laundry place. You can barely contain your excitement. You make out a trunk. I mean, just wow! Isn't TextWorld just the best? You don't like doors? Why not try going east, that entranceway is unblocked. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The task specifies a route starting with going east from the laundry place, so I should follow that exact sequence beginning now.
+Action: go east
+
+--- user ---
+Step: 2 of 21
+Environment:
+  Feedback: Well, here we are in the spare room. You can make out a safe. What a letdown! The safe is empty! You can see a stand. But there isn't a thing on it. There is an unblocked exit to the south. You need an unblocked exit? You should try going west.
+  Location: Spare Room
+  Description: Well, here we are in the spare room. You can make out a safe. What a letdown! The safe is empty! You can see a stand. But there isn't a thing on it. There is an unblocked exit to the south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The instructed path says to go south after going east, and the spare room has an unblocked exit south.
+Action: go south
+
+--- user ---
+Step: 3 of 21
+Environment:
+  Feedback: You are in a shower. A standard one. Let's see what's in here. You scan the room, seeing a basket. Empty! What kind of nightmare TextWorld is this? You can see a case. The case is empty, what a horrible day! You can make out a closed cabinet close by. You need an unblocked exit? You should try going east. There is an unguarded exit to the north. There is an exit to the south. Don't worry, it is unguarded. You need an unblocked exit? You should try going west.
+  Location: Shower
+  Description: You are in a shower. A standard one. Let's see what's in here. You scan the room, seeing a basket. Empty! What kind of nightmare TextWorld is this? You can see a case. The case is empty, what a horrible day! You can make out a closed cabinet close by. You need an unblocked exit? You should try going east. There is an unguarded exit to the north. There is an exit to the south. Don't worry, it is unguarded. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next move in the required sequence is west from the shower.
+Action: go west
+
+--- user ---
+Step: 4 of 21
+Environment:
+  Feedback: I am sorry to announce that you are now in the bedchamber. You make out an opened portmanteau. The portmanteau is empty, what a horrible day! You make out a couch. Unfortunately, there isn't a thing on it. You don't like doors? Why not try going east, that entranceway is unguarded. You need an unguarded exit? You should try going south. You need an unblocked exit? You should try going west.
+  Location: Bedchamber
+  Description: I am sorry to announce that you are now in the bedchamber. You make out an opened portmanteau. The portmanteau is empty, what a horrible day! You make out a couch. Unfortunately, there isn't a thing on it. You don't like doors? Why not try going east, that entranceway is unguarded. You need an unguarded exit? You should try going south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Continuing the exact route, the next command after west is another west.
+Action: go west
+
+--- user ---
+Step: 5 of 21
+Environment:
+  Feedback: You arrive in a salon. A standard kind of place. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an unblocked exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Salon
+  Description: You arrive in a salon. A standard kind of place. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an unblocked exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The planned path requires going west once more from the salon.
+Action: go west
+

@@ -1,0 +1,1721 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 63
+  max_steps: 81
+  max_items: 5
+  max_score: 14
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Driveway
+    description: Well, here we are in the driveway. I guess you better just go and
+      list everything you see here. There is a closed fiberglass door leading north.
+      You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need to reach the kitchen and read the cookbook for the recipe. From
+      the driveway, the description suggests going east as the way forward.
+    action: go east
+- step_id: 2
+  env_state:
+    feedback: You arrive in a street. An ordinary one. There is a closed sliding door
+      leading east. There is an exit to the west.
+    location: Street
+    description: You arrive in a street. An ordinary one. There is a closed sliding
+      door leading east. There is an exit to the west.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The kitchen is likely inside the house, and the only forward path here
+      is through the sliding door to the east, so I should open it.
+    action: open sliding door
+- step_id: 3
+  env_state:
+    feedback: You open sliding door.
+    location: Street
+    description: You arrive in a street. An ordinary one. There is an open sliding
+      door leading east. There is an exit to the west.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that the sliding door is open, I should go east to get inside and
+      continue toward the kitchen.
+    action: go east
+- step_id: 4
+  env_state:
+    feedback: You arrive in a supermarket. A typical kind of place. You can make out
+      a showcase. You wonder idly who left that here. But there isn't a thing on it.
+      You move on, clearly upset by your TextWorld experience. There is an open sliding
+      door leading west.
+    location: Supermarket
+    description: You arrive in a supermarket. A typical kind of place. You can make
+      out a showcase. You wonder idly who left that here. But there isn't a thing
+      on it. You move on, clearly upset by your TextWorld experience. There is an
+      open sliding door leading west.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should explore from here to find the kitchen, and using look may reveal
+      additional exits or details not in the brief description.
+    action: look
+- step_id: 5
+  env_state:
+    feedback: You arrive in a supermarket. A typical kind of place. You can make out
+      a showcase. You wonder idly who left that here. But there isn't a thing on it.
+      You move on, clearly upset by your TextWorld experience. There is an open sliding
+      door leading west.
+    location: Supermarket
+    description: You arrive in a supermarket. A typical kind of place. You can make
+      out a showcase. You wonder idly who left that here. But there isn't a thing
+      on it. You move on, clearly upset by your TextWorld experience. There is an
+      open sliding door leading west.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The supermarket shows no other exits, so this was a dead end. I should
+      go back west and try the other route from the driveway through the fiberglass
+      door.
+    action: go west
+- step_id: 6
+  env_state:
+    feedback: You arrive in a street. An ordinary one. There is an open sliding door
+      leading east. There is an exit to the west.
+    location: Street
+    description: You arrive in a street. An ordinary one. There is an open sliding
+      door leading east. There is an exit to the west.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need to return to the driveway to try the fiberglass door to the north.
+    action: go west
+- step_id: 7
+  env_state:
+    feedback: Well, here we are in the driveway. I guess you better just go and list
+      everything you see here. There is a closed fiberglass door leading north. You
+      need an exit without a door? You should try going east.
+    location: Driveway
+    description: Well, here we are in the driveway. I guess you better just go and
+      list everything you see here. There is a closed fiberglass door leading north.
+      You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The other possible route is the fiberglass door to the north, so I should
+      open it.
+    action: open fiberglass door
+- step_id: 8
+  env_state:
+    feedback: You open fiberglass door.
+    location: Driveway
+    description: Well, here we are in the driveway. I guess you better just go and
+      list everything you see here. There is an open fiberglass door leading north.
+      You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the fiberglass door open, I should go north to continue into the
+      house and find the kitchen.
+    action: go north
+- step_id: 9
+  env_state:
+    feedback: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    location: Corridor
+    description: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the kitchen, and checking the nearby rooms efficiently means exploring
+      one branch; I'll try east first.
+    action: go east
+- step_id: 10
+  env_state:
+    feedback: This might come as a shock to you, but you've just walked into a bathroom.
+      You make out a toilet. But the thing hasn't got anything on it. What, you think
+      everything in TextWorld should have stuff on it? You don't like doors? Why not
+      try going west, that entranceway is not blocked by one.
+    location: Bathroom
+    description: This might come as a shock to you, but you've just walked into a
+      bathroom. You make out a toilet. But the thing hasn't got anything on it. What,
+      you think everything in TextWorld should have stuff on it? You don't like doors?
+      Why not try going west, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The bathroom is not useful for cooking, so I should return to the corridor
+      and explore the north exit instead.
+    action: go west
+- step_id: 11
+  env_state:
+    feedback: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    location: Corridor
+    description: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining unexplored exit from the corridor is north, which is the
+      best chance to reach the kitchen.
+    action: go north
+- step_id: 12
+  env_state:
+    feedback: Well, here we are in the kitchen. You start to take note of what's in
+      the room. You can see a closed fridge. You make out a closed oven. You can see
+      a table. On the table you see a knife. Something scurries by right in the corner
+      of your eye. Probably nothing. Hey, want to see a counter? Look over there,
+      a counter. Now why would someone leave that there? The counter is vast. On the
+      counter you make out a tomato and a cookbook. You see a stove. But there isn't
+      a thing on it. You move on, clearly infuriated by your TextWorld experience.
+      There is a closed plain door leading north. There is a closed patio door leading
+      west. You don't like doors? Why not try going east, that entranceway is not
+      blocked by one. There is an exit to the south.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see a closed fridge. You make out a closed oven. You can
+      see a table. On the table you see a knife. Something scurries by right in the
+      corner of your eye. Probably nothing. Hey, want to see a counter? Look over
+      there, a counter. Now why would someone leave that there? The counter is vast.
+      On the counter you make out a tomato and a cookbook. You see a stove. But there
+      isn't a thing on it. You move on, clearly infuriated by your TextWorld experience.
+      There is a closed plain door leading north. There is a closed patio door leading
+      west. You don't like doors? Why not try going east, that entranceway is not
+      blocked by one. There is an exit to the south.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I’ve reached the kitchen, and the task says to check the cookbook for
+      the recipe first.
+    action: examine cookbook
+- step_id: 13
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: white tuna tomato yellow
+      bell pepper yellow potato purple potato Directions: dice the white tuna fry
+      the white tuna dice the tomato fry the tomato chop the yellow bell pepper grill
+      the yellow bell pepper slice the yellow potato roast the yellow potato chop
+      the purple potato roast the purple potato prepare meal'
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see a closed fridge. You make out a closed oven. You can
+      see a table. On the table you see a knife. Something scurries by right in the
+      corner of your eye. Probably nothing. Hey, want to see a counter? Look over
+      there, a counter. Now why would someone leave that there? The counter is vast.
+      On the counter you make out a tomato and a cookbook. You see a stove. But there
+      isn't a thing on it. You move on, clearly infuriated by your TextWorld experience.
+      There is a closed plain door leading north. There is a closed patio door leading
+      west. You don't like doors? Why not try going east, that entranceway is not
+      blocked by one. There is an exit to the south.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe needs a yellow potato, which I don't have, so I should explore
+      the kitchen further starting with the fridge to find missing ingredients.
+    action: open fridge
+- step_id: 14
+  env_state:
+    feedback: You open the fridge.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is a closed patio door leading west. You don't like doors? Why
+      not try going east, that entranceway is not blocked by one. There is an exit
+      to the south.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The fridge is empty, so the missing yellow potato must be elsewhere;
+      I should explore another nearby room from the kitchen.
+    action: go east
+- step_id: 15
+  env_state:
+    feedback: You've just walked into a livingroom. You can see a sofa. The sofa is
+      comfy. But there isn't a thing on it. You need an exit without a door? You should
+      try going east. There is an exit to the west. Don't worry, there is no door.
+    location: Livingroom
+    description: You've just walked into a livingroom. You can see a sofa. The sofa
+      is comfy. But there isn't a thing on it. You need an exit without a door? You
+      should try going east. There is an exit to the west. Don't worry, there is no
+      door.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The livingroom has no useful items, so I should continue east to search
+      for the missing yellow potato.
+    action: go east
+- step_id: 16
+  env_state:
+    feedback: You've entered a bedroom. I guess you better just go and list everything
+      you see here. Oh, great. Here's a bed. But there isn't a thing on it. You move
+      on, clearly depressed by TextWorld. There is an exit to the west.
+    location: Bedroom
+    description: You've entered a bedroom. I guess you better just go and list everything
+      you see here. Oh, great. Here's a bed. But there isn't a thing on it. You move
+      on, clearly depressed by TextWorld. There is an exit to the west.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This path is another dead end, so I should return to the kitchen and
+      explore a different exit for the missing ingredient.
+    action: go west
+- step_id: 17
+  env_state:
+    feedback: You've just walked into a livingroom. You can see a sofa. The sofa is
+      comfy. But there isn't a thing on it. You need an exit without a door? You should
+      try going east. There is an exit to the west. Don't worry, there is no door.
+    location: Livingroom
+    description: You've just walked into a livingroom. You can see a sofa. The sofa
+      is comfy. But there isn't a thing on it. You need an exit without a door? You
+      should try going east. There is an exit to the west. Don't worry, there is no
+      door.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need to get back to the kitchen to explore the other exits there.
+    action: go west
+- step_id: 18
+  env_state:
+    feedback: Well, here we are in the kitchen. You start to take note of what's in
+      the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is a closed patio door leading west. You don't like doors? Why
+      not try going east, that entranceway is not blocked by one. There is an exit
+      to the south.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is a closed patio door leading west. You don't like doors? Why
+      not try going east, that entranceway is not blocked by one. There is an exit
+      to the south.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the yellow potato, so I'll try the south exit from the kitchen
+      to search more rooms.
+    action: go south
+- step_id: 19
+  env_state:
+    feedback: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    location: Corridor
+    description: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The other branch from the corridor leads to the driveway, and there may
+      be more areas beyond; I'll go south.
+    action: go south
+- step_id: 20
+  env_state:
+    feedback: Well, here we are in the driveway. I guess you better just go and list
+      everything you see here. There is an open fiberglass door leading north. You
+      need an exit without a door? You should try going east.
+    location: Driveway
+    description: Well, here we are in the driveway. I guess you better just go and
+      list everything you see here. There is an open fiberglass door leading north.
+      You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I may have missed something by not using look in key rooms, and the driveway
+      could reveal hidden items or clues, so I should inspect it carefully.
+    action: look
+- step_id: 21
+  env_state:
+    feedback: Well, here we are in the driveway. I guess you better just go and list
+      everything you see here. There is an open fiberglass door leading north. You
+      need an exit without a door? You should try going east.
+    location: Driveway
+    description: Well, here we are in the driveway. I guess you better just go and
+      list everything you see here. There is an open fiberglass door leading north.
+      You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The driveway offers nothing else, so I should search the rooms behind
+      the remaining kitchen doors, starting with the west patio door.
+    action: go north
+- step_id: 22
+  env_state:
+    feedback: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    location: Corridor
+    description: You are in a corridor. An ordinary one. There is an open fiberglass
+      door leading south. You don't like doors? Why not try going east, that entranceway
+      is not blocked by one. There is an exit to the north.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need to return to the kitchen to continue exploring its unopened doors.
+    action: go north
+- step_id: 23
+  env_state:
+    feedback: Well, here we are in the kitchen. You start to take note of what's in
+      the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is a closed patio door leading west. You don't like doors? Why
+      not try going east, that entranceway is not blocked by one. There is an exit
+      to the south.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is a closed patio door leading west. You don't like doors? Why
+      not try going east, that entranceway is not blocked by one. There is an exit
+      to the south.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The closed patio door may lead to an area with the missing yellow potato,
+      so I should open it.
+    action: open patio door
+- step_id: 24
+  env_state:
+    feedback: You open patio door.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is an open patio door leading west. You don't like doors? Why not
+      try going east, that entranceway is not blocked by one. There is an exit to
+      the south.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the patio door open, I should go west to search for the missing
+      yellow potato.
+    action: go west
+- step_id: 25
+  env_state:
+    feedback: You arrive in a backyard. A standard kind of place. You can make out
+      a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see a closed BBQ nearby. There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    location: Backyard
+    description: You arrive in a backyard. A standard kind of place. You can make
+      out a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see a closed BBQ nearby. There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires grilling the yellow bell pepper, and the BBQ is here,
+      but I still need the yellow potato; the south exit is the next place to search.
+    action: go south
+- step_id: 26
+  env_state:
+    feedback: Ah, the garden. This is some kind of garden, really great ordinary vibes
+      in this place, a wonderful ordinary atmosphere. And now, well, you're in it.
+      You begin to take stock of what's here. There is an exit to the north. Don't
+      worry, there is no door. There is a green hot pepper, a red onion and a raw
+      yellow potato on the floor.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a green hot pepper, a red onion and
+      a raw yellow potato on the floor.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I found the missing yellow potato, which is required for the recipe,
+      so I should take it.
+    action: take raw yellow potato
+- step_id: 27
+  env_state:
+    feedback: You're carrying too many things already.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a green hot pepper, a red onion and
+      a raw yellow potato on the floor.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an
+      orange bell pepper.'
+    items: 8
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: My inventory is overloaded, and several items are irrelevant to the recipe.
+      I should free space by dropping an unnecessary item here, starting with the
+      yellow apple.
+    action: drop yellow apple
+- step_id: 28
+  env_state:
+    feedback: You drop the yellow apple on the ground.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a yellow apple, a green hot pepper,
+      a red onion and a raw yellow potato on the floor.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a white onion, a yellow onion, a red apple and an orange bell pepper.'
+    items: 7
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still have too many items, so I should drop another unnecessary ingredient,
+      such as the red apple, before taking the yellow potato.
+    action: drop red apple
+- step_id: 29
+  env_state:
+    feedback: You drop the red apple on the ground.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a red apple, a yellow apple, a green
+      hot pepper, a red onion and a raw yellow potato on the floor.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a white onion, a yellow onion and an orange bell pepper.'
+    items: 6
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need at least one free slot to take the yellow potato, so I should
+      drop another non-recipe item, like the white onion.
+    action: drop white onion
+- step_id: 30
+  env_state:
+    feedback: You drop the white onion on the ground.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a white onion, a red apple, a yellow
+      apple, a green hot pepper, a red onion and a raw yellow potato on the floor.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow onion and an orange bell pepper.'
+    items: 5
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have room, so I should take the required raw yellow potato.
+    action: take raw yellow potato
+- step_id: 31
+  env_state:
+    feedback: You're carrying too many things already.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a white onion, a red apple, a yellow
+      apple, a green hot pepper, a red onion and a raw yellow potato on the floor.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna, a yellow onion and an orange bell pepper.'
+    items: 5
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The inventory limit is 5, so I need one more free slot; the yellow onion
+      is not needed for the recipe, so I should drop it.
+    action: drop yellow onion
+- step_id: 32
+  env_state:
+    feedback: You drop the yellow onion on the ground.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a yellow onion, a white onion, a red
+      apple, a yellow apple, a green hot pepper, a red onion and a raw yellow potato
+      on the floor.
+    inventory: 'You are carrying: a yellow bell pepper, a raw purple potato, a raw
+      white tuna and an orange bell pepper.'
+    items: 4
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I have space, so I should take the required raw yellow potato.
+    action: take raw yellow potato
+- step_id: 33
+  env_state:
+    feedback: You pick up the yellow potato from the ground. Your score has just gone
+      up by one point.
+    location: Garden
+    description: Ah, the garden. This is some kind of garden, really great ordinary
+      vibes in this place, a wonderful ordinary atmosphere. And now, well, you're
+      in it. You begin to take stock of what's here. There is an exit to the north.
+      Don't worry, there is no door. There is a yellow onion, a white onion, a red
+      apple, a yellow apple, a green hot pepper and a red onion on the floor.
+    inventory: 'You are carrying: a raw yellow potato, a yellow bell pepper, a raw
+      purple potato, a raw white tuna and an orange bell pepper.'
+    items: 5
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have all required ingredients except the tomato from the kitchen, so
+      I should return there and cook.
+    action: go north
+- step_id: 34
+  env_state:
+    feedback: You arrive in a backyard. A standard kind of place. You can make out
+      a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see a closed BBQ nearby. There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    location: Backyard
+    description: You arrive in a backyard. A standard kind of place. You can make
+      out a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see a closed BBQ nearby. There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    inventory: 'You are carrying: a raw yellow potato, a yellow bell pepper, a raw
+      purple potato, a raw white tuna and an orange bell pepper.'
+    items: 5
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires grilling the yellow bell pepper on the BBQ, and I
+      am already in the backyard, so I should open the BBQ first.
+    action: open BBQ
+- step_id: 35
+  env_state:
+    feedback: You open the BBQ.
+    location: Backyard
+    description: You arrive in a backyard. A standard kind of place. You can make
+      out a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see an opened BBQ nearby. The BBQ
+      is empty! This is the worst thing that could possibly happen, ever! There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    inventory: 'You are carrying: a raw yellow potato, a yellow bell pepper, a raw
+      purple potato, a raw white tuna and an orange bell pepper.'
+    items: 5
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Before grilling, I need the knife for chopping the yellow bell pepper,
+      so I should go back to the kitchen to get the knife and tomato.
+    action: go east
+- step_id: 36
+  env_state:
+    feedback: Well, here we are in the kitchen. You start to take note of what's in
+      the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is an open patio door leading west. You don't like doors? Why not
+      try going east, that entranceway is not blocked by one. There is an exit to
+      the south.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is an open patio door leading west. You don't like doors? Why not
+      try going east, that entranceway is not blocked by one. There is an exit to
+      the south.
+    inventory: 'You are carrying: a raw yellow potato, a yellow bell pepper, a raw
+      purple potato, a raw white tuna and an orange bell pepper.'
+    items: 5
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife to process ingredients, but my inventory is full; the
+      orange bell pepper is not part of the recipe, so I should drop it here.
+    action: drop orange bell pepper
+- step_id: 37
+  env_state:
+    feedback: You drop the orange bell pepper on the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. On the table you see a knife.
+      Something scurries by right in the corner of your eye. Probably nothing. Hey,
+      want to see a counter? Look over there, a counter. Now why would someone leave
+      that there? The counter is vast. On the counter you make out a tomato and a
+      cookbook. You see a stove. But there isn't a thing on it. You move on, clearly
+      infuriated by your TextWorld experience. There is a closed plain door leading
+      north. There is an open patio door leading west. You don't like doors? Why not
+      try going east, that entranceway is not blocked by one. There is an exit to
+      the south. There is an orange bell pepper on the floor.
+    inventory: 'You are carrying: a raw yellow potato, a yellow bell pepper, a raw
+      purple potato and a raw white tuna.'
+    items: 4
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that I have room, I should take the knife from the table to prepare
+      the ingredients.
+    action: take knife from table
+- step_id: 38
+  env_state:
+    feedback: You take the knife from the table.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a tomato and a cookbook. You see a stove. But there isn't a thing on it.
+      You move on, clearly infuriated by your TextWorld experience. There is a closed
+      plain door leading north. There is an open patio door leading west. You don't
+      like doors? Why not try going east, that entranceway is not blocked by one.
+      There is an exit to the south. There is an orange bell pepper on the floor.
+    inventory: 'You are carrying: a knife, a raw yellow potato, a yellow bell pepper,
+      a raw purple potato and a raw white tuna.'
+    items: 5
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I also need the tomato from the recipe, so I should make room by dropping
+      the knife temporarily since I can pick it back up after taking the tomato.
+    action: drop knife
+- step_id: 39
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a tomato and a cookbook. You see a stove. But there isn't a thing on it.
+      You move on, clearly infuriated by your TextWorld experience. There is a closed
+      plain door leading north. There is an open patio door leading west. You don't
+      like doors? Why not try going east, that entranceway is not blocked by one.
+      There is an exit to the south. There is a knife and an orange bell pepper on
+      the floor.
+    inventory: 'You are carrying: a raw yellow potato, a yellow bell pepper, a raw
+      purple potato and a raw white tuna.'
+    items: 4
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With one free slot, I should take the tomato from the counter since it
+      is required by the recipe.
+    action: take tomato from counter
+- step_id: 40
+  env_state:
+    feedback: You take the tomato from the counter. Your score has just gone up by
+      one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a knife and an orange bell pepper on the floor.
+    inventory: 'You are carrying: a tomato, a raw yellow potato, a yellow bell pepper,
+      a raw purple potato and a raw white tuna.'
+    items: 5
+    score: 2
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife again to cut ingredients, so I should free a slot by
+      performing a cooking action that transforms a held ingredient without adding
+      items; first, I can slice the yellow potato with the knife only if I have it,
+      so instead I should drop a processed-later item temporarily, such as the raw
+      white tuna, to pick up the knife.
+    action: drop raw white tuna
+- step_id: 41
+  env_state:
+    feedback: You drop the white tuna on the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna, a knife and an orange bell pepper
+      on the floor.
+    inventory: 'You are carrying: a tomato, a raw yellow potato, a yellow bell pepper
+      and a raw purple potato.'
+    items: 4
+    score: 2
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that I have space, I should pick the knife back up to start preparing
+      the ingredients.
+    action: take knife
+- step_id: 42
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a tomato, a raw yellow potato, a yellow
+      bell pepper and a raw purple potato.'
+    items: 5
+    score: 2
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have the knife and several ingredients in inventory, so I should start
+      the required prep by dicing the tomato.
+    action: dice tomato with knife
+- step_id: 43
+  env_state:
+    feedback: You dice the tomato. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced tomato, a raw yellow potato, a
+      yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 3
+    reward: 0.21428571428571427
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe next needs the tomato fried, and the stove is here in the
+      kitchen, so I should fry the diced tomato.
+    action: cook diced tomato with stove
+- step_id: 44
+  env_state:
+    feedback: You fried the tomato. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a raw yellow potato,
+      a yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 4
+    reward: 0.2857142857142857
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should continue with another ingredient already in inventory by chopping
+      the yellow bell pepper.
+    action: chop yellow bell pepper with knife
+- step_id: 45
+  env_state:
+    feedback: You chop the yellow bell pepper. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a raw yellow potato,
+      a chopped yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 5
+    reward: 0.35714285714285715
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The chopped yellow bell pepper now needs to be grilled on the BBQ in
+      the backyard, so I should go west there.
+    action: go west
+- step_id: 46
+  env_state:
+    feedback: You arrive in a backyard. A standard kind of place. You can make out
+      a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see an opened BBQ nearby. The BBQ
+      is empty! This is the worst thing that could possibly happen, ever! There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    location: Backyard
+    description: You arrive in a backyard. A standard kind of place. You can make
+      out a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see an opened BBQ nearby. The BBQ
+      is empty! This is the worst thing that could possibly happen, ever! There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a raw yellow potato,
+      a chopped yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 5
+    reward: 0.35714285714285715
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I am at the BBQ now, so I should grill the chopped yellow bell pepper
+      as required.
+    action: cook chopped yellow bell pepper with BBQ
+- step_id: 47
+  env_state:
+    feedback: You grilled the yellow bell pepper. Your score has just gone up by one
+      point.
+    location: Backyard
+    description: You arrive in a backyard. A standard kind of place. You can make
+      out a patio chair. But the thing is empty. You can see a patio table. The patio
+      table is stylish. But oh no! there's nothing on this piece of junk. Oh! Why
+      couldn't there just be stuff on it? You can see an opened BBQ nearby. The BBQ
+      is empty! This is the worst thing that could possibly happen, ever! There is
+      an open patio door leading east. There is a closed wooden door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a raw yellow potato,
+      a chopped grilled yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 6
+    reward: 0.42857142857142855
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need to slice and roast the yellow potato and chop and roast
+      the purple potato, so I should return to the kitchen by going east.
+    action: go east
+- step_id: 48
+  env_state:
+    feedback: Well, here we are in the kitchen. You start to take note of what's in
+      the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a raw yellow potato,
+      a chopped grilled yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 6
+    reward: 0.42857142857142855
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have the knife and both potatoes in inventory, so I should slice the
+      raw yellow potato next.
+    action: slice raw yellow potato with knife
+- step_id: 49
+  env_state:
+    feedback: You slice the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out a closed oven. You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a sliced raw yellow
+      potato, a chopped grilled yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 7
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The sliced yellow potato now needs to be roasted, which should be done
+      with the oven, so I should open the oven first.
+    action: open oven
+- step_id: 50
+  env_state:
+    feedback: You open the oven.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a sliced raw yellow
+      potato, a chopped grilled yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 7
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the oven open, I should roast the sliced raw yellow potato now.
+    action: cook sliced raw yellow potato with oven
+- step_id: 51
+  env_state:
+    feedback: You roasted the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a sliced roasted
+      yellow potato, a chopped grilled yellow bell pepper and a raw purple potato.'
+    items: 5
+    score: 8
+    reward: 0.5714285714285714
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next I should prepare the purple potato by chopping it with the knife.
+    action: chop raw purple potato with knife
+- step_id: 52
+  env_state:
+    feedback: You chop the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a sliced roasted
+      yellow potato, a chopped grilled yellow bell pepper and a chopped raw purple
+      potato.'
+    items: 5
+    score: 9
+    reward: 0.6428571428571429
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The chopped purple potato now needs to be roasted, and the oven is already
+      open, so I should roast it.
+    action: cook chopped raw purple potato with oven
+- step_id: 53
+  env_state:
+    feedback: You roasted the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a raw white tuna and an orange bell pepper on the
+      floor.
+    inventory: 'You are carrying: a knife, a diced fried tomato, a sliced roasted
+      yellow potato, a chopped grilled yellow bell pepper and a chopped roasted purple
+      potato.'
+    items: 5
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining recipe ingredient is the white tuna on the floor here,
+      so I need space to pick it up; the knife is no longer needed after all cutting
+      is done, so I should drop it.
+    action: drop knife
+- step_id: 54
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a knife, a raw white tuna and an orange bell pepper
+      on the floor.
+    inventory: 'You are carrying: a diced fried tomato, a sliced roasted yellow potato,
+      a chopped grilled yellow bell pepper and a chopped roasted purple potato.'
+    items: 4
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I have room, so I should take the raw white tuna from the floor,
+      since it is required for the meal.
+    action: take raw white tuna
+- step_id: 55
+  env_state:
+    feedback: You pick up the white tuna from the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a knife and an orange bell pepper on the floor.
+    inventory: 'You are carrying: a raw white tuna, a diced fried tomato, a sliced
+      roasted yellow potato, a chopped grilled yellow bell pepper and a chopped roasted
+      purple potato.'
+    items: 5
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The tuna must be diced before frying, which requires the knife, so I
+      need to temporarily free a slot by dropping a finished ingredient and then pick
+      up the knife.
+    action: drop diced fried tomato
+- step_id: 56
+  env_state:
+    feedback: You drop the tomato on the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a diced fried tomato, a knife and an orange bell
+      pepper on the floor.
+    inventory: 'You are carrying: a raw white tuna, a sliced roasted yellow potato,
+      a chopped grilled yellow bell pepper and a chopped roasted purple potato.'
+    items: 4
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With a free slot, I should take the knife so I can dice the tuna.
+    action: take knife
+- step_id: 57
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a diced fried tomato and an orange bell pepper on
+      the floor.
+    inventory: 'You are carrying: a knife, a raw white tuna, a sliced roasted yellow
+      potato, a chopped grilled yellow bell pepper and a chopped roasted purple potato.'
+    items: 5
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I have the knife and tuna, so I should dice the raw white tuna as
+      the recipe requires.
+    action: dice raw white tuna with knife
+- step_id: 58
+  env_state:
+    feedback: You dice the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a diced fried tomato and an orange bell pepper on
+      the floor.
+    inventory: 'You are carrying: a knife, a diced raw white tuna, a sliced roasted
+      yellow potato, a chopped grilled yellow bell pepper and a chopped roasted purple
+      potato.'
+    items: 5
+    score: 11
+    reward: 0.7857142857142857
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The diced tuna now needs to be fried on the stove, so I should fry it.
+    action: cook diced raw white tuna with stove
+- step_id: 59
+  env_state:
+    feedback: You fried the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a diced fried tomato and an orange bell pepper on
+      the floor.
+    inventory: 'You are carrying: a knife, a diced fried white tuna, a sliced roasted
+      yellow potato, a chopped grilled yellow bell pepper and a chopped roasted purple
+      potato.'
+    items: 5
+    score: 12
+    reward: 0.8571428571428571
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: All five recipe ingredients are now prepared, but the fried tomato is
+      on the floor and must be in my inventory for meal preparation, so I should free
+      one slot by dropping the no-longer-needed knife.
+    action: drop knife
+- step_id: 60
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a knife, a diced fried tomato and an orange bell
+      pepper on the floor.
+    inventory: 'You are carrying: a diced fried white tuna, a sliced roasted yellow
+      potato, a chopped grilled yellow bell pepper and a chopped roasted purple potato.'
+    items: 4
+    score: 12
+    reward: 0.8571428571428571
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have room to retrieve the final prepared ingredient needed for
+      the meal, the diced fried tomato.
+    action: take diced fried tomato
+- step_id: 61
+  env_state:
+    feedback: You pick up the tomato from the ground.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a knife and an orange bell pepper on the floor.
+    inventory: 'You are carrying: a diced fried tomato, a diced fried white tuna,
+      a sliced roasted yellow potato, a chopped grilled yellow bell pepper and a chopped
+      roasted purple potato.'
+    items: 5
+    score: 12
+    reward: 0.8571428571428571
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have all required prepared ingredients in my inventory, so I should
+      assemble them into the meal now.
+    action: prepare meal
+- step_id: 62
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a knife and an orange bell pepper on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 13
+    reward: 0.9285714285714286
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared and the goal says to enjoy it, so I should eat the
+      meal.
+    action: eat meal
+- step_id: 63
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 14 out of a possible 14, in 63 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: Well, here we are in the kitchen. You start to take note of what's
+      in the room. You can see an opened fridge. What a letdown! The fridge is empty!
+      You make out an opened oven. The oven is empty! This is the worst thing that
+      could possibly happen, ever! You can see a table. Unfortunately, there isn't
+      a thing on it. Hey, want to see a counter? Look over there, a counter. Now why
+      would someone leave that there? The counter is vast. On the counter you make
+      out a cookbook. You see a stove. But there isn't a thing on it. You move on,
+      clearly infuriated by your TextWorld experience. There is a closed plain door
+      leading north. There is an open patio door leading west. You don't like doors?
+      Why not try going east, that entranceway is not blocked by one. There is an
+      exit to the south. There is a knife and an orange bell pepper on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 14
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task with a perfect score, so I should quit.
+    action: quit

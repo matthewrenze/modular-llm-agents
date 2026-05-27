@@ -1,0 +1,119 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 33
+Environment:
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical one. I guess you better just go and list everything you see here. You can see a fridge. Classic TextWorld. You see an oven. You bend down to tie your shoe. When you stand up, you notice a table! The table is massive. On the table you make out a cookbook. Classic TextWorld. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you can see a tomato, a green hot pepper, a raw purple potato and a knife. You see a stove. The stove is conventional. But there isn't a thing on it.
+  Inventory: You are carrying: a white onion, a yellow apple and a raw yellow potato.
+  Capacity: 3 of 3 items
+  Score: 0 of 8
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the meal, I should first learn the recipe from the cookbook in the kitchen, and since it is on the table I can examine it directly without moving.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 33
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: white onion yellow apple yellow potato Directions: slice the white onion fry the white onion chop the yellow apple roast the yellow apple slice the yellow potato roast the yellow potato prepare meal
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical one. I guess you better just go and list everything you see here. You can see a fridge. Classic TextWorld. You see an oven. You bend down to tie your shoe. When you stand up, you notice a table! The table is massive. On the table you make out a cookbook. Classic TextWorld. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you can see a tomato, a green hot pepper, a raw purple potato and a knife. You see a stove. The stove is conventional. But there isn't a thing on it.
+  Inventory: You are carrying: a white onion, a yellow apple and a raw yellow potato.
+  Capacity: 3 of 3 items
+  Score: 0 of 8
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe needs the white onion sliced and fried first; I already carry the onion, and the knife is on the counter, so I should free up space by dropping an ingredient I won't process immediately, starting with the yellow apple.
+Action: drop yellow apple
+
+--- user ---
+Step: 3 of 33
+Environment:
+  Feedback: You drop the yellow apple on the ground.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical one. I guess you better just go and list everything you see here. You can see a fridge. Classic TextWorld. You see an oven. You bend down to tie your shoe. When you stand up, you notice a table! The table is massive. On the table you make out a cookbook. Classic TextWorld. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you can see a tomato, a green hot pepper, a raw purple potato and a knife. You see a stove. The stove is conventional. But there isn't a thing on it. There is a yellow apple on the floor.
+  Inventory: You are carrying: a white onion and a raw yellow potato.
+  Capacity: 2 of 3 items
+  Score: 0 of 8
+  Done: False
+
+
+
+--- assistant ---
+Thought: I now have room to pick up the knife, which I need to slice and chop the ingredients according to the recipe.
+Action: take knife from counter
+
+--- user ---
+Step: 4 of 33
+Environment:
+  Feedback: You take the knife from the counter.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical one. I guess you better just go and list everything you see here. You can see a fridge. Classic TextWorld. You see an oven. You bend down to tie your shoe. When you stand up, you notice a table! The table is massive. On the table you make out a cookbook. Classic TextWorld. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you can see a tomato, a green hot pepper and a raw purple potato. You see a stove. The stove is conventional. But there isn't a thing on it. There is a yellow apple on the floor.
+  Inventory: You are carrying: a knife, a white onion and a raw yellow potato.
+  Capacity: 3 of 3 items
+  Score: 0 of 8
+  Done: False
+
+
+
+--- assistant ---
+Thought: With the knife in hand and the onion already in my inventory, I should slice the white onion as required by the recipe.
+Action: slice white onion with knife
+
+--- user ---
+Step: 5 of 33
+Environment:
+  Feedback: You slice the white onion. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical one. I guess you better just go and list everything you see here. You can see a fridge. Classic TextWorld. You see an oven. You bend down to tie your shoe. When you stand up, you notice a table! The table is massive. On the table you make out a cookbook. Classic TextWorld. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you can see a tomato, a green hot pepper and a raw purple potato. You see a stove. The stove is conventional. But there isn't a thing on it. There is a yellow apple on the floor.
+  Inventory: You are carrying: a knife, a sliced white onion and a raw yellow potato.
+  Capacity: 3 of 3 items
+  Score: 1 of 8
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next recipe step is to fry the sliced white onion, and the stove is the appropriate tool for frying.
+Action: cook sliced white onion with stove
+
+--- user ---
+Step: 6 of 33
+Environment:
+  Feedback: You fried the white onion. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical one. I guess you better just go and list everything you see here. You can see a fridge. Classic TextWorld. You see an oven. You bend down to tie your shoe. When you stand up, you notice a table! The table is massive. On the table you make out a cookbook. Classic TextWorld. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you can see a tomato, a green hot pepper and a raw purple potato. You see a stove. The stove is conventional. But there isn't a thing on it. There is a yellow apple on the floor.
+  Inventory: You are carrying: a knife, a sliced fried white onion and a raw yellow potato.
+  Capacity: 3 of 3 items
+  Score: 2 of 8
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need the yellow apple next, but inventory is full; the cooked onion is finished for now, so I should drop it to make room.
+Action: drop sliced fried white onion
+
+--- user ---
+Step: 7 of 33
+Environment:
+  Feedback: You drop the white onion on the ground.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical one. I guess you better just go and list everything you see here. You can see a fridge. Classic TextWorld. You see an oven. You bend down to tie your shoe. When you stand up, you notice a table! The table is massive. On the table you make out a cookbook. Classic TextWorld. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you can see a tomato, a green hot pepper and a raw purple potato. You see a stove. The stove is conventional. But there isn't a thing on it. There is a sliced fried white onion and a yellow apple on the floor.
+  Inventory: You are carrying: a knife and a raw yellow potato.
+  Capacity: 2 of 3 items
+  Score: 2 of 8
+  Done: False
+
+
+
+--- assistant ---
+Thought: With space available, I should pick up the yellow apple so I can complete its chop and roast steps.
+Action: take yellow apple
+

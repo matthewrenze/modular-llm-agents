@@ -1,0 +1,100 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! Your first objective is to make
+    an attempt to travel north. Then, lift the coffee cup from the floor of the kitchen.
+    Alright, thanks!
+  step_id: 3
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Attempt to travel north\n  - [x] Go north\n- [x] Take the coffee cup\
+  \ from the kitchen floor\n  - [x] Take the coffee cup from the floor"
+memories:
+  steam room: rooms = {north = kitchen, west = ?}
+  case: location = steam room, state = {closed, locked}
+  kitchen: rooms = {south = steam room}
+  coffee cup: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Steam Room
+    description: Guess what, you are in the place we're calling the steam room. You
+      try to gain information on your surroundings by using a technique you call "looking."
+      You see a cabinet. You see a locked case right there by you. There is an open
+      portal leading west. You need an unblocked exit? You should try going north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = steam room
+    plan: |-
+      - [ ] Attempt to travel north
+        - [ ] Go north
+      - [ ] Take the coffee cup from the kitchen floor
+        - [ ] Go west
+        - [ ] Look
+        - [ ] Take the coffee cup from the floor
+    memory: |-
+      steam room: rooms = {north = ?, west = ?}
+      case: location = steam room, state = {closed, locked}
+    thought: The first objective is explicitly to attempt going north from the steam
+      room, and the room description even suggests trying north. I should do that
+      before anything else; regardless of success, it satisfies the first subgoal
+      and may reveal more about the map.
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You've entered a kitchen. You don't like doors? Why not try going south,
+      that entranceway is unguarded. There is a coffee cup on the floor.
+    location: Kitchen
+    description: You've entered a kitchen. You don't like doors? Why not try going
+      south, that entranceway is unguarded. There is a coffee cup on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = kitchen
+    plan: |-
+      - [x] Attempt to travel north
+        - [x] Go north
+      - [ ] Take the coffee cup from the kitchen floor
+        - [ ] Take the coffee cup from the floor
+    memory: |-
+      steam room: rooms = {north = kitchen, west = ?}
+      kitchen: rooms = {south = steam room}
+      coffee cup: location = {room = kitchen, on = floor}
+    thought: The first objective is complete since going north brought me to the kitchen,
+      and I can now see the coffee cup on the floor here. To finish the task, I should
+      take the coffee cup from the floor.
+    action: take coffee cup from floor
+- step_id: 3
+  env_state:
+    feedback: You pick up the coffee cup from the ground. Your score has just gone
+      up by one point. *** The End *** You scored 1 out of a possible 1, in 3 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Kitchen
+    description: You've entered a kitchen. You don't like doors? Why not try going
+      south, that entranceway is unguarded.
+    inventory: 'You are carrying: a coffee cup.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take coffee cup from floor → inventory += coffee cup; score += 1
+    plan: |-
+      - [x] Attempt to travel north
+        - [x] Go north
+      - [x] Take the coffee cup from the kitchen floor
+        - [x] Take the coffee cup from the floor
+    memory: 'coffee cup: location = inventory'
+    thought: The task is complete with full score and the game is prompting for an
+      end-of-game choice, so the best next step is to quit.
+    action: quit

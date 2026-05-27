@@ -1,0 +1,33 @@
+--- user ---
+Task: Get ready to pick stuff up and put it in places, because you've just entered TextWorld! Here is your task for today. First thing I need you to do is to try to head south. Next, travel east. That done, try to go south. Then, make an effort to take a trip east. And then, take a trip north. With that done, make an attempt to move north. And then, try to head east. After that, try to head south. Then, make an effort to take a trip west. That done, make an effort to head south. Then, take a trip east. And then, go north. And then, make an effort to take a trip east. Okay, and then, make an effort to move north. Once you succeed at that, head north. If you can accomplish that, move north. Once you manage that, venture west. And then, try to go south. After that, make an effort to go to the west. Next, venture south. After that, head south. After that, go south. If you can do that, try to travel west. And then, venture south. Okay, and then, attempt to go to the east. After that, go to the north. With that over with, go west. After that, make an effort to go south. With that done, make an attempt to head west. And then, pick-up the coin from the floor of the recreation zone. Alright, thanks!
+
+History:
+  Step 1: start → location = hot dish-pit
+  Step 2: go south → location = kitchenette
+  Step 3: go east → location = bedchamber
+  Step 4: go south → location = laundry place
+  Step 5: go east → location = serious office
+
+Memories:
+  hot dish-pit: rooms = {north = ?, south = kitchenette}
+  kitchenette: rooms = {east = bedchamber, north = ?, west = hot dish-pit}
+  bedchamber: rooms = {east = ?, south = laundry place, west = kitchenette}
+  laundry place: rooms = {north = bedchamber, east = serious office, south = ?}
+  serious office: rooms = {north = ?, east = ?, west = laundry place}
+
+Step: 6 of 45
+Environment:
+  Feedback: You find yourself in an ordinary kind of place. That is to say, you're in a closet. You need an unguarded exit? You should try going north. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Location: Closet
+  Description: You find yourself in an ordinary kind of place. That is to say, you're in a closet. You need an unguarded exit? You should try going north. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+closet: rooms = {north = ?, south = ?, west = serious office}
+serious office: rooms = {north = ?, east = closet, west = laundry place}
+

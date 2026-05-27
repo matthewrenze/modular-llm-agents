@@ -1,0 +1,29 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First step, go to the north. After that, head west. With that over with, try to head north. After that, pick-up the pizza from the floor of the study. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = restroom
+  Step 2: go north → location = bedroom
+  Step 3: go west → location = garage
+  Step 4: go north → location = study
+
+Step: 4 of 20
+Agent:
+  Thought: The route is complete and the pizza is here on the floor in the study, so the winning action is to take the pizza from the floor.
+  Action: take pizza from floor
+
+Step: 5 of 20
+Environment:
+  Feedback: You pick up the pizza from the ground. Your score has just gone up by one point. *** The End *** You scored 1 out of a possible 1, in 5 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+  Location: Study
+  Description: You've entered a study. There is an exit to the east. Don't worry, it is unguarded. There is an unblocked exit to the south.
+  Inventory: You are carrying: a pizza.
+  Capacity: 1 of 10 items
+  Score: 1 of 1
+  Done: True
+
+
+
+--- assistant ---
+take pizza from floor → inventory += pizza; score += 1
+

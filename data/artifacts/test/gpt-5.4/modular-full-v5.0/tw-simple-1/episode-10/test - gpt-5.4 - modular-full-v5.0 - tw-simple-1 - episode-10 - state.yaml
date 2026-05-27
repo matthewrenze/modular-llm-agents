@@ -1,0 +1,433 @@
+task_state:
+  task: It's time to explore the amazing world of TextWorld! Here is how to play!
+    First of all, open the antique trunk. After that, pick up the old key from the
+    antique trunk. With the old key, make it so that the wooden door in the bedroom
+    is unlocked with the old key. And then, ensure that the wooden door inside the
+    bedroom is open. After opening the wooden door, travel east. After that, travel
+    south. After that, take the tomato plant from the couch. If you can get your hands
+    on the tomato plant, make an attempt to venture north. After that, sit the tomato
+    plant on the stove within the kitchen. Once that's all handled, you can stop!
+  step_id: 10
+  max_steps: 20
+  max_items: 10
+  max_score: 8
+  max_reward: 1.0
+  success: true
+plan: "- [x] Access the old key\n  - [x] Open the antique trunk\n  - [x] Take the\
+  \ old key from the antique trunk\n- [x] Reach the room south of the eastern exit\n\
+  \  - [x] Unlock the wooden door with the old key\n  - [x] Open the wooden door\n\
+  \  - [x] Go east\n  - [x] Go south\n- [x] Move the tomato plant to the kitchen stove\n\
+  \  - [x] Take the tomato plant from the couch\n  - [x] Go north\n  - [x] Put the\
+  \ tomato plant on the stove"
+memories:
+  bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+  wooden door: location = bedroom, direction = east, state = open
+  antique trunk: location = {room = bedroom}, state = {open}
+  old key: location = inventory
+  kitchen: rooms = {west = bedroom, north = ?, south = living room, east = ?}, doors
+    = {west = wooden door, east = screen door}
+  screen door: location = kitchen, direction = east, state = {closed}
+  living room: rooms = {north = kitchen}
+  tomato plant: location = {room = kitchen, on = stove}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Bedroom
+    description: You're now in the bedroom. You can see a closed chest drawer. If
+      you haven't noticed it already, there seems to be something there by the wall,
+      it's an antique trunk. I mean, just wow! Isn't TextWorld just the best? You
+      bend down to tie your shoe. When you stand up, you notice a king-size bed. The
+      king-size bed is ordinary. But the thing hasn't got anything on it. There is
+      a closed wooden door leading east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = bedroom
+    plan: |-
+      - [ ] Access the old key
+        - [ ] Open the antique trunk
+        - [ ] Take the old key from the antique trunk
+      - [ ] Reach the room south of the eastern exit
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+        - [ ] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [ ] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: |-
+      bedroom: rooms = {east = ?}, doors = {east = wooden door}
+      wooden door: location = bedroom, direction = east, state = {closed}
+      antique trunk: location = {room = bedroom}, state = {closed}
+    thought: I need to follow the sequence starting with accessing the old key, and
+      the antique trunk is right here in the bedroom and closed, so the best next
+      step is to open the antique trunk.
+    action: open antique trunk
+- step_id: 2
+  env_state:
+    feedback: You open the antique trunk, revealing an old key. Your score has just
+      gone up by one point.
+    location: Bedroom
+    description: You're now in the bedroom. You can see a closed chest drawer. If
+      you haven't noticed it already, there seems to be something there by the wall,
+      it's an antique trunk. I mean, just wow! Isn't TextWorld just the best? The
+      antique trunk contains an old key. You bend down to tie your shoe. When you
+      stand up, you notice a king-size bed. The king-size bed is ordinary. But the
+      thing hasn't got anything on it. There is a closed wooden door leading east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 1
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: open antique trunk → antique trunk = open; score += 1
+    plan: |-
+      - [ ] Access the old key
+        - [x] Open the antique trunk
+        - [ ] Take the old key from the antique trunk
+      - [ ] Reach the room south of the eastern exit
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+        - [ ] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [ ] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: |-
+      antique trunk: location = {room = bedroom}, state = {open}
+      old key: location = {room = bedroom, in = antique trunk}
+    thought: The trunk is open and the old key is visible inside it, so the next necessary
+      step is to take the old key from the antique trunk so I can use it on the wooden
+      door and continue the required sequence.
+    action: take old key from antique trunk
+- step_id: 3
+  env_state:
+    feedback: You take the old key from the antique trunk. Your score has just gone
+      up by one point.
+    location: Bedroom
+    description: You're now in the bedroom. You can see a closed chest drawer. If
+      you haven't noticed it already, there seems to be something there by the wall,
+      it's an antique trunk. I mean, just wow! Isn't TextWorld just the best? What
+      a letdown! The antique trunk is empty! You bend down to tie your shoe. When
+      you stand up, you notice a king-size bed. The king-size bed is ordinary. But
+      the thing hasn't got anything on it. There is a closed wooden door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 2
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: take old key from antique trunk → inventory += old key; score += 1
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [ ] Reach the room south of the eastern exit
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+        - [ ] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [ ] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: 'old key: location = inventory'
+    thought: I have the old key and am in the bedroom facing the closed wooden door
+      to the east; the required sequence is to unlock that door with the old key before
+      opening it and moving on, so the best next step is to unlock the wooden door
+      now.
+    action: unlock wooden door with old key
+- step_id: 4
+  env_state:
+    feedback: You unlock wooden door. Your score has just gone up by one point.
+    location: Bedroom
+    description: You're now in the bedroom. You can see a closed chest drawer. If
+      you haven't noticed it already, there seems to be something there by the wall,
+      it's an antique trunk. I mean, just wow! Isn't TextWorld just the best? What
+      a letdown! The antique trunk is empty! You bend down to tie your shoe. When
+      you stand up, you notice a king-size bed. The king-size bed is ordinary. But
+      the thing hasn't got anything on it. There is a closed wooden door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 3
+    reward: 0.375
+    is_done: false
+  agent_state:
+    summary: unlock wooden door with old key → wooden door = unlocked; score += 1
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [ ] Reach the room south of the eastern exit
+        - [x] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+        - [ ] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [ ] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: 'wooden door: location = bedroom, direction = east, state = {closed, unlocked}'
+    thought: The wooden door is now unlocked but still closed; to follow the required
+      sequence and reach the later rooms, the best next step is to open the wooden
+      door in the bedroom now.
+    action: open wooden door
+- step_id: 5
+  env_state:
+    feedback: You open wooden door. Your score has just gone up by one point.
+    location: Bedroom
+    description: You're now in the bedroom. You can see a closed chest drawer. If
+      you haven't noticed it already, there seems to be something there by the wall,
+      it's an antique trunk. I mean, just wow! Isn't TextWorld just the best? What
+      a letdown! The antique trunk is empty! You bend down to tie your shoe. When
+      you stand up, you notice a king-size bed. The king-size bed is ordinary. But
+      the thing hasn't got anything on it. There is an open wooden door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 4
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: open wooden door → wooden door = open; score += 1
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [x] Reach the room south of the eastern exit
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+        - [x] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [ ] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: 'wooden door: location = bedroom, direction = east, state = open'
+    thought: The door is open, and the task sequence says to travel east next; that
+      advances us toward the room south of the eastern exit where we should later
+      get the tomato plant and bring it north to the kitchen.
+    action: go east
+- step_id: 6
+  env_state:
+    feedback: You arrive in a kitchen. An ordinary one. You can see a refrigerator.
+      You shudder, but continue examining the room. Oh, great. Here's a counter. Looks
+      like someone's already been here and taken everything off it, though. Look over
+      there! a stove. The stove is typical. The stove appears to be empty. What's
+      the point of an empty stove? You can see a kitchen island. The kitchen island
+      is ordinary. On the kitchen island you see a note. Classic TextWorld. There
+      is a closed screen door leading east. There is an open wooden door leading west.
+      You don't like doors? Why not try going north, that entranceway is unguarded.
+      You don't like doors? Why not try going south, that entranceway is unblocked.
+      Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. An ordinary one. You can see a refrigerator.
+      You shudder, but continue examining the room. Oh, great. Here's a counter. Looks
+      like someone's already been here and taken everything off it, though. Look over
+      there! a stove. The stove is typical. The stove appears to be empty. What's
+      the point of an empty stove? You can see a kitchen island. The kitchen island
+      is ordinary. On the kitchen island you see a note. Classic TextWorld. There
+      is a closed screen door leading east. There is an open wooden door leading west.
+      You don't like doors? Why not try going north, that entranceway is unguarded.
+      You don't like doors? Why not try going south, that entranceway is unblocked.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 5
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: go east → location = kitchen; score += 1
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [ ] Reach the room south of the eastern exit
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+        - [ ] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [ ] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: |-
+      bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+      kitchen: rooms = {west = bedroom, north = ?, south = ?, east = ?}, doors = {east = screen door}
+      screen door: location = kitchen, direction = east, state = {closed}
+    thought: The task explicitly says go south from the kitchen now; that should reach
+      the room with the couch and tomato plant, and following the sequence avoids
+      wasting steps exploring elsewhere.
+    action: go south
+- step_id: 7
+  env_state:
+    feedback: Well, here we are in the living room. You decide to start listing off
+      everything you see in the room, as if you were in a text adventure. What's that
+      over there? It looks like it's a couch. The couch is ordinary. On the couch
+      you can see a tomato plant. You see a low table! You see a remote on the low
+      table. Wow! Just like in the movies! You see a tv. The tv is usual. The tv appears
+      to be empty. You need an unguarded exit? You should try going north. Your score
+      has just gone up by one point.
+    location: Living Room
+    description: Well, here we are in the living room. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. What's
+      that over there? It looks like it's a couch. The couch is ordinary. On the couch
+      you can see a tomato plant. You see a low table! You see a remote on the low
+      table. Wow! Just like in the movies! You see a tv. The tv is usual. The tv appears
+      to be empty. You need an unguarded exit? You should try going north.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 6
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: go south → location = living room; score += 1
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [x] Reach the room south of the eastern exit
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+        - [x] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [ ] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: |-
+      kitchen: rooms = {west = bedroom, north = ?, south = living room, east = ?}, doors = {east = screen door}
+      living room: rooms = {north = kitchen}
+      tomato plant: location = {room = living room, on = couch}
+    thought: The tomato plant is here on the couch, and the remaining required sequence
+      is to take it, go north back to the kitchen, then place it on the stove; the
+      immediate next step is to take the tomato plant from the couch.
+    action: take tomato plant from couch
+- step_id: 8
+  env_state:
+    feedback: You take the tomato plant from the couch. Your score has just gone up
+      by one point.
+    location: Living Room
+    description: Well, here we are in the living room. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. What's
+      that over there? It looks like it's a couch. The couch is ordinary. Unfortunately,
+      there isn't a thing on it. You see a low table! You see a remote on the low
+      table. Wow! Just like in the movies! You see a tv. The tv is usual. The tv appears
+      to be empty. You need an unguarded exit? You should try going north.
+    inventory: 'You are carrying: a tomato plant and an old key.'
+    items: 2
+    score: 7
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: take tomato plant from couch → inventory += tomato plant; score += 1
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [x] Reach the room south of the eastern exit
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+        - [x] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [x] Take the tomato plant from the couch
+        - [ ] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: 'tomato plant: location = inventory'
+    thought: We have the tomato plant in inventory, and the plan requires returning
+      north to the kitchen before placing it on the stove; the best next step is to
+      go north now.
+    action: go north
+- step_id: 9
+  env_state:
+    feedback: You arrive in a kitchen. An ordinary one. You can see a refrigerator.
+      You shudder, but continue examining the room. Oh, great. Here's a counter. Looks
+      like someone's already been here and taken everything off it, though. Look over
+      there! a stove. The stove is typical. The stove appears to be empty. What's
+      the point of an empty stove? You can see a kitchen island. The kitchen island
+      is ordinary. On the kitchen island you see a note. Classic TextWorld. There
+      is a closed screen door leading east. There is an open wooden door leading west.
+      You don't like doors? Why not try going north, that entranceway is unguarded.
+      You don't like doors? Why not try going south, that entranceway is unblocked.
+    location: Kitchen
+    description: You arrive in a kitchen. An ordinary one. You can see a refrigerator.
+      You shudder, but continue examining the room. Oh, great. Here's a counter. Looks
+      like someone's already been here and taken everything off it, though. Look over
+      there! a stove. The stove is typical. The stove appears to be empty. What's
+      the point of an empty stove? You can see a kitchen island. The kitchen island
+      is ordinary. On the kitchen island you see a note. Classic TextWorld. There
+      is a closed screen door leading east. There is an open wooden door leading west.
+      You don't like doors? Why not try going north, that entranceway is unguarded.
+      You don't like doors? Why not try going south, that entranceway is unblocked.
+    inventory: 'You are carrying: a tomato plant and an old key.'
+    items: 2
+    score: 7
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: go north → location = kitchen
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [x] Reach the room south of the eastern exit
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+        - [x] Go south
+      - [ ] Move the tomato plant to the kitchen stove
+        - [x] Take the tomato plant from the couch
+        - [x] Go north
+        - [ ] Put the tomato plant on the stove
+    memory: 'kitchen: rooms = {west = bedroom, north = ?, south = living room, east
+      = ?}, doors = {west = wooden door, east = screen door}'
+    thought: 'We need place plant on stove.
+
+      We are in the kitchen with the tomato plant already in inventory, and the stove
+      is here and empty; the remaining goal is simply to place the tomato plant on
+      the stove now.'
+    action: put tomato plant on stove
+- step_id: 10
+  env_state:
+    feedback: You put the tomato plant on the stove. Your score has just gone up by
+      one point. *** The End *** You scored 8 out of a possible 8, in 10 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. An ordinary one. You can see a refrigerator.
+      You shudder, but continue examining the room. Oh, great. Here's a counter. Looks
+      like someone's already been here and taken everything off it, though. Look over
+      there! a stove. The stove is typical. On the stove you make out a tomato plant.
+      You can see a kitchen island. The kitchen island is ordinary. On the kitchen
+      island you see a note. Classic TextWorld. There is a closed screen door leading
+      east. There is an open wooden door leading west. You don't like doors? Why not
+      try going north, that entranceway is unguarded. You don't like doors? Why not
+      try going south, that entranceway is unblocked.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 8
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: put tomato plant on stove → inventory -= tomato plant; score += 1
+    plan: |-
+      - [x] Access the old key
+        - [x] Open the antique trunk
+        - [x] Take the old key from the antique trunk
+      - [x] Reach the room south of the eastern exit
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+        - [x] Go south
+      - [x] Move the tomato plant to the kitchen stove
+        - [x] Take the tomato plant from the couch
+        - [x] Go north
+        - [x] Put the tomato plant on the stove
+    memory: 'tomato plant: location = {room = kitchen, on = stove}'
+    thought: The task is complete with full score and Done = True, so the best next
+      step is to quit the game rather than interact further.
+    action: quit

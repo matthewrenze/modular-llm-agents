@@ -1,0 +1,136 @@
+task_state:
+  task: Hey, thanks for coming over to the TextWorld today, there is something I need
+    you to do for me. First stop, venture north. Then, go north. And then, venture
+    west. After that, head south. And then, retrieve the key from the floor of the
+    attic. Once that's all handled, you can stop!
+  step_id: 6
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Lounge
+    description: You arrive in a lounge. An ordinary kind of place. Let's see what's
+      in here. You need an unblocked exit? You should try going north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: 'The task specifies a path: go north, then north, then west, then south,
+      and finally take the key from the attic floor. I should start by going north
+      from the lounge.'
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You've entered a sauna. There is an unguarded exit to the north. You
+      need an unblocked exit? You should try going south. There is an unblocked exit
+      to the west. There is an onion on the floor.
+    location: Sauna
+    description: You've entered a sauna. There is an unguarded exit to the north.
+      You need an unblocked exit? You should try going south. There is an unblocked
+      exit to the west. There is an onion on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have completed the first move in the required path, so now I should
+      continue with the second move by going north.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You're now in the spare room. You try to gain information on your surroundings
+      by using a technique you call "looking." You don't like doors? Why not try going
+      south, that entranceway is unguarded. You need an unguarded exit? You should
+      try going west.
+    location: Spare Room
+    description: You're now in the spare room. You try to gain information on your
+      surroundings by using a technique you call "looking." You don't like doors?
+      Why not try going south, that entranceway is unguarded. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next instructed move after going north twice is to go west from the
+      spare room.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: Well, here we are in a shower. There is an exit to the east. Don't worry,
+      it is unblocked. You need an unblocked exit? You should try going south.
+    location: Shower
+    description: Well, here we are in a shower. There is an exit to the east. Don't
+      worry, it is unblocked. You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Following the requested route, after going west I should now go south
+      from the shower.
+    action: go south
+- step_id: 5
+  env_state:
+    feedback: You arrive in an attic. You don't like doors? Why not try going east,
+      that entranceway is unguarded. There is an unguarded exit to the north. There
+      is a key on the floor.
+    location: Attic
+    description: You arrive in an attic. You don't like doors? Why not try going east,
+      that entranceway is unguarded. There is an unguarded exit to the north. There
+      is a key on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have reached the attic as instructed, and the final task is to retrieve
+      the key from the floor, so I should take the key.
+    action: take key
+- step_id: 6
+  env_state:
+    feedback: You pick up the key from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 6 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Attic
+    description: You arrive in an attic. You don't like doors? Why not try going east,
+      that entranceway is unguarded. There is an unguarded exit to the north.
+    inventory: 'You are carrying: a key.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete and the game is finished, so I should quit.
+    action: quit

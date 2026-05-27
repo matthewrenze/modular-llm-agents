@@ -1,0 +1,23 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, make an attempt to go to the south. Next, travel south. Then, take a trip east. And then, recover the passkey from the floor of the sauna. And once you've done that, you win!
+
+History: N/A
+
+Memories: N/A
+
+Step: 1 of 20
+Environment:
+  Location: Parlor
+  Description: You've just sauntered into a parlor. There is a closed door leading east. There is an open portal leading south. You don't like doors? Why not try going north, that entranceway is unguarded. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying: a key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+parlor: rooms = {north = ?, south = ?, east = ?, west = ?}, doors = {east = door}
+door: location = parlor, direction = east, state = {closed}
+key: location = inventory
+

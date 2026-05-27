@@ -1,0 +1,29 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, make an attempt to travel north. Okay, and then, look and see that the chest is unlocked. After unlocking the chest, open the chest within the cookhouse. Then, pick up the vanilla scented keycard from the chest inside the cookhouse. And then, look and see that the vanilla scented door within the cookhouse is unlocked with the vanilla scented keycard. If you have unlocked the vanilla scented door, ensure that the vanilla scented door is open. After that, try to travel west. That done, attempt to venture west. After that, try to move south. And then, move west. And then, pick up the butterfly from the floor of the basement. Once that's all handled, you can stop!
+
+History:
+  Step 1: start → location = upsettingly hot canteen
+  Step 2: go north → location = cookhouse
+  Step 3: open chest → failure = chest must be unlocked with key
+  Step 4: unlock chest with key → chest = unlocked
+
+Step: 4 of 20
+Agent:
+  Thought: The chest is now unlocked, so the next necessary step in the sequence is to open the chest in the cookhouse so we can retrieve the vanilla scented keycard.
+  Action: open chest
+
+Step: 5 of 20
+Environment:
+  Feedback: You open the chest, revealing a vanilla scented keycard.
+  Location: Cookhouse
+  Description: You arrive in a cookhouse. A normal kind of place. You hear a noise behind you and spin around, but you can't see anything other than a chest. The chest contains a vanilla scented keycard. You shudder, but continue examining the room. You see a shelf. What a coincidence, weren't you just thinking about a shelf? However, the shelf, like an empty shelf, has nothing on it. There is a closed vanilla scented door leading west. There is an unblocked exit to the south.
+  Inventory: You are carrying: a key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+open chest → chest = open
+

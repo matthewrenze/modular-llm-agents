@@ -1,0 +1,136 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First step, try to go to the west. With that accomplished, make an effort to venture south. Then, head east. Then, move south. And then, go south. And then, move south. Okay, and then, make an attempt to go to the east. And then, make an effort to take a trip east. And then, make an attempt to venture south. That done, attempt to head west. Once you get around to doing that, move north. With that over with, move north. After that, attempt to travel east. Then, move east. And then, venture north. And then, attempt to move west. Once you do that, make an attempt to head north. With that accomplished, try to venture east. Then, move east. Then, pick-up the coin from the floor of the canteen. And once you've done that, you win!
+Step: 1 of 30
+Environment:
+  Location: Cookhouse
+  Description: Ah, the cookhouse. This is some kind of cookhouse, really great ordinary vibes in this place, a wonderful ordinary atmosphere. There is an unguarded exit to the north. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The task specifies the first move is to go west from the cookhouse, and the west exit is available.
+Action: go west
+
+--- user ---
+Step: 2 of 30
+Environment:
+  Feedback: A rusty notice tells you that you are now in the laundry place. You start to take note of what's in the room. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unguarded. There is an unblocked exit to the west.
+  Location: Laundry Place
+  Description: A rusty notice tells you that you are now in the laundry place. You start to take note of what's in the room. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unguarded. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the required route, after going west the next step is to go south, which is available from the laundry place.
+Action: go south
+
+--- user ---
+Step: 3 of 30
+Environment:
+  Feedback: You arrive in a vault. A typical kind of place. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unblocked. You need an unblocked exit? You should try going west.
+  Location: Vault
+  Description: You arrive in a vault. A typical kind of place. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unblocked. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The sequence says to head east next, and the vault has an east exit.
+Action: go east
+
+--- user ---
+Step: 4 of 30
+Environment:
+  Feedback: I am honoured to announce that you are now in the bedroom. There is an unguarded exit to the north. There is an unblocked exit to the south. You need an unblocked exit? You should try going west.
+  Location: Bedroom
+  Description: I am honoured to announce that you are now in the bedroom. There is an unguarded exit to the north. There is an unblocked exit to the south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Per the instructed path, the next move from the bedroom is south.
+Action: go south
+
+--- user ---
+Step: 5 of 30
+Environment:
+  Feedback: You arrive in a steam room. A normal one. You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unblocked. There is an unguarded exit to the south.
+  Location: Steam Room
+  Description: You arrive in a steam room. A normal one. You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unblocked. There is an unguarded exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route continues with another move south, and the steam room has a south exit.
+Action: go south
+
+--- user ---
+Step: 6 of 30
+Environment:
+  Feedback: This sauna you have just entered is definitely normal. You begin to take stock of what's in the room. You need an unblocked exit? You should try going north. There is an unblocked exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Sauna
+  Description: This sauna you have just entered is definitely normal. You begin to take stock of what's in the room. You need an unblocked exit? You should try going north. There is an unblocked exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The instructions say to move south again next, and the sauna has a south exit.
+Action: go south
+
+--- user ---
+Step: 7 of 30
+Environment:
+  Feedback: You've entered a dish-pit. You start to take note of what's in the room. There is an unguarded exit to the east. There is an exit to the north. Don't worry, it is unguarded. You need an unguarded exit? You should try going south.
+  Location: Dish-Pit
+  Description: You've entered a dish-pit. You start to take note of what's in the room. There is an unguarded exit to the east. There is an exit to the north. Don't worry, it is unguarded. You need an unguarded exit? You should try going south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: After the previous south move, the task says to go east, and the dish-pit has an east exit.
+Action: go east
+
+--- user ---
+Step: 8 of 30
+Environment:
+  Feedback: You make another one of your grand eccentric entrances into a study. You don't like doors? Why not try going east, that entranceway is unblocked. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Study
+  Description: You make another one of your grand eccentric entrances into a study. You don't like doors? Why not try going east, that entranceway is unblocked. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route specifies another move east from here, and the study has an east exit.
+Action: go east
+

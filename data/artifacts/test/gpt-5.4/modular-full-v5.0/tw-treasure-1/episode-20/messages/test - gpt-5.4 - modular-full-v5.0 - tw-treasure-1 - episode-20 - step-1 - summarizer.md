@@ -1,0 +1,19 @@
+--- user ---
+Task: Who's got a virtual machine and is about to play through an exciting round of TextWorld? You do! Your task for today is to recover the cashew from the floor of the cellar.
+
+History: N/A
+
+Step: 1 of 20
+Environment:
+  Location: Cellar
+  Description: You find yourself in a cellar. A standard one. There is an unblocked exit to the north. There is a cashew on the floor.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+start → location = cellar
+

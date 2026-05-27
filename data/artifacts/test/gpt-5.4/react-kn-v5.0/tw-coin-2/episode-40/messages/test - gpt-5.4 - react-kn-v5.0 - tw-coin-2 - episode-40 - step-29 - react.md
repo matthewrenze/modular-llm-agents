@@ -1,0 +1,495 @@
+--- user ---
+Task: You are now playing a fast paced episode of TextWorld! Here is your task for today. First of all, go to the north. Then, try to take a trip north. Then, move east. Next, make an attempt to move north. With that done, take a trip north. Next, attempt to venture east. If you can finish that, attempt to travel east. After that, head north. With that over with, make an effort to travel west. That done, venture south. Once you manage that, venture west. That done, try to venture north. Okay, and then, travel north. Okay, and then, travel east. Once you do that, go north. With that done, move west. With that accomplished, try to go to the north. After that, take a trip east. With that accomplished, attempt to travel east. Next, make an attempt to venture east. With that accomplished, go to the north. Then, go east. Once you get through with that, attempt to venture east. Then, make an effort to go east. And then, take a trip east. After that, make an attempt to go north. Then, make an attempt to go to the east. Then, venture east. After that, take a trip north. And then, head east. With that over with, try to move east. That done, go south. And then, venture west. And then, make an effort to go to the south. That done, try to venture south. Okay, and then, make an attempt to move south. Then, go south. That done, take a trip west. And then, head south. Then, retrieve the coin from the floor of the austere office. That's it!
+Step: 1 of 60
+Environment:
+  Location: Austere Workshop
+  Description: You've entered an austere workshop. There is an exit to the north. Don't worry, it is unblocked. There is an unguarded exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The task is a fixed navigation sequence starting with going north from the austere workshop, so I should follow it exactly.
+Action: go north
+Thought: The task is a fixed navigation sequence starting with going north from the austere workshop, so I should follow it exactly.
+Action: go north
+
+--- user ---
+Step: 2 of 60
+Environment:
+  Feedback: You can't see any such thing.
+  Location: Austere Workshop
+  Description: You've entered an austere workshop. There is an exit to the north. Don't worry, it is unblocked. There is an unguarded exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: My previous command seems not to have been accepted despite the visible north exit, so I'll try the first required move north again.
+Action: go north
+
+--- user ---
+Step: 3 of 60
+Environment:
+  Feedback: You arrive in a steamy cookhouse. You need an unguarded exit? You should try going east. There is an unguarded exit to the north. You don't like doors? Why not try going south, that entranceway is unguarded.
+  Location: Steamy Cookhouse
+  Description: You arrive in a steamy cookhouse. You need an unguarded exit? You should try going east. There is an unguarded exit to the north. You don't like doors? Why not try going south, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: I completed the first north move; the next instruction is to take a trip north from the steamy cookhouse.
+Action: go north
+
+--- user ---
+Step: 4 of 60
+Environment:
+  Feedback: You make another one of your grand eccentric entrances into a shower. You need an unblocked exit? You should try going east. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Shower
+  Description: You make another one of your grand eccentric entrances into a shower. You need an unblocked exit? You should try going east. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next step in the given route after going north twice is to move east from the shower.
+Action: go east
+
+--- user ---
+Step: 5 of 60
+Environment:
+  Feedback: You arrive in a cubicle. A still kind of place. You begin to take stock of what's in the room. You need an unblocked exit? You should try going east. You need an unguarded exit? You should try going north. You need an unguarded exit? You should try going west.
+  Location: Still Cubicle
+  Description: You arrive in a cubicle. A still kind of place. You begin to take stock of what's in the room. You need an unblocked exit? You should try going east. You need an unguarded exit? You should try going north. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the route, after moving east the next instruction is to attempt to move north.
+Action: go north
+
+--- user ---
+Step: 6 of 60
+Environment:
+  Feedback: You've entered a restroom. There is an unblocked exit to the north. You need an unblocked exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Restroom
+  Description: You've entered a restroom. There is an unblocked exit to the north. You need an unblocked exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instruction after moving north is to take a trip north again from the restroom.
+Action: go north
+
+--- user ---
+Step: 7 of 60
+Environment:
+  Feedback: You've entered a cheap launderette. Okay, just remember what you're here to do, and everything will go great. You don't like doors? Why not try going east, that entranceway is unblocked. There is an unguarded exit to the north. There is an exit to the south. Don't worry, it is unblocked.
+  Location: Cheap Launderette
+  Description: You've entered a cheap launderette. Okay, just remember what you're here to do, and everything will go great. You don't like doors? Why not try going east, that entranceway is unblocked. There is an unguarded exit to the north. There is an exit to the south. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: According to the route, after going north again the next move is east.
+Action: go east
+
+--- user ---
+Step: 8 of 60
+Environment:
+  Feedback: You arrive in a washroom. A normal kind of place. You need an unguarded exit? You should try going east. There is an exit to the north. Don't worry, it is unblocked. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Washroom
+  Description: You arrive in a washroom. A normal kind of place. You need an unguarded exit? You should try going east. There is an exit to the north. Don't worry, it is unblocked. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route next says to attempt to travel east from the washroom.
+Action: go east
+
+--- user ---
+Step: 9 of 60
+Environment:
+  Feedback: You're not going to believe this, but you've just entered a serious cubicle. The room is well lit. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unblocked. You need an unblocked exit? You should try going west.
+  Location: Serious Cubicle
+  Description: You're not going to believe this, but you've just entered a serious cubicle. The room is well lit. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unblocked. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: After two east moves, the instructions say to head north.
+Action: go north
+
+--- user ---
+Step: 10 of 60
+Environment:
+  Feedback: You've entered a forgotten basement. You need an unguarded exit? You should try going east. There is an exit to the south. Don't worry, it is unguarded. There is an unblocked exit to the west.
+  Location: Forgotten Basement
+  Description: You've entered a forgotten basement. You need an unguarded exit? You should try going east. There is an exit to the south. Don't worry, it is unguarded. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next step in the sequence is to travel west from the forgotten basement.
+Action: go west
+
+--- user ---
+Step: 11 of 60
+Environment:
+  Feedback: Well, here we are in a sleepy chamber. Okay, just remember what you're here to do, and everything will go great. You need an unguarded exit? You should try going east. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unblocked.
+  Location: Sleepy Chamber
+  Description: Well, here we are in a sleepy chamber. Okay, just remember what you're here to do, and everything will go great. You need an unguarded exit? You should try going east. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the prescribed route, after going west I should venture south.
+Action: go south
+
+--- user ---
+Step: 12 of 60
+Environment:
+  Feedback: You've entered a bathroom. You try to gain information on your surroundings by using a technique you call "looking." There is an unblocked exit to the north. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Bathroom
+  Description: You've entered a bathroom. You try to gain information on your surroundings by using a technique you call "looking." There is an unblocked exit to the north. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instruction after going south is to venture west.
+Action: go west
+
+--- user ---
+Step: 13 of 60
+Environment:
+  Feedback: You are in a cellar. It seems to be pretty ordinary here. There is an exit to the east. Don't worry, it is unguarded. There is an unblocked exit to the north. There is an unblocked exit to the south.
+  Location: Cellar
+  Description: You are in a cellar. It seems to be pretty ordinary here. There is an exit to the east. Don't worry, it is unguarded. There is an unblocked exit to the north. There is an unblocked exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: According to the route, I now need to try to venture north from the cellar.
+Action: go north
+
+--- user ---
+Step: 14 of 60
+Environment:
+  Feedback: You are in a kitchen. A normal one. There is an unguarded exit to the north. You need an unguarded exit? You should try going south. You need an unblocked exit? You should try going west.
+  Location: Kitchen
+  Description: You are in a kitchen. A normal one. There is an unguarded exit to the north. You need an unguarded exit? You should try going south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next step in the given sequence is to travel north again from the kitchen.
+Action: go north
+
+--- user ---
+Step: 15 of 60
+Environment:
+  Feedback: If you're wondering why everything seems so standard all of a sudden, it's because you've just sauntered into the study. Let's see what's in here. You need an unguarded exit? You should try going east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded.
+  Location: Study
+  Description: If you're wondering why everything seems so standard all of a sudden, it's because you've just sauntered into the study. Let's see what's in here. You need an unguarded exit? You should try going east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route now instructs me to travel east from the study.
+Action: go east
+
+--- user ---
+Step: 16 of 60
+Environment:
+  Feedback: You find yourself in a bedroom. A normal kind of place. The room is well lit. There is an exit to the east. Don't worry, it is unguarded. You don't like doors? Why not try going north, that entranceway is unguarded. There is an unguarded exit to the west.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal kind of place. The room is well lit. There is an exit to the east. Don't worry, it is unguarded. You don't like doors? Why not try going north, that entranceway is unguarded. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: After going east, the next instruction is to go north from the bedroom.
+Action: go north
+
+--- user ---
+Step: 17 of 60
+Environment:
+  Feedback: You've just sauntered into a cubicle. You don't like doors? Why not try going north, that entranceway is unguarded. You need an unguarded exit? You should try going south. You need an unguarded exit? You should try going west.
+  Location: Cubicle
+  Description: You've just sauntered into a cubicle. You don't like doors? Why not try going north, that entranceway is unguarded. You need an unguarded exit? You should try going south. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The sequence now says to move west from the cubicle.
+Action: go west
+
+--- user ---
+Step: 18 of 60
+Environment:
+  Feedback: Well, here we are in a scullery. There is an unblocked exit to the east. There is an unblocked exit to the north. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Scullery
+  Description: Well, here we are in a scullery. There is an unblocked exit to the east. There is an unblocked exit to the north. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the route, the next move is to go north from the scullery.
+Action: go north
+
+--- user ---
+Step: 19 of 60
+Environment:
+  Feedback: You find yourself in a canteen. An usual kind of place. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the south. Don't worry, it is unguarded. There is an unblocked exit to the west.
+  Location: Canteen
+  Description: You find yourself in a canteen. An usual kind of place. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the south. Don't worry, it is unguarded. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instruction is to take a trip east from the canteen.
+Action: go east
+
+--- user ---
+Step: 20 of 60
+Environment:
+  Feedback: Well how about that, you are in a place we're calling a kitchenette. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an exit to the east. Don't worry, it is unguarded. There is an unguarded exit to the north. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Kitchenette
+  Description: Well how about that, you are in a place we're calling a kitchenette. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an exit to the east. Don't worry, it is unguarded. There is an unguarded exit to the north. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: According to the route, after going east I should attempt to travel east again.
+Action: go east
+
+--- user ---
+Step: 21 of 60
+Environment:
+  Feedback: You find yourself in a pantry. A normal one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You need an unblocked exit? You should try going east. There is an exit to the south. Don't worry, it is unblocked. There is an unblocked exit to the west.
+  Location: Pantry
+  Description: You find yourself in a pantry. A normal one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You need an unblocked exit? You should try going east. There is an exit to the south. Don't worry, it is unblocked. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route now says to make an attempt to venture east from the pantry.
+Action: go east
+
+--- user ---
+Step: 22 of 60
+Environment:
+  Feedback: You find yourself in a launderette. An usual kind of place. You begin to take stock of what's in the room. There is an unblocked exit to the north. You need an unguarded exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Launderette
+  Description: You find yourself in a launderette. An usual kind of place. You begin to take stock of what's in the room. There is an unblocked exit to the north. You need an unguarded exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Next in the prescribed sequence is to go north from the launderette.
+Action: go north
+
+--- user ---
+Step: 23 of 60
+Environment:
+  Feedback: You find yourself in a standard kind of place. That is to say, you're in a dish-pit. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an unblocked exit to the east. You need an unguarded exit? You should try going south. There is an unguarded exit to the west.
+  Location: Dish-Pit
+  Description: You find yourself in a standard kind of place. That is to say, you're in a dish-pit. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an unblocked exit to the east. You need an unguarded exit? You should try going south. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instruction is to go east from the dish-pit.
+Action: go east
+
+--- user ---
+Step: 24 of 60
+Environment:
+  Feedback: You're now in the chamber. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an unguarded exit to the east. You need an unblocked exit? You should try going north. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Chamber
+  Description: You're now in the chamber. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an unguarded exit to the east. You need an unblocked exit? You should try going north. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route continues with another east move from the chamber.
+Action: go east
+
+--- user ---
+Step: 25 of 60
+Environment:
+  Feedback: You arrive in a playroom. A normal kind of place. You need an unguarded exit? You should try going east. You don't like doors? Why not try going north, that entranceway is unguarded. You need an unguarded exit? You should try going west.
+  Location: Playroom
+  Description: You arrive in a playroom. A normal kind of place. You need an unguarded exit? You should try going east. You don't like doors? Why not try going north, that entranceway is unguarded. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the exact navigation list, I should now take a trip east from the playroom.
+Action: go east
+
+--- user ---
+Step: 26 of 60
+Environment:
+  Feedback: You have walked into a cookery. Not the cookery you'd expect. No, this is a cookery. I guess you better just go and list everything you see here. There is an unblocked exit to the east. You don't like doors? Why not try going north, that entranceway is unguarded. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Location: Cookery
+  Description: You have walked into a cookery. Not the cookery you'd expect. No, this is a cookery. I guess you better just go and list everything you see here. There is an unblocked exit to the east. You don't like doors? Why not try going north, that entranceway is unguarded. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next step in the route is to make an attempt to go north from the cookery.
+Action: go north
+
+--- user ---
+Step: 27 of 60
+Environment:
+  Feedback: You arrive in a workshop. A still kind of place. You start to take note of what's in the room. There is an unblocked exit to the south.
+  Location: Still Workshop
+  Description: You arrive in a workshop. A still kind of place. You start to take note of what's in the room. There is an unblocked exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route now instructs me to go east, but there is no east exit here; I should still follow the given sequence and attempt it.
+Action: go east
+
+--- user ---
+Step: 28 of 60
+Environment:
+  Feedback: You can't go that way.
+  Location: Still Workshop
+  Description: You arrive in a workshop. A still kind of place. You start to take note of what's in the room. There is an unblocked exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The previous required east move failed, and the next instruction is another east attempt, so I should try east again from the still workshop.
+Action: go east
+
+--- user ---
+Step: 29 of 60
+Environment:
+  Feedback: You can't go that way.
+  Location: Still Workshop
+  Description: You arrive in a workshop. A still kind of place. You start to take note of what's in the room. There is an unblocked exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to keep following the scripted route; after the second east attempt, the next step is to take a trip north.
+Action: go north
+

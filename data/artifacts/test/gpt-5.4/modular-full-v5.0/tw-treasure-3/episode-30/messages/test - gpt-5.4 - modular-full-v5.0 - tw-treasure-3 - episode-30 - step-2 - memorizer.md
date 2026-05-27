@@ -1,0 +1,25 @@
+--- user ---
+Task: It's time to explore the amazing world of TextWorld! First stop, make an attempt to head north. And then, travel north. After that, head east. Then, travel east. Following that, attempt to travel south. If you can finish that, try to move west. Then, pick up the peanut from the floor of the laundromat. Got that? Good!
+
+History:
+  Step 1: start → location = shower
+
+Memories:
+  shower: rooms = {north = ?, east = ?, south = ?, west = ?}
+
+Step: 2 of 20
+Environment:
+  Feedback: This might come as a shock to you, but you've just moved into a workshop. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an unguarded exit to the east. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unguarded. There is an unguarded exit to the west.
+  Location: Workshop
+  Description: This might come as a shock to you, but you've just moved into a workshop. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an unguarded exit to the east. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going south, that entranceway is unguarded. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+shower: rooms = {north = workshop, east = ?, south = ?, west = ?}
+workshop: rooms = {north = ?, east = ?, south = ?, west = shower}
+

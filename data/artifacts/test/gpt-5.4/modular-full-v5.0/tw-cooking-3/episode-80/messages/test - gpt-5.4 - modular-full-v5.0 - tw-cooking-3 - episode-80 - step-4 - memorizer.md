@@ -1,0 +1,35 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = shed
+  Step 2: open barn door → barn door = open
+  Step 3: go east → location = backyard
+
+Memories:
+  shed: rooms = {east = backyard}, doors = {east = barn door}
+  barn door: location = shed, direction = east, state = open
+  backyard: rooms = {west = shed, east = ?, south = ?}, doors = {east = patio door}
+  patio door: location = backyard, direction = east, state = closed
+  BBQ: location = backyard, state = closed
+
+Step: 4 of 100
+Environment:
+  Feedback: You find yourself in a garden. An ordinary kind of place. There is an exit to the north. Don't worry, there is no door. There is a carrot, a raw purple potato, an orange bell pepper, a red apple, a red hot pepper and a yellow apple on the floor.
+  Location: Garden
+  Description: You find yourself in a garden. An ordinary kind of place. There is an exit to the north. Don't worry, there is no door. There is a carrot, a raw purple potato, an orange bell pepper, a red apple, a red hot pepper and a yellow apple on the floor.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+backyard: rooms = {west = shed, east = ?, south = garden}, doors = {east = patio door}
+garden: rooms = {north = backyard}
+carrot: location = {room = garden, on = floor}
+raw purple potato: location = {room = garden, on = floor}
+orange bell pepper: location = {room = garden, on = floor}
+red hot pepper: location = {room = garden, on = floor}
+

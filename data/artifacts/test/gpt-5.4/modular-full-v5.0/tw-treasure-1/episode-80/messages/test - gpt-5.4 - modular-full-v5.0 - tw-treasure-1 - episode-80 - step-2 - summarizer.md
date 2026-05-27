@@ -1,0 +1,26 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First step, go to the north. After that, head west. With that over with, try to head north. After that, pick-up the pizza from the floor of the study. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = restroom
+
+Step: 1 of 20
+Agent:
+  Thought: The task explicitly gives the route: north, then west, then north, then take the pizza in the study. I’m in the restroom with an exit to the north, so the best next step is to start following that route by going north.
+  Action: go north
+
+Step: 2 of 20
+Environment:
+  Feedback: You've entered a bedroom. There is an unblocked exit to the south. You need an unblocked exit? You should try going west.
+  Location: Bedroom
+  Description: You've entered a bedroom. There is an unblocked exit to the south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go north → location = bedroom
+

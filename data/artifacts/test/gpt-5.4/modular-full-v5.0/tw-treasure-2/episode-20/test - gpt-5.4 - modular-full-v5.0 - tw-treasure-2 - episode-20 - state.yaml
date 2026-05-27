@@ -1,0 +1,139 @@
+task_state:
+  task: Get ready to pick stuff up and put it in places, because you've just entered
+    TextWorld! First thing I need you to do is to travel north. After that, make an
+    effort to venture east. After that, recover the gummy bear from the floor of the
+    cookhouse. Once that's all handled, you can stop!
+  step_id: 4
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Travel to the cookhouse\n  - [x] Go north\n  - [x] Go east\n- [x] Recover\
+  \ the gummy bear\n  - [x] Take the gummy bear"
+memories:
+  shower: rooms = {north = laundry place, east = ?}
+  laundry place: rooms = {north = ?, east = cookhouse, south = shower}
+  cookhouse: rooms = {east = ?, west = laundry place}
+  gummy bear: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Shower
+    description: You are in a shower. An ordinary kind of place. You can see a locked
+      standard looking trunk in the corner. You can see a closed dresser. There is
+      an exit to the east. Don't worry, it is unguarded. You don't like doors? Why
+      not try going north, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = shower
+    plan: |-
+      - [ ] Travel to the cookhouse
+        - [ ] Go north
+        - [ ] Go east
+      - [ ] Recover the gummy bear
+        - [ ] Take the gummy bear
+    memory: 'shower: rooms = {north = ?, east = ?}'
+    thought: 'The goal is straightforward: go north first, then east, then take the
+      gummy bear in the cookhouse. I''m in the shower with an available north exit,
+      so the best next move is to go north and follow the required path.'
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You are in a laundry place. An usual kind of place. You try to gain
+      information on your surroundings by using a technique you call "looking." There
+      is an open gateway leading north. You need an unguarded exit? You should try
+      going east. There is an unblocked exit to the south.
+    location: Laundry Place
+    description: You are in a laundry place. An usual kind of place. You try to gain
+      information on your surroundings by using a technique you call "looking." There
+      is an open gateway leading north. You need an unguarded exit? You should try
+      going east. There is an unblocked exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = laundry place
+    plan: |-
+      - [ ] Travel to the cookhouse
+        - [x] Go north
+        - [ ] Go east
+      - [ ] Recover the gummy bear
+        - [ ] Take the gummy bear
+    memory: |-
+      shower: rooms = {north = laundry place, east = ?}
+      laundry place: rooms = {north = ?, east = ?, south = shower}
+    thought: The first required move north is complete, and from the laundry place
+      there is an available exit east, which matches the next instruction; I should
+      go east now to continue toward the cookhouse and then look for the gummy bear
+      on the floor.
+    action: go east
+- step_id: 3
+  env_state:
+    feedback: I am sorry to announce that you are now in the cookhouse. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You need an unblocked exit? You should try going east. There is an
+      exit to the west. Don't worry, it is unblocked. There is a gummy bear on the
+      floor.
+    location: Cookhouse
+    description: I am sorry to announce that you are now in the cookhouse. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You need an unblocked exit? You should try going east. There is an
+      exit to the west. Don't worry, it is unblocked. There is a gummy bear on the
+      floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = cookhouse
+    plan: |-
+      - [x] Travel to the cookhouse
+        - [x] Go north
+        - [x] Go east
+      - [ ] Recover the gummy bear
+        - [ ] Take the gummy bear
+    memory: |-
+      laundry place: rooms = {north = ?, east = cookhouse, south = shower}
+      cookhouse: rooms = {east = ?, west = laundry place}
+      gummy bear: location = {room = cookhouse, on = floor}
+    thought: 'The navigation steps are done: I’m in the cookhouse after going north
+      then east, and the gummy bear is visible on the floor here. To complete the
+      task, the next step is simply to take the gummy bear from the floor.'
+    action: take gummy bear from floor
+- step_id: 4
+  env_state:
+    feedback: You pick up the gummy bear from the ground. Your score has just gone
+      up by one point. *** The End *** You scored 1 out of a possible 1, in 4 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Cookhouse
+    description: I am sorry to announce that you are now in the cookhouse. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You need an unblocked exit? You should try going east. There is an
+      exit to the west. Don't worry, it is unblocked.
+    inventory: 'You are carrying: a gummy bear.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take gummy bear from floor → inventory += gummy bear; score += 1
+    plan: |-
+      - [x] Travel to the cookhouse
+        - [x] Go north
+        - [x] Go east
+      - [x] Recover the gummy bear
+        - [x] Take the gummy bear
+    memory: 'gummy bear: location = inventory'
+    thought: 'The task is complete: score is full, Done is true, and the game is prompting
+      to quit, so the best next step is to exit cleanly.'
+    action: quit

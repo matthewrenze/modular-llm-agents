@@ -1,0 +1,30 @@
+--- user ---
+Task: It's time to explore the amazing world of TextWorld! First stop, make an attempt to head north. And then, travel north. After that, head east. Then, travel east. Following that, attempt to travel south. If you can finish that, try to move west. Then, pick up the peanut from the floor of the laundromat. Got that? Good!
+
+History:
+  Step 1: start → location = shower
+  Step 2: go north → location = workshop
+  Step 3: go north → location = washroom
+  Step 4: go east → location = bedchamber
+  Step 5: go east → location = cubicle
+
+Step: 5 of 20
+Agent:
+  Thought: The required route says the next move after the two east moves is to go south; from the cubicle there is an unguarded exit south, so we should continue the scripted path by heading south before trying west and locating the laundromat peanut.
+  Action: go south
+
+Step: 6 of 20
+Environment:
+  Feedback: Of every bedroom you could have walked into, you had to saunter into a normal one. You see a locker. You need an unguarded exit? You should try going north. You need an unblocked exit? You should try going west.
+  Location: Bedroom
+  Description: Of every bedroom you could have walked into, you had to saunter into a normal one. You see a locker. You need an unguarded exit? You should try going north. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go south → location = bedroom
+

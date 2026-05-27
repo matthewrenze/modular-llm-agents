@@ -1,0 +1,40 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History: N/A
+
+Step: 1 of 100
+Environment:
+  Location: Shed
+  Description: You find yourself in a shed. A typical kind of place. You see a toolbox. You rest your hand against a wall, but you miss the wall and fall onto a workbench. But oh no! there's nothing on this piece of garbage. Aw, here you were, all excited for there to be things on it! There is a closed barn door leading east.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+Memories:
+  shed: rooms = {east = ?}, doors = {east = barn door}
+  barn door: location = shed, direction = east, state = closed
+
+Plan:
+  - [ ] Find the kitchen
+    - [ ] Open the barn door
+    - [ ] Go east
+    - [ ] Explore to the kitchen
+  - [ ] Read the cookbook
+    - [ ] Examine cookbook
+  - [ ] Gather ingredients and tools
+    - [ ] Take required ingredients
+    - [ ] Take required tools
+  - [ ] Prepare ingredients
+    - [ ] Perform required cutting actions
+    - [ ] Perform required cooking actions
+  - [ ] Prepare the meal
+    - [ ] Prepare meal
+  - [ ] Eat the meal
+    - [ ] Eat meal
+
+
+
+--- assistant ---
+open barn door
+

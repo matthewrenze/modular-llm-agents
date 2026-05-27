@@ -1,0 +1,114 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = shed
+  Step 2: open barn door → barn door = open
+  Step 3: go east → location = backyard
+  Step 4: go south → location = garden
+  Step 5: go north → location = backyard
+  Step 6: open patio door → patio door = open
+  Step 7: go east → location = corridor
+  Step 8: go east → location = kitchen
+  Step 9: examine cookbook → failure = recipe revealed
+  Step 10: take knife from table → failure = can't see any such thing
+  Step 11: take knife from table → failure = can't see any such thing
+  Step 12: take knife → failure = carrying too many things already
+  Step 13: drop tomato → inventory -= tomato
+  Step 14: take knife from table → failure = carrying too many things already
+  Step 15: drop white onion → inventory -= white onion
+  Step 16: drop raw white tuna → inventory -= raw white tuna
+  Step 17: take knife from table → inventory += knife
+  Step 18: drop red onion → inventory -= red onion
+  Step 19: drop raw yellow potato → inventory -= raw yellow potato
+  Step 20: go west → location = corridor
+  Step 21: go south → location = bedroom
+  Step 22: go north → location = corridor
+  Step 23: go west → location = backyard
+  Step 24: go south → location = garden
+  Step 25: take orange bell pepper → inventory += orange bell pepper; score += 1
+  Step 26: take red apple → inventory += red apple; score += 1
+  Step 27: go north → location = backyard
+  Step 28: go west → location = shed
+  Step 29: go east → location = backyard
+  Step 30: go east → failure = can't see any such thing
+  Step 31: open patio door → failure = already open
+  Step 32: go east → location = corridor
+  Step 33: go east → location = kitchen
+  Step 34: open frosted-glass door → frosted-glass door = open
+  Step 35: go east → location = pantry
+  Step 36: go west → location = kitchen
+  Step 37: go south → location = livingroom
+  Step 38: open fiberglass door → fiberglass door = open
+  Step 39: go south → location = driveway
+  Step 40: go west → location = street
+  Step 41: open commercial glass door → commercial glass door = open
+  Step 42: go west → location = supermarket
+  Step 43: take raw pork chop from showcase → inventory += raw pork chop; score += 1
+  Step 44: go east → location = street
+  Step 45: go east → location = driveway
+  Step 46: go north → location = livingroom
+  Step 47: go west → location = bedroom
+  Step 48: go north → location = corridor
+  Step 49: go north → location = bathroom
+  Step 50: go south → location = corridor
+  Step 51: go south → location = bedroom
+  Step 52: go east → location = livingroom
+  Step 53: go west → location = bedroom
+  Step 54: go north → location = corridor
+
+Memories:
+  shed: rooms = {east = backyard}
+  barn door: location = shed, direction = east, state = open
+  backyard: rooms = {west = shed, east = corridor, south = garden}, doors = {east = patio door}
+  patio door: location = backyard, direction = east, state = open
+  BBQ: location = backyard, state = closed, cook = grill
+  garden: rooms = {north = backyard}
+  carrot: location = {room = garden, on = floor}
+  raw purple potato: location = {room = garden, on = floor}
+  orange bell pepper: location = inventory
+  red hot pepper: location = {room = garden, on = floor}
+  corridor: rooms = {west = backyard, east = kitchen, north = bathroom, south = bedroom}
+  yellow onion: location = inventory
+  tomato: location = {room = kitchen, on = floor}
+  white onion: location = {room = kitchen, on = floor}
+  raw white tuna: location = {room = kitchen, on = floor}
+  red onion: location = {room = kitchen, on = floor}
+  raw yellow potato: location = {room = kitchen, on = floor}
+  kitchen: rooms = {west = corridor, south = livingroom, east = pantry}, doors = {east = frosted-glass door}
+  frosted-glass door: location = kitchen, direction = east, state = open
+  knife: location = inventory
+  cookbook: location = {room = kitchen, on = table}
+  green hot pepper: location = {room = kitchen, on = counter}
+  recipe 1: ingredients = {yellow bell pepper, pork chop, orange bell pepper, yellow onion, red apple}, steps = {1. chop yellow bell pepper, 2. grill yellow bell pepper, 3. chop pork chop, 4. grill pork chop, 5. dice orange bell pepper, 6. grill orange bell pepper, 7. slice yellow onion, 8. fry yellow onion, 9. chop red apple, 10. grill red apple, 11. prepare meal}
+  stove: location = kitchen
+  oven: location = kitchen, state = closed
+  fridge: location = kitchen
+  bedroom: rooms = {east = livingroom, north = corridor}
+  red apple: location = inventory
+  yellow apple: location = {room = garden, on = floor}
+  pantry: rooms = {west = kitchen}, doors = {west = frosted-glass door}
+  livingroom: rooms = {north = kitchen, west = bedroom, south = driveway}
+  fiberglass door: location = livingroom, direction = south, state = open
+  driveway: rooms = {north = livingroom, west = street}, doors = {north = fiberglass door}
+  street: rooms = {west = supermarket, east = driveway}
+  commercial glass door: location = supermarket, direction = east, state = open
+  supermarket: rooms = {east = street}
+  raw pork chop: location = inventory
+  bathroom: rooms = {south = corridor}
+
+Step: 55 of 100
+Environment:
+  Feedback: You're now in a backyard. You begin to take stock of what's in the room. You make out a patio table. The patio table is stylish. But oh no! there's nothing on this piece of trash. It would have been so cool if there was stuff on the patio table. You make out a patio chair. But the thing hasn't got anything on it. You make out a closed BBQ, which looks recent, in the room. There is an open patio door leading east. There is an open barn door leading west. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Location: Backyard
+  Description: You're now in a backyard. You begin to take stock of what's in the room. You make out a patio table. The patio table is stylish. But oh no! there's nothing on this piece of trash. It would have been so cool if there was stuff on the patio table. You make out a patio chair. But the thing hasn't got anything on it. You make out a closed BBQ, which looks recent, in the room. There is an open patio door leading east. There is an open barn door leading west. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a raw pork chop, a red apple, an orange bell pepper, a knife and a yellow onion.
+  Capacity: 5 of 5 items
+  Score: 3 of 16
+  Done: False
+
+
+
+--- assistant ---
+BBQ: location = backyard, state = closed, cook = grill
+

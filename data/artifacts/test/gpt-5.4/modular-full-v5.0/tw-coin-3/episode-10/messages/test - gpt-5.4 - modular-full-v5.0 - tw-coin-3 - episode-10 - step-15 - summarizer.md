@@ -1,0 +1,39 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First of all, venture north. Once you manage that, make an attempt to move north. And then, make an attempt to go west. Following that, make an attempt to head west. After that, make an effort to go to the south. With that done, make an attempt to go to the west. With that accomplished, attempt to go west. And then, move west. If you can succeed at that, make an attempt to venture north. After that, retrieve the coin from the floor of the studio. And once you've done that, you win!
+
+History:
+  Step 1: start → location = closet
+  Step 2: go north → location = lounge
+  Step 3: go north → location = cellar
+  Step 4: go west → location = bar
+  Step 5: go west → location = bedroom
+  Step 6: go west → location = cookhouse
+  Step 7: go south → failure = can't go that way
+  Step 8: go west → failure = can't go that way
+  Step 9: go east → location = bedroom
+  Step 10: go south → location = sauna
+  Step 11: go west → location = restroom
+  Step 12: go west → location = basement
+  Step 13: go west → location = kitchenette
+  Step 14: go north → location = studio
+
+Step: 14 of 20
+Agent:
+  Thought: We’ve reached the studio, and the coin is visible on the floor; the goal’s final remaining step is simply to pick it up to win.
+  Action: take coin
+
+Step: 15 of 20
+Environment:
+  Feedback: You pick up the coin from the ground. Your score has just gone up by one point. *** The End *** You scored 1 out of a possible 1, in 15 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+  Location: Studio
+  Description: Welcome to the studio. You decide to just list off a complete list of everything you see in the room, because hey, why not? You need an unguarded exit? You should try going north. You don't like doors? Why not try going south, that entranceway is unguarded. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying: a coin.
+  Capacity: 1 of 10 items
+  Score: 1 of 1
+  Done: True
+
+
+
+--- assistant ---
+take coin → inventory += coin; score += 1
+

@@ -1,0 +1,108 @@
+--- user ---
+Task: I hope you're ready to go into rooms and interact with objects, because you've just entered TextWorld! Here is how to play! First off, head north. Then, go west. Following that, go south. Okay, and then, try to go to the west. After that, try to take a trip north. With that over with, try to move north. After that, go east. After that, go east. And then, try to go north. After that, head east. If you can succeed at that, take a trip south. And then, take a trip west. And then, make an attempt to go south. After that, attempt to travel south. With that accomplished, venture south. Once you get around to doing that, travel east. That done, travel east. If you can succeed at that, attempt to go to the east. And then, make an attempt to head north. And then, try to move north. Following that, attempt to venture east. Next, make an effort to take a trip south. Then, take a trip south. Okay, and then, try to head south. And then, travel east. And then, move north. With that accomplished, attempt to take a trip north. Okay, and then, take a trip west. After that, go to the north. After that, try to venture east. Then, make an effort to go south. After that, go east. If you can manage that, go north. And then, make an attempt to head north. And then, try to travel east. Okay, and then, attempt to go to the east. Next, take a trip south. If you can do that, go west. Once you get around to doing that, go to the west. With that over with, try to take a trip west. And then, make an effort to move west. And then, take a trip north. With that accomplished, make an attempt to venture west. After that, travel north. Once you finish that, head north. With that done, venture north. With that done, head west. Following that, make an effort to go to the south. After that, make an attempt to go west. Then, pick-up the coin from the floor of the well lit salon. That's it!
+
+History:
+  Step 1: start → location = spotless shower
+  Step 2: go north → location = basement
+  Step 3: go west → location = chamber
+  Step 4: go south → location = attic
+  Step 5: go west → location = steamy laundry place
+  Step 6: go north → location = stuffed vault
+  Step 7: go north → location = silent office
+  Step 8: go east → location = cramped laundromat
+  Step 9: go east → location = dish-pit
+
+Step: 10 of 75
+Environment:
+  Feedback: Well, here we are in a cellar. There is an unguarded exit to the east. You need an unblocked exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Cellar
+  Description: Well, here we are in a cellar. There is an unguarded exit to the east. You need an unblocked exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: We are still following the scripted route exactly; the 9th move north successfully brought us to the cellar, and the next required move in the sequence is go east, which is available from the cellar, so the best next step is to continue east.
+  Action: go east
+
+Step: 11 of 75
+Environment:
+  Feedback: You're now in a laundry place. The room is well lit. There is an exit to the east. Don't worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded. There is an exit to the south. Don't worry, it is unguarded. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Laundry Place
+  Description: You're now in a laundry place. The room is well lit. There is an exit to the east. Don't worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded. There is an exit to the south. Don't worry, it is unguarded. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  spotless shower: rooms = {north = basement, east = ?, south = ?}
+  basement: rooms = {north = chamber, east = ?, south = spotless shower, west = ?}
+  chamber: rooms = {north = attic, east = ?, south = basement, west = ?}
+  attic: rooms = {north = ?, east = ?, south = chamber, west = steamy laundry place}
+  steamy laundry place: rooms = {north = stuffed vault, east = ?, south = ?, west = attic}
+  stuffed vault: rooms = {north = silent office, east = ?, south = steamy laundry place, west = ?}
+  silent office: rooms = {north = ?, east = cramped laundromat, south = stuffed vault, west = ?}
+  cramped laundromat: rooms = {north = ?, east = dish-pit, south = ?, west = silent office}
+  dish-pit: rooms = {north = cellar, east = ?, south = ?, west = cramped laundromat}
+  cellar: rooms = {north = laundry place, east = ?, south = dish-pit, west = ?}
+  laundry place: rooms = {north = ?, east = ?, south = cellar, west = ?}
+
+Plan:
+  - [ ] Follow the route to the well lit salon
+    - [x] Go north
+    - [x] Go west
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+  - [ ] Take the coin
+    - [ ] Take coin
+
+
+
+--- assistant ---
+go south
+

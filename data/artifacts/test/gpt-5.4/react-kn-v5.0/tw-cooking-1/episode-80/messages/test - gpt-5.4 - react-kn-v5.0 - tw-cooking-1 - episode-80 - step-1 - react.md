@@ -1,0 +1,19 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 20
+Environment:
+  Location: Kitchen
+  Description: You arrive in a kitchen. You begin to take stock of what's here. You can see a closed fridge here. As if things weren't amazing enough already, you can even see an oven. Look out! It's a- oh, never mind, it's just a table. The table is massive. On the table you can make out a cookbook. Look out! It's a- oh, never mind, it's just a counter. The counter is vast. On the counter you make out a tomato and a knife. You hear a noise behind you and spin around, but you can't see anything other than a stove. I guess it's true what they say, if you're looking for a stove, go to TextWorld. The stove is conventional. But oh no! there's nothing on this piece of trash.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 5
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the required meal, I first need to learn the recipe from the cookbook in the kitchen, so I should examine it.
+Action: examine cookbook
+Thought: To cook the required meal, I first need to learn the recipe from the cookbook in the kitchen, so I should examine it.
+Action: examine cookbook
+

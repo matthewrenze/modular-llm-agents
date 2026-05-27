@@ -1,0 +1,70 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 96
+Environment:
+  Location: Shed
+  Description: You're now in a shed. If you haven't noticed it already, there seems to be something there by the wall, it's a toolbox. You make out a workbench. The workbench is wooden. The workbench appears to be empty. What, you think everything in TextWorld should have stuff on it? There is a closed barn door leading west.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the required meal, I need to reach the kitchen and read the cookbook for the recipe. From the shed, the obvious path is through the closed barn door to the west, so I should open it first.
+Action: open barn door
+Thought: To cook the required meal, I need to reach the kitchen and read the cookbook for the recipe. From the shed, the obvious path is through the closed barn door to the west, so I should open it first.
+Action: open barn door
+
+--- user ---
+Step: 2 of 96
+Environment:
+  Feedback: I only understood you as far as wanting to open barn door.
+  Location: Shed
+  Description: You're now in a shed. If you haven't noticed it already, there seems to be something there by the wall, it's a toolbox. You make out a workbench. The workbench is wooden. The workbench appears to be empty. What, you think everything in TextWorld should have stuff on it? There is a closed barn door leading west.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The parser likely wants the object name without the adjective. I should open the door so I can head west toward the kitchen.
+Action: open door
+
+--- user ---
+Step: 3 of 96
+Environment:
+  Feedback: You open barn door.
+  Location: Shed
+  Description: You're now in a shed. If you haven't noticed it already, there seems to be something there by the wall, it's a toolbox. You make out a workbench. The workbench is wooden. The workbench appears to be empty. What, you think everything in TextWorld should have stuff on it? There is an open barn door leading west.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The barn door is open, so I should go west to continue toward rooms that may lead to the kitchen.
+Action: go west
+
+--- user ---
+Step: 4 of 96
+Environment:
+  Feedback: You are in a backyard. A normal one. You smell a great smell, and follow it to a patio chair. The patio chair appears to be empty. You can make out a patio table. However, the patio table, like an empty patio table, has nothing on it. Silly patio table, silly, empty, good for nothing patio table. You can see a closed BBQ nearby. There is an open barn door leading east. There is a closed screen door leading west. You need an exit without a door? You should try going north.
+  Location: Backyard
+  Description: You are in a backyard. A normal one. You smell a great smell, and follow it to a patio chair. The patio chair appears to be empty. You can make out a patio table. However, the patio table, like an empty patio table, has nothing on it. Silly patio table, silly, empty, good for nothing patio table. You can see a closed BBQ nearby. There is an open barn door leading east. There is a closed screen door leading west. You need an exit without a door? You should try going north.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The kitchen is likely through the screen door to the west from the backyard, so I should open that door next.
+Action: open screen door
+

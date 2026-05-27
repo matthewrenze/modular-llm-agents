@@ -1,0 +1,41 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = kitchen
+  Step 2: examine cookbook → failure = recipe revealed
+  Step 3: take knife from counter → failure = carrying too many things already
+  Step 4: drop white onion → inventory -= white onion
+  Step 5: drop raw yellow potato → inventory -= raw yellow potato
+
+Memories:
+  yellow onion: location = inventory
+  purple potato: location = inventory, state = raw
+  white onion: location = {room = kitchen, on = floor}
+  yellow potato: location = {room = kitchen, on = floor}, state = raw
+  white tuna: location = inventory, state = raw
+  red onion: location = inventory
+  cookbook: location = {room = kitchen, on = table}
+  yellow apple: location = {room = kitchen, on = counter}
+  tomato: location = {room = kitchen, on = counter}
+  red hot pepper: location = {room = kitchen, on = counter}
+  green hot pepper: location = {room = kitchen, on = counter}
+  knife: location = {room = kitchen, on = counter}
+  recipe 1: ingredients = {carrot, orange bell pepper, purple potato, yellow onion, yellow apple}, steps = {1. dice the carrot, 2. fry the carrot, 3. chop the orange bell pepper, 4. fry the orange bell pepper, 5. chop the purple potato, 6. roast the purple potato, 7. dice the yellow onion, 8. fry the yellow onion, 9. slice the yellow apple, 10. roast the yellow apple, 11. prepare meal}
+  kitchen: rooms = {}
+
+Step: 6 of 64
+Environment:
+  Feedback: You drop the white tuna on the ground.
+  Location: Kitchen
+  Description: You've entered a kitchen. You hear a noise behind you and spin around, but you can't see anything other than a fridge. You can see a closed oven. You can see a table. On the table you see a cookbook. You can see a counter. The counter is vast. On the counter you see a yellow apple, a tomato, a red hot pepper, a green hot pepper and a knife. Something scurries by right in the corner of your eye. Probably nothing. You rest your hand against a wall, but you miss the wall and fall onto a stove. But the thing is empty, unfortunately. Silly stove, silly, empty, good for nothing stove. There is a raw white tuna, a raw yellow potato and a white onion on the floor.
+  Inventory: You are carrying: a yellow onion, a raw purple potato and a red onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 15
+  Done: False
+
+
+
+--- assistant ---
+white tuna: location = {room = kitchen, on = floor}, state = raw
+

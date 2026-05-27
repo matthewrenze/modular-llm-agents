@@ -1,0 +1,27 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First step, attempt to travel west. Then, venture south. Then, venture west. Okay, and then, retrieve the grape from the floor of the laundry place. Alright, thanks!
+
+History:
+  Step 1: start → location = cookery
+  Step 2: go west → location = pantry
+
+Memories:
+  cookery: rooms = {north = ?, west = pantry}
+  pantry: rooms = {east = cookery, south = ?}
+
+Step: 3 of 20
+Environment:
+  Feedback: You arrive in a cubicle. An usual one. There is an exit to the north. Don't worry, it is unguarded. You need an unguarded exit? You should try going west.
+  Location: Cubicle
+  Description: You arrive in a cubicle. An usual one. There is an exit to the north. Don't worry, it is unguarded. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+pantry: rooms = {east = cookery, south = cubicle}
+cubicle: rooms = {north = pantry, west = ?}
+

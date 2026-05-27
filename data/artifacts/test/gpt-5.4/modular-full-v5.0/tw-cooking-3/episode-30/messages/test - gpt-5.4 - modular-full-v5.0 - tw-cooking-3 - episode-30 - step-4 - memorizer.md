@@ -1,0 +1,39 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = kitchen
+  Step 2: examine cookbook → failure = recipe revealed
+  Step 3: take knife from counter → inventory += knife
+
+Memories:
+  kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+  frosted-glass door: location = kitchen, direction = south, state = closed
+  cookbook: location = {room = kitchen, on = counter}
+  knife: location = inventory
+  yellow potato: location = {room = kitchen, on = counter}, state = raw
+  purple potato: location = {room = kitchen, on = counter}, state = raw
+  red hot pepper: location = {room = kitchen, on = counter}
+  green hot pepper: location = {room = kitchen, on = counter}
+  recipe 1: ingredients = {yellow onion, red hot pepper, red onion, purple potato, yellow potato}, steps = {1. chop the yellow onion, 2. roast the yellow onion, 3. dice the red hot pepper, 4. fry the red hot pepper, 5. slice the red onion, 6. roast the red onion, 7. chop the purple potato, 8. roast the purple potato, 9. slice the yellow potato, 10. roast the yellow potato, 11. prepare meal}
+  oven: location = kitchen
+  stove: location = kitchen
+  fridge: location = kitchen
+
+Step: 4 of 61
+Environment:
+  Feedback: You open the fridge, revealing a yellow onion, a red onion, a yellow apple and a white onion.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a yellow onion, a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a knife.
+  Capacity: 1 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+fridge: location = kitchen, state = open
+yellow onion: location = {room = kitchen, in = fridge}
+red onion: location = {room = kitchen, in = fridge}
+

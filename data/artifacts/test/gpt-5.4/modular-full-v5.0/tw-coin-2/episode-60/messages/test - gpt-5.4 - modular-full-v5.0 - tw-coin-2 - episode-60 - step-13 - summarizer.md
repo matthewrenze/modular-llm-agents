@@ -1,0 +1,37 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First thing I need you to do is to go to the north. Then, take a trip west. After that, venture south. Once you finish that, go east. With that done, make an effort to move north. And then, head west. Then, head north. And then, go to the west. Then, venture south. Then, travel south. And then, head south. And then, go south. Next, head west. With that done, try to venture west. After that, venture north. And then, travel north. And then, venture north. With that accomplished, attempt to go east. With that done, travel north. If you can get around to doing that, go to the east. And then, head north. After that, try to venture north. After that, make an attempt to move east. Then, make an attempt to head north. After that, go to the west. After that, make an effort to go to the west. With that over with, make an attempt to head south. Then, make an effort to travel south. With that over with, go to the west. After that, take a trip south. Then, make an attempt to go to the south. Then, make an effort to head west. Then, travel west. Then, move south. Next, move west. That done, make an attempt to move west. With that done, take a trip west. After that, make an effort to go south. And then, venture east. Okay, and then, make an attempt to go to the north. And then, make an attempt to venture north. With that done, make an effort to go north. If you can get through with that, make an attempt to go north. Then, make an effort to move west. That done, venture south. Following that, venture east. That done, take a trip east. And then, make an attempt to go south. With that done, try to head east. After that, take a trip north. Next, go to the north. Okay, and then, make an effort to go to the west. After that, go west. Then, make an effort to take a trip west. Then, attempt to take a trip north. After that, make an attempt to head east. And then, travel south. Then, move west. With that accomplished, try to move west. And then, retrieve the coin from the floor of the clean washroom. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = vault
+  Step 2: go north → location = playroom
+  Step 3: go west → location = bedchamber
+  Step 4: go south → location = parlor
+  Step 5: go east → location = upsettingly hot kitchenette
+  Step 6: go north → location = sweaty kitchenette
+  Step 7: go west → location = spacious vault
+  Step 8: go north → location = steamy launderette
+  Step 9: go west → location = gloomy closet
+  Step 10: go south → location = steamy canteen
+  Step 11: go south → location = pantry
+  Step 12: go south → location = recreation zone
+
+Step: 12 of 90
+Agent:
+  Thought: We have just completed the 11th scripted move by going south into the recreation zone; the next move in the given route is west, but the current room only offers east, north, and south exits, so the trajectory/history is inconsistent and we should prioritize the explicit route while recovering from the mismatch by trying the required next direction west.
+  Action: go south
+
+Step: 13 of 90
+Environment:
+  Feedback: You find yourself in a restroom. A typical one. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Location: Restroom
+  Description: You find yourself in a restroom. A typical one. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going north, that entranceway is unblocked. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go south → location = restroom
+

@@ -1,0 +1,55 @@
+--- user ---
+Task: Get ready to pick stuff up and put it in places, because you've just entered TextWorld! Here is your task for today. First thing I need you to do is to try to head south. Next, travel east. That done, try to go south. Then, make an effort to take a trip east. And then, take a trip north. With that done, make an attempt to move north. And then, try to head east. After that, try to head south. Then, make an effort to take a trip west. That done, make an effort to head south. Then, take a trip east. And then, go north. And then, make an effort to take a trip east. Okay, and then, make an effort to move north. Once you succeed at that, head north. If you can accomplish that, move north. Once you manage that, venture west. And then, try to go south. After that, make an effort to go to the west. Next, venture south. After that, head south. After that, go south. If you can do that, try to travel west. And then, venture south. Okay, and then, attempt to go to the east. After that, go to the north. With that over with, go west. After that, make an effort to go south. With that done, make an attempt to head west. And then, pick-up the coin from the floor of the pantry. Alright, thanks!
+
+History: N/A
+
+Step: 1 of 45
+Environment:
+  Location: Clean Bathroom
+  Description: Well, here we are in the clean bathroom. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an exit to the east. Don't worry, it is unblocked. There is an unguarded exit to the north. There is an exit to the south. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  clean bathroom: rooms = {north = ?, east = ?, south = ?}
+
+Plan:
+  - [ ] Follow the navigation route to the pantry
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+  - [ ] Take the coin in the pantry
+    - [ ] Take the coin
+
+
+
+--- assistant ---
+The task is a fixed route ending with taking a coin in the pantry. I should start by following the first navigation step from the clean bathroom: go south.
+

@@ -1,0 +1,436 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! First stop, take a trip west. Next,
+    look and see that the passageway in the vault is wide open. If you have pulled
+    open the passageway, try to take a trip west. And then, go to the south. Next,
+    try to go east. And then, venture east. And then, open the gate. And then, venture
+    south. Once you finish that, pick-up the latchkey from the floor of the cookhouse.
+    Once that's all handled, you can stop!
+  step_id: 11
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Reach the cookhouse\n  - [x] Go west\n  - [x] Look\n  - [x] Open the\
+  \ passageway\n  - [x] Go west\n  - [x] Go south\n  - [x] Go east\n  - [x] Go east\n\
+  \  - [x] Open the gate\n  - [x] Go south\n- [x] Take the latchkey\n  - [x] Take\
+  \ the latchkey"
+memories:
+  workshop: rooms = {west = vault}
+  keycard: location = {room = workshop, on = desk}
+  vault: rooms = {west = pantry, south = ?, east = workshop}, doors = {west = passageway,
+    south = gateway}
+  passageway: location = vault, direction = west, state = open
+  gateway: location = vault, direction = south, state = open
+  pantry: rooms = {east = vault, north = ?, south = salon}
+  salon: rooms = {east = recreation zone, north = ?, south = pantry}
+  recreation zone: rooms = {east = closet, north = ?, west = ?}
+  closet: rooms = {south = cookhouse, west = recreation zone}, doors = {south = gate}
+  gate: location = closet, direction = south, state = open
+  cookhouse: rooms = {north = closet, west = ?}, doors = {north = gate, west = door}
+  latchkey: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Workshop
+    description: You've just shown up in a workshop. You see an opened safe close
+      by. What a letdown! The safe is empty! You can make out a desk. The desk is
+      usual. On the desk you make out a keycard. I mean, just wow! Isn't TextWorld
+      just the best? You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = workshop
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [ ] Go west
+        - [ ] Look
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: |-
+      workshop: rooms = {west = ?}
+      keycard: location = {room = workshop, on = desk}
+    thought: The task gives an explicit route starting from the workshop, and the
+      room description also says the exit to use is west, so the best next step is
+      to go west toward the vault.
+    action: go west
+- step_id: 2
+  env_state:
+    feedback: You find yourself in a vault. A normal kind of place. You make out a
+      locked coffer. There is a closed passageway leading west. There is an open gateway
+      leading south. You don't like doors? Why not try going east, that entranceway
+      is unblocked.
+    location: Vault
+    description: You find yourself in a vault. A normal kind of place. You make out
+      a locked coffer. There is a closed passageway leading west. There is an open
+      gateway leading south. You don't like doors? Why not try going east, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = vault
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [ ] Look
+        - [ ] Open the passageway
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: |-
+      workshop: rooms = {west = vault}
+      vault: rooms = {west = ?, south = ?, east = workshop}, doors = {west = passageway, south = gateway}
+      passageway: location = vault, direction = west, state = closed
+    thought: The task explicitly says to look here and confirm the passageway state
+      before opening it, and we're in the vault with the closed west passageway visible,
+      so the best next step is to use look to follow the instructed sequence and refresh
+      the room details.
+    action: look
+- step_id: 3
+  env_state:
+    feedback: You find yourself in a vault. A normal kind of place. You make out a
+      locked coffer. There is a closed passageway leading west. There is an open gateway
+      leading south. You don't like doors? Why not try going east, that entranceway
+      is unblocked.
+    location: Vault
+    description: You find yourself in a vault. A normal kind of place. You make out
+      a locked coffer. There is a closed passageway leading west. There is an open
+      gateway leading south. You don't like doors? Why not try going east, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: look → failure = passageway is closed
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [ ] Open the passageway
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: 'gateway: location = vault, direction = south, state = open'
+    thought: 'The west passageway in the vault is currently closed, and the task says
+      to have it pulled open before going west, so the best next step is to open the
+      passageway.
+
+      The west passageway is confirmed closed after looking, and the task sequence
+      requires opening it before traveling west, so the next step should be to open
+      the passageway.'
+    action: open passageway
+- step_id: 4
+  env_state:
+    feedback: You open passageway.
+    location: Vault
+    description: You find yourself in a vault. A normal kind of place. You make out
+      a locked coffer. There is an open passageway leading west. There is an open
+      gateway leading south. You don't like doors? Why not try going east, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open passageway → passageway = open
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: 'passageway: location = vault, direction = west, state = open'
+    thought: The passageway is now open as required, so I should follow the instructed
+      route and go west through it to continue toward the cookhouse.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: You find yourself in a pantry. An usual one. You see a trunk. Huh, weird.
+      You can see a closed chest in the corner. There is an open passageway leading
+      east. You don't like doors? Why not try going north, that entranceway is unguarded.
+      There is an exit to the south. Don't worry, it is unguarded.
+    location: Pantry
+    description: You find yourself in a pantry. An usual one. You see a trunk. Huh,
+      weird. You can see a closed chest in the corner. There is an open passageway
+      leading east. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an exit to the south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = pantry
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: |-
+      vault: rooms = {west = pantry, south = ?, east = workshop}, doors = {west = passageway, south = gateway}
+      pantry: rooms = {east = vault, north = ?, south = ?}
+    thought: The route instruction says after going west into the pantry, the next
+      step is to go south; that advances us along the required path toward the cookhouse,
+      while north would deviate from the specified sequence.
+    action: go south
+- step_id: 6
+  env_state:
+    feedback: This is going to sound unbelievable, but you've just entered a salon.
+      You can make out a portmanteau. You wonder idly who left that here. You can
+      see a locker. Huh, weird. There is an unblocked exit to the east. There is an
+      unblocked exit to the north.
+    location: Salon
+    description: This is going to sound unbelievable, but you've just entered a salon.
+      You can make out a portmanteau. You wonder idly who left that here. You can
+      see a locker. Huh, weird. There is an unblocked exit to the east. There is an
+      unblocked exit to the north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = salon
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: |-
+      pantry: rooms = {east = vault, north = ?, south = salon}
+      salon: rooms = {east = ?, north = ?, south = pantry}
+    thought: We are in the salon, and the scripted route says the next move after
+      going south is to go east, then east again, so the best next step is to continue
+      east rather than explore elsewhere.
+    action: go east
+- step_id: 7
+  env_state:
+    feedback: Look around you. Take it all in. It's not every day someone gets to
+      be in a recreation zone. There is an open portal leading east. There is an open
+      gateway leading north. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    location: Recreation Zone
+    description: Look around you. Take it all in. It's not every day someone gets
+      to be in a recreation zone. There is an open portal leading east. There is an
+      open gateway leading north. You don't like doors? Why not try going west, that
+      entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = recreation zone
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: |-
+      recreation zone: rooms = {east = ?, north = ?, west = ?}
+      salon: rooms = {east = recreation zone, north = ?, south = pantry}
+    thought: The scripted path says after reaching the recreation zone from the salon,
+      the next step is to venture east again; we can ignore the north gateway for
+      now and continue following the route toward the gate and cookhouse.
+    action: go east
+- step_id: 8
+  env_state:
+    feedback: You're now in a closet. Let's see what's in here. You can see a closed
+      typical looking case here. You make out a table. But the thing hasn't got anything
+      on it. There is a closed gate leading south. There is an open portal leading
+      west.
+    location: Closet
+    description: You're now in a closet. Let's see what's in here. You can see a closed
+      typical looking case here. You make out a table. But the thing hasn't got anything
+      on it. There is a closed gate leading south. There is an open portal leading
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = closet
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [ ] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: |-
+      closet: rooms = {south = ?, west = recreation zone}, doors = {south = gate}
+      recreation zone: rooms = {east = closet, north = ?, west = ?}
+      gate: location = closet, direction = south, state = closed
+    thought: We’re in the closet at the exact point the instructions mention opening
+      the closed gate before going south, so the best next move is to open the gate
+      to continue toward the cookhouse and the latchkey.
+    action: open gate
+- step_id: 9
+  env_state:
+    feedback: You open gate.
+    location: Closet
+    description: You're now in a closet. Let's see what's in here. You can see a closed
+      typical looking case here. You make out a table. But the thing hasn't got anything
+      on it. There is an open gate leading south. There is an open portal leading
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open gate → gate = open
+    plan: |-
+      - [ ] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Open the gate
+        - [ ] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: 'gate: location = closet, direction = south, state = open'
+    thought: The gate is open and the walkthrough’s next required step is to go south
+      from the closet, which should move us closer to the cookhouse where the latchkey
+      is located.
+    action: go south
+- step_id: 10
+  env_state:
+    feedback: You have stumbled into the most normal of all possible cookhouses. There
+      is an open gate leading north. There is an open door leading west. There is
+      a latchkey on the floor.
+    location: Cookhouse
+    description: You have stumbled into the most normal of all possible cookhouses.
+      There is an open gate leading north. There is an open door leading west. There
+      is a latchkey on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = cookhouse
+    plan: |-
+      - [x] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Open the gate
+        - [x] Go south
+      - [ ] Take the latchkey
+        - [ ] Take the latchkey
+    memory: |-
+      cookhouse: rooms = {north = closet, west = ?}
+      closet: rooms = {south = cookhouse, west = recreation zone}, doors = {south = gate}
+      latchkey: location = {room = cookhouse, on = floor}
+    thought: We’re in the cookhouse and the walkthrough’s final required step is to
+      pick up the latchkey, which is visible on the floor. Taking it should complete
+      the task.
+    action: take latchkey
+- step_id: 11
+  env_state:
+    feedback: You pick up the latchkey from the ground. Your score has just gone up
+      by one point. *** The End *** You scored 1 out of a possible 1, in 11 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Cookhouse
+    description: You have stumbled into the most normal of all possible cookhouses.
+      There is an open gate leading north. There is an open door leading west.
+    inventory: 'You are carrying: a latchkey.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take latchkey → inventory += latchkey; score += 1
+    plan: |-
+      - [x] Reach the cookhouse
+        - [x] Go west
+        - [x] Look
+        - [x] Open the passageway
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Open the gate
+        - [x] Go south
+      - [x] Take the latchkey
+        - [x] Take the latchkey
+    memory: |-
+      latchkey: location = inventory
+      cookhouse: rooms = {north = closet, west = ?}, doors = {north = gate, west = door}
+    thought: 'The task is complete: score is maxed, Done is true, and the game is
+      prompting for QUIT, so the next action should be to quit.'
+    action: quit

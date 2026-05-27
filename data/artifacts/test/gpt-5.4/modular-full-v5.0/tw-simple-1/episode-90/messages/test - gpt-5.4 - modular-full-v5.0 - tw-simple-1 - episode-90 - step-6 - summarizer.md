@@ -1,0 +1,30 @@
+--- user ---
+Task: Welcome to another exciting session of TextWorld! Here is your task for today. First of all, make it so that the chest drawer is open. After that, recover the old key from the chest drawer. After that, unlock the wooden door. And then, doublecheck that the wooden door is ajar. And then, attempt to venture east. After that, ensure that the screen door within the kitchen is open. Then, try to venture east. That done, go south. With that accomplished, recover the tomato plant from the floor of the garden. And then, make an attempt to move north. And then, go west. Then, put the tomato plant on the stove in the kitchen. Once that's all handled, you can stop!
+
+History:
+  Step 1: start → location = bedroom
+  Step 2: open chest drawer → chest drawer = open
+  Step 3: take old key from chest drawer → inventory += old key
+  Step 4: unlock wooden door with old key → wooden door = unlocked
+  Step 5: open wooden door → wooden door = open
+
+Step: 5 of 20
+Agent:
+  Thought: The wooden door is now open as required, so the next goal is to follow the task order and go east through it to reach the kitchen, where I can then deal with the screen door.
+  Action: go east
+
+Step: 6 of 20
+Environment:
+  Feedback: You're now in the kitchen. You begin to take stock of what's here. You can make out a refrigerator. What's that over there? It looks like it's a counter. But the thing is empty. You can see a stove. The stove is usual. But oh no! there's nothing on this piece of trash. You see a kitchen island. The kitchen island is usual. On the kitchen island you make out a note. There is a closed screen door leading east. There is an open wooden door leading west. There is an exit to the north. Don't worry, it is unguarded. There is an exit to the south. Don't worry, it is unblocked.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's here. You can make out a refrigerator. What's that over there? It looks like it's a counter. But the thing is empty. You can see a stove. The stove is usual. But oh no! there's nothing on this piece of trash. You see a kitchen island. The kitchen island is usual. On the kitchen island you make out a note. There is a closed screen door leading east. There is an open wooden door leading west. There is an exit to the north. Don't worry, it is unguarded. There is an exit to the south. Don't worry, it is unblocked.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go east → location = kitchen
+

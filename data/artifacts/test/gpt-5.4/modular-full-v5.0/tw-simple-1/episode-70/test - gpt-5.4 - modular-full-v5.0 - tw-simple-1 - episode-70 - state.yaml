@@ -1,0 +1,400 @@
+task_state:
+  task: You are now playing a fast paced game of TextWorld! First thing I need you
+    to do is to ensure that the chest drawer inside the bedroom is open. And then,
+    recover the old key from the chest drawer. Then, doublecheck that the wooden door
+    is unlocked. After that, assure that the wooden door is wide open. And then, make
+    an attempt to go east. Then, ensure that the refrigerator inside the kitchen is
+    open. And then, retrieve the apple from the refrigerator. With the apple, put
+    the apple on the stove. Alright, thanks!
+  step_id: 9
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Open the chest drawer and recover the old key\n  - [x] Open the chest\
+  \ drawer\n  - [x] Take the old key from the chest drawer\n- [x] Unlock and open\
+  \ the wooden door\n  - [x] Unlock the wooden door with the old key\n  - [x] Open\
+  \ the wooden door\n- [x] Go east to the kitchen\n  - [x] Go east\n- [x] Open the\
+  \ refrigerator and retrieve the apple\n  - [x] Open the refrigerator\n  - [x] Take\
+  \ the apple from the refrigerator\n- [x] Put the apple on the stove\n  - [x] Put\
+  \ the apple on the stove"
+memories:
+  bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+  wooden door: location = bedroom, direction = east, state = open
+  chest drawer: location = bedroom, state = open
+  old key: location = inventory
+  kitchen: rooms = {west = bedroom, north = ?, south = ?, east = ?}, doors = {east
+    = screen door}
+  screen door: location = kitchen, direction = east, state = {closed}
+  refrigerator: location = kitchen, state = open
+  note: location = {room = kitchen, on = kitchen island}
+  apple: location = {room = kitchen, on = stove}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Bedroom
+    description: You are in a bedroom. A standard one. You lean against the wall,
+      inadvertently pressing a secret button. The wall opens up to reveal a chest
+      drawer. You see an antique trunk. You scan the room for a king-size bed, and
+      you find a king-size bed. Wow, isn't TextWorld just the best? The king-size
+      bed is standard. Looks like someone's already been here and taken everything
+      off it, though. There is a closed wooden door leading east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = bedroom
+    plan: |-
+      - [ ] Open the chest drawer and recover the old key
+        - [ ] Open the chest drawer
+        - [ ] Take the old key from the chest drawer
+      - [ ] Unlock and open the wooden door
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+      - [ ] Go east to the kitchen
+        - [ ] Go east
+      - [ ] Open the refrigerator and retrieve the apple
+        - [ ] Open the refrigerator
+        - [ ] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: |-
+      bedroom: rooms = {east = ?}, doors = {east = wooden door}
+      wooden door: location = bedroom, direction = east, state = {closed}
+      chest drawer: location = bedroom, state = {closed}
+    thought: The chest drawer is currently closed in the bedroom, and recovering the
+      old key is the first required step; opening it now is the necessary next move
+      before I can take the key, unlock/open the wooden door, go east, and get the
+      apple.
+    action: open chest drawer
+- step_id: 2
+  env_state:
+    feedback: You open the chest drawer, revealing an old key.
+    location: Bedroom
+    description: You are in a bedroom. A standard one. You lean against the wall,
+      inadvertently pressing a secret button. The wall opens up to reveal a chest
+      drawer. The chest drawer contains an old key. You can't wait to tell the folks
+      at home about this! You see an antique trunk. You scan the room for a king-size
+      bed, and you find a king-size bed. Wow, isn't TextWorld just the best? The king-size
+      bed is standard. Looks like someone's already been here and taken everything
+      off it, though. There is a closed wooden door leading east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open chest drawer → chest drawer = open
+    plan: |-
+      - [ ] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [ ] Take the old key from the chest drawer
+      - [ ] Unlock and open the wooden door
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+      - [ ] Go east to the kitchen
+        - [ ] Go east
+      - [ ] Open the refrigerator and retrieve the apple
+        - [ ] Open the refrigerator
+        - [ ] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: |-
+      chest drawer: location = bedroom, state = open
+      old key: location = {room = bedroom, in = chest drawer}
+    thought: The chest drawer is open and the old key is visible inside it, so the
+      next necessary step is to take the old key from the chest drawer; that enables
+      unlocking the wooden door, opening it, going east to the kitchen, then opening
+      the refrigerator, taking the apple, and putting it on the stove.
+    action: take old key from chest drawer
+- step_id: 3
+  env_state:
+    feedback: You take the old key from the chest drawer.
+    location: Bedroom
+    description: You are in a bedroom. A standard one. You lean against the wall,
+      inadvertently pressing a secret button. The wall opens up to reveal a chest
+      drawer. The chest drawer is empty, what a horrible day! You see an antique trunk.
+      You scan the room for a king-size bed, and you find a king-size bed. Wow, isn't
+      TextWorld just the best? The king-size bed is standard. Looks like someone's
+      already been here and taken everything off it, though. There is a closed wooden
+      door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: take old key from chest drawer → inventory += old key
+    plan: |-
+      - [x] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+      - [ ] Unlock and open the wooden door
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+      - [ ] Go east to the kitchen
+        - [ ] Go east
+      - [ ] Open the refrigerator and retrieve the apple
+        - [ ] Open the refrigerator
+        - [ ] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: 'old key: location = inventory'
+    thought: I have the old key, and the next requested objective is to doublecheck
+      that the wooden door is unlocked; since the door is only described as closed,
+      the best next step is to unlock the wooden door with the old key before opening
+      it and proceeding east to the kitchen.
+    action: unlock wooden door with old key
+- step_id: 4
+  env_state:
+    feedback: You unlock wooden door.
+    location: Bedroom
+    description: You are in a bedroom. A standard one. You lean against the wall,
+      inadvertently pressing a secret button. The wall opens up to reveal a chest
+      drawer. The chest drawer is empty, what a horrible day! You see an antique trunk.
+      You scan the room for a king-size bed, and you find a king-size bed. Wow, isn't
+      TextWorld just the best? The king-size bed is standard. Looks like someone's
+      already been here and taken everything off it, though. There is a closed wooden
+      door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: unlock wooden door with old key → wooden door = unlocked
+    plan: |-
+      - [x] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+      - [ ] Unlock and open the wooden door
+        - [x] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+      - [ ] Go east to the kitchen
+        - [ ] Go east
+      - [ ] Open the refrigerator and retrieve the apple
+        - [ ] Open the refrigerator
+        - [ ] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: 'wooden door: location = bedroom, direction = east, state = {closed, unlocked}'
+    thought: The wooden door is now unlocked, and the next required step is to ensure
+      it is wide open before going east, so opening the wooden door is the best next
+      move.
+    action: open wooden door
+- step_id: 5
+  env_state:
+    feedback: You open wooden door.
+    location: Bedroom
+    description: You are in a bedroom. A standard one. You lean against the wall,
+      inadvertently pressing a secret button. The wall opens up to reveal a chest
+      drawer. The chest drawer is empty, what a horrible day! You see an antique trunk.
+      You scan the room for a king-size bed, and you find a king-size bed. Wow, isn't
+      TextWorld just the best? The king-size bed is standard. Looks like someone's
+      already been here and taken everything off it, though. There is an open wooden
+      door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open wooden door → wooden door = open
+    plan: |-
+      - [x] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+      - [x] Unlock and open the wooden door
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+      - [ ] Go east to the kitchen
+        - [ ] Go east
+      - [ ] Open the refrigerator and retrieve the apple
+        - [ ] Open the refrigerator
+        - [ ] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: 'wooden door: location = bedroom, direction = east, state = open'
+    thought: The door is already open and the next required step is to attempt moving
+      east, which should take us to the kitchen so we can access the refrigerator
+      and apple afterward.
+    action: go east
+- step_id: 6
+  env_state:
+    feedback: Ah, the kitchen. This is some kind of kitchen, really great normal vibes
+      in this place, a wonderful normal atmosphere. You make out a closed usual looking
+      refrigerator in the corner. You see a counter. But the thing is empty. It would
+      have been so cool if there was stuff on the counter. Oh, great. Here's a stove.
+      But the thing hasn't got anything on it. You see a kitchen island. You shudder,
+      but continue examining the kitchen island. On the kitchen island you can make
+      out a note. There is a closed screen door leading east. There is an open wooden
+      door leading west. You need an unblocked exit? You should try going north. There
+      is an exit to the south. Don't worry, it is unguarded.
+    location: Kitchen
+    description: Ah, the kitchen. This is some kind of kitchen, really great normal
+      vibes in this place, a wonderful normal atmosphere. You make out a closed usual
+      looking refrigerator in the corner. You see a counter. But the thing is empty.
+      It would have been so cool if there was stuff on the counter. Oh, great. Here's
+      a stove. But the thing hasn't got anything on it. You see a kitchen island.
+      You shudder, but continue examining the kitchen island. On the kitchen island
+      you can make out a note. There is a closed screen door leading east. There is
+      an open wooden door leading west. You need an unblocked exit? You should try
+      going north. There is an exit to the south. Don't worry, it is unguarded.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = kitchen
+    plan: |-
+      - [x] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+      - [x] Unlock and open the wooden door
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+      - [x] Go east to the kitchen
+        - [x] Go east
+      - [ ] Open the refrigerator and retrieve the apple
+        - [ ] Open the refrigerator
+        - [ ] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: |-
+      bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+      kitchen: rooms = {west = bedroom, north = ?, south = ?, east = ?}, doors = {east = screen door}
+      screen door: location = kitchen, direction = east, state = {closed}
+      refrigerator: location = kitchen, state = closed
+      note: location = {room = kitchen, on = kitchen island}
+    thought: 'The next required step is in the kitchen: the refrigerator is currently
+      closed, and we need it open before we can retrieve the apple. So the best next
+      move is to open the refrigerator.'
+    action: open refrigerator
+- step_id: 7
+  env_state:
+    feedback: You open the refrigerator, revealing an apple and a tomato plant.
+    location: Kitchen
+    description: Ah, the kitchen. This is some kind of kitchen, really great normal
+      vibes in this place, a wonderful normal atmosphere. You make out an opened usual
+      looking refrigerator in the corner. The refrigerator contains an apple and a
+      tomato plant. You can't wait to tell the folks at home about this! You see a
+      counter. But the thing is empty. It would have been so cool if there was stuff
+      on the counter. Oh, great. Here's a stove. But the thing hasn't got anything
+      on it. You see a kitchen island. You shudder, but continue examining the kitchen
+      island. On the kitchen island you can make out a note. There is a closed screen
+      door leading east. There is an open wooden door leading west. You need an unblocked
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open refrigerator → refrigerator = open
+    plan: |-
+      - [x] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+      - [x] Unlock and open the wooden door
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+      - [x] Go east to the kitchen
+        - [x] Go east
+      - [ ] Open the refrigerator and retrieve the apple
+        - [x] Open the refrigerator
+        - [ ] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: 'refrigerator: location = kitchen, state = open'
+    thought: The refrigerator is open and the apple is visible inside it, so the next
+      necessary step is to take the apple from the refrigerator; after that we can
+      place it on the stove to complete the task.
+    action: take apple from refrigerator
+- step_id: 8
+  env_state:
+    feedback: You take the apple from the refrigerator.
+    location: Kitchen
+    description: Ah, the kitchen. This is some kind of kitchen, really great normal
+      vibes in this place, a wonderful normal atmosphere. You make out an opened usual
+      looking refrigerator in the corner. The refrigerator contains a tomato plant.
+      You can't wait to tell the folks at home about this! You see a counter. But
+      the thing is empty. It would have been so cool if there was stuff on the counter.
+      Oh, great. Here's a stove. But the thing hasn't got anything on it. You see
+      a kitchen island. You shudder, but continue examining the kitchen island. On
+      the kitchen island you can make out a note. There is a closed screen door leading
+      east. There is an open wooden door leading west. You need an unblocked exit?
+      You should try going north. There is an exit to the south. Don't worry, it is
+      unguarded.
+    inventory: 'You are carrying: an apple and an old key.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: take apple from refrigerator → inventory += apple
+    plan: |-
+      - [x] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+      - [x] Unlock and open the wooden door
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+      - [x] Go east to the kitchen
+        - [x] Go east
+      - [x] Open the refrigerator and retrieve the apple
+        - [x] Open the refrigerator
+        - [x] Take the apple from the refrigerator
+      - [ ] Put the apple on the stove
+        - [ ] Put the apple on the stove
+    memory: 'apple: location = inventory'
+    thought: We have the apple in inventory and the stove is present in the kitchen,
+      so the final task step is to place the apple on the stove now.
+    action: put apple on stove
+- step_id: 9
+  env_state:
+    feedback: You put the apple on the stove. Your score has just gone up by one point.
+      *** The End *** You scored 1 out of a possible 1, in 9 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: Ah, the kitchen. This is some kind of kitchen, really great normal
+      vibes in this place, a wonderful normal atmosphere. You make out an opened usual
+      looking refrigerator in the corner. The refrigerator contains a tomato plant.
+      You can't wait to tell the folks at home about this! You see a counter. But
+      the thing is empty. It would have been so cool if there was stuff on the counter.
+      Oh, great. Here's a stove. On the stove you can make out an apple. You see a
+      kitchen island. You shudder, but continue examining the kitchen island. On the
+      kitchen island you can make out a note. There is a closed screen door leading
+      east. There is an open wooden door leading west. You need an unblocked exit?
+      You should try going north. There is an exit to the south. Don't worry, it is
+      unguarded.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: put apple on stove → inventory -= apple; score += 1
+    plan: |-
+      - [x] Open the chest drawer and recover the old key
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+      - [x] Unlock and open the wooden door
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+      - [x] Go east to the kitchen
+        - [x] Go east
+      - [x] Open the refrigerator and retrieve the apple
+        - [x] Open the refrigerator
+        - [x] Take the apple from the refrigerator
+      - [x] Put the apple on the stove
+        - [x] Put the apple on the stove
+    memory: 'apple: location = {room = kitchen, on = stove}'
+    thought: The task is complete with full score and the game is prompting for an
+      end-state choice, so the best next step is to quit rather than do anything else.
+    action: quit

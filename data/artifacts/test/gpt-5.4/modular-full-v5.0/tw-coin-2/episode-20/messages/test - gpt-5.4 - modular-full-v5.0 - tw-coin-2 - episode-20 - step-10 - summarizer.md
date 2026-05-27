@@ -1,0 +1,35 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First step, try to go to the west. With that accomplished, make an effort to venture south. Then, head east. Then, move south. And then, go south. And then, move south. Okay, and then, make an attempt to go to the east. And then, make an effort to take a trip east. And then, make an attempt to venture south. That done, attempt to head west. Once you get around to doing that, move north. With that over with, move north. After that, attempt to travel east. Then, move east. And then, venture north. And then, attempt to move west. Once you do that, make an attempt to head north. With that accomplished, try to venture east. Then, move east. Then, pick-up the coin from the floor of the canteen. And once you've done that, you win!
+
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = vault
+  Step 4: go east → location = bedroom
+  Step 5: go south → location = steam room
+  Step 6: go south → location = sauna
+  Step 7: go south → location = dish-pit
+  Step 8: go east → location = study
+  Step 9: go east → location = basement
+
+Step: 9 of 30
+Agent:
+  Thought: From the prescribed route, after the two east moves the next required move is south; the basement description explicitly says there is an unguarded exit to the south, so continuing south is the best next action.
+We are strictly following the given path; after reaching the basement via the second east, the next required step is to go south, and the room description confirms a south exit is available, so continuing south is correct.
+  Action: go south
+
+Step: 10 of 30
+Environment:
+  Feedback: You arrive in a washroom. An usual kind of place. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unguarded. There is an unblocked exit to the west.
+  Location: Washroom
+  Description: You arrive in a washroom. An usual kind of place. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unguarded. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go south → location = washroom
+

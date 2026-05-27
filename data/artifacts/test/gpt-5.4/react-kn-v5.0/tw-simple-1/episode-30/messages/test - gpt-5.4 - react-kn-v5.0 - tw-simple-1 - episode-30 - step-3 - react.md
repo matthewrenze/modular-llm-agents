@@ -1,0 +1,51 @@
+--- user ---
+Task: Get ready to pick stuff up and put it in places, because you've just entered TextWorld! Here is how to play! First of all, ensure that the chest drawer within the bedroom is open. After that, take the old key from the chest drawer. Having picked up the old key, look and see that the wooden door within the bedroom is unlocked with the old key. After that, ensure that the wooden door inside the bedroom is open. Then, try to head east. After that, make sure that the refrigerator is open. Having pulled open the refrigerator, pick up the half of a bag of chips from the refrigerator. Then, rest the half of a bag of chips on the stove. And if you do that, you're the winner!
+Step: 1 of 20
+Environment:
+  Location: Bedroom
+  Description: You are in a bedroom. A typical one. You can make out a closed chest drawer. You make out an antique trunk. You rest your hand against a wall, but you miss the wall and fall onto a king-size bed. The king-size bed is normal. But there isn't a thing on it. There is a closed wooden door leading east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 7
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to follow the sequence starting in the bedroom; first I should open the closed chest drawer so I can get the old key from it.
+Action: open chest drawer
+
+--- user ---
+Step: 2 of 20
+Environment:
+  Feedback: You open the chest drawer, revealing an old key. Your score has just gone up by one point.
+  Location: Bedroom
+  Description: You are in a bedroom. A typical one. You can make out an opened chest drawer. The chest drawer contains an old key. You make out an antique trunk. You rest your hand against a wall, but you miss the wall and fall onto a king-size bed. The king-size bed is normal. But there isn't a thing on it. There is a closed wooden door leading east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 1 of 7
+  Done: False
+
+
+
+--- assistant ---
+Thought: The chest drawer is open and the old key is inside, so the next step is to take the old key from the chest drawer.
+Action: take old key from chest drawer
+
+--- user ---
+Step: 3 of 20
+Environment:
+  Feedback: You take the old key from the chest drawer. Your score has just gone up by one point.
+  Location: Bedroom
+  Description: You are in a bedroom. A typical one. You can make out an opened chest drawer. The chest drawer is empty, what a horrible day! You make out an antique trunk. You rest your hand against a wall, but you miss the wall and fall onto a king-size bed. The king-size bed is normal. But there isn't a thing on it. There is a closed wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 2 of 7
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now I need to ensure the wooden door is unlocked using the old key before opening it.
+Action: unlock wooden door with old key
+

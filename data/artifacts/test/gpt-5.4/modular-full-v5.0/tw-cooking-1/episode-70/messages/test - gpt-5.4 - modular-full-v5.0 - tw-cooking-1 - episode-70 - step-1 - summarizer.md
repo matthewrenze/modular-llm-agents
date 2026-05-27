@@ -1,0 +1,19 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History: N/A
+
+Step: 1 of 20
+Environment:
+  Location: Kitchen
+  Description: I am sorry to announce that you are now in the kitchen. The room is well lit. You make out a closed fridge, which looks conventional, nearby. You hear a noise behind you and spin around, but you can't see anything other than an oven. You scan the room for a table, and you find a table. Make a note of this, you might have to put stuff on or in it later on. On the table you can make out a cookbook. You make out a counter. But the thing hasn't got anything on it. Hm. Oh well What's that over there? It looks like it's a stove. The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 4
+  Done: False
+
+
+
+--- assistant ---
+start → location = kitchen
+

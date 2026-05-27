@@ -1,0 +1,1758 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 65
+  max_steps: 96
+  max_items: 5
+  max_score: 16
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Shed
+    description: You're now in a shed. If you haven't noticed it already, there seems
+      to be something there by the wall, it's a toolbox. You make out a workbench.
+      The workbench is wooden. The workbench appears to be empty. What, you think
+      everything in TextWorld should have stuff on it? There is a closed barn door
+      leading west.
+    inventory: 'You are carrying: a carrot.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the required meal, I need to reach the kitchen and read the cookbook
+      for the recipe. From the shed, the obvious path is through the closed barn door
+      to the west, so I should open it first.
+    action: 'open barn door
+
+      Thought: To cook the required meal, I need to reach the kitchen and read the
+      cookbook for the recipe. From the shed, the obvious path is through the closed
+      barn door to the west, so I should open it first.
+
+      Action: open barn door'
+- step_id: 2
+  env_state:
+    feedback: I only understood you as far as wanting to open barn door.
+    location: Shed
+    description: You're now in a shed. If you haven't noticed it already, there seems
+      to be something there by the wall, it's a toolbox. You make out a workbench.
+      The workbench is wooden. The workbench appears to be empty. What, you think
+      everything in TextWorld should have stuff on it? There is a closed barn door
+      leading west.
+    inventory: 'You are carrying: a carrot.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The parser likely wants the object name without the adjective. I should
+      open the door so I can head west toward the kitchen.
+    action: open door
+- step_id: 3
+  env_state:
+    feedback: You open barn door.
+    location: Shed
+    description: You're now in a shed. If you haven't noticed it already, there seems
+      to be something there by the wall, it's a toolbox. You make out a workbench.
+      The workbench is wooden. The workbench appears to be empty. What, you think
+      everything in TextWorld should have stuff on it? There is an open barn door
+      leading west.
+    inventory: 'You are carrying: a carrot.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The barn door is open, so I should go west to continue toward rooms that
+      may lead to the kitchen.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: You are in a backyard. A normal one. You smell a great smell, and follow
+      it to a patio chair. The patio chair appears to be empty. You can make out a
+      patio table. However, the patio table, like an empty patio table, has nothing
+      on it. Silly patio table, silly, empty, good for nothing patio table. You can
+      see a closed BBQ nearby. There is an open barn door leading east. There is a
+      closed screen door leading west. You need an exit without a door? You should
+      try going north.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see a closed BBQ nearby. There is an open barn door leading east. There
+      is a closed screen door leading west. You need an exit without a door? You should
+      try going north.
+    inventory: 'You are carrying: a carrot.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The kitchen is likely through the screen door to the west from the backyard,
+      so I should open that door next.
+    action: open screen door
+- step_id: 5
+  env_state:
+    feedback: You open screen door.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see a closed BBQ nearby. There is an open barn door leading east. There
+      is an open screen door leading west. You need an exit without a door? You should
+      try going north.
+    inventory: 'You are carrying: a carrot.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the screen door open, I should go west to enter the house and find
+      the kitchen cookbook.
+    action: go west
+- step_id: 6
+  env_state:
+    feedback: You've entered a kitchen. You can see a fridge. You see a closed oven
+      in the room. You rest your hand against a wall, but you miss the wall and fall
+      onto a table. You see a knife on the table. You make out a counter. On the counter
+      you can make out a yellow apple, a yellow bell pepper, a red apple and a cookbook.
+      You idly wonder how they came up with the name TextWorld for this place. It's
+      pretty fitting. If you haven't noticed it already, there seems to be something
+      there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh!
+      Why couldn't there just be stuff on it? There is an open screen door leading
+      east. There is a closed frosted-glass door leading north. You don't like doors?
+      Why not try going south, that entranceway is not blocked by one.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. You see a closed
+      oven in the room. You rest your hand against a wall, but you miss the wall and
+      fall onto a table. You see a knife on the table. You make out a counter. On
+      the counter you can make out a yellow apple, a yellow bell pepper, a red apple
+      and a cookbook. You idly wonder how they came up with the name TextWorld for
+      this place. It's pretty fitting. If you haven't noticed it already, there seems
+      to be something there by the wall, it's a stove. Unfortunately, there isn't
+      a thing on it. Oh! Why couldn't there just be stuff on it? There is an open
+      screen door leading east. There is a closed frosted-glass door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    inventory: 'You are carrying: a carrot.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I'm in the kitchen, and the task says to check the cookbook for the recipe
+      first, so I should examine the cookbook on the counter.
+    action: examine cookbook
+- step_id: 7
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: block of cheese yellow potato
+      purple potato carrot yellow apple Directions: slice the block of cheese fry
+      the block of cheese slice the yellow potato roast the yellow potato chop the
+      purple potato roast the purple potato dice the carrot grill the carrot dice
+      the yellow apple fry the yellow apple prepare meal'
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. You see a closed
+      oven in the room. You rest your hand against a wall, but you miss the wall and
+      fall onto a table. You see a knife on the table. You make out a counter. On
+      the counter you can make out a yellow apple, a yellow bell pepper, a red apple
+      and a cookbook. You idly wonder how they came up with the name TextWorld for
+      this place. It's pretty fitting. If you haven't noticed it already, there seems
+      to be something there by the wall, it's a stove. Unfortunately, there isn't
+      a thing on it. Oh! Why couldn't there just be stuff on it? There is an open
+      screen door leading east. There is a closed frosted-glass door leading north.
+      You don't like doors? Why not try going south, that entranceway is not blocked
+      by one.
+    inventory: 'You are carrying: a carrot.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now know the recipe and will need the knife for slicing, chopping,
+      and dicing, so the best next step is to take the knife from the table.
+    action: take knife from table
+- step_id: 8
+  env_state:
+    feedback: You take the knife from the table.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. You see a closed
+      oven in the room. You rest your hand against a wall, but you miss the wall and
+      fall onto a table. However, the table, like an empty table, has nothing on it.
+      You make out a counter. On the counter you can make out a yellow apple, a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is a closed frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a knife and a carrot.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I already have the carrot and knife, and the recipe requires a yellow
+      apple from the counter, so I should take the yellow apple now.
+    action: take yellow apple from counter
+- step_id: 9
+  env_state:
+    feedback: You take the yellow apple from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. You see a closed
+      oven in the room. You rest your hand against a wall, but you miss the wall and
+      fall onto a table. However, the table, like an empty table, has nothing on it.
+      You make out a counter. On the counter you can make out a yellow bell pepper,
+      a red apple and a cookbook. You idly wonder how they came up with the name TextWorld
+      for this place. It's pretty fitting. If you haven't noticed it already, there
+      seems to be something there by the wall, it's a stove. Unfortunately, there
+      isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an
+      open screen door leading east. There is a closed frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the block of cheese and both potatoes, which are not visible
+      here. The closed fridge is the most likely place for some ingredients, so I
+      should open it.
+    action: open fridge
+- step_id: 10
+  env_state:
+    feedback: You open the fridge.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is a closed frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The fridge is empty, so the missing ingredients must be elsewhere. The
+      closed frosted-glass door to the north likely leads to another room with food,
+      so I should open it.
+    action: open frosted-glass door
+- step_id: 11
+  env_state:
+    feedback: You open frosted-glass door.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the north door open, I should explore that room to look for the
+      missing cheese and potatoes.
+    action: go north
+- step_id: 12
+  env_state:
+    feedback: You find yourself in a pantry. A normal one. You start to take note
+      of what's in the room. You make out a shelf. Make a note of this, you might
+      have to put stuff on or in it later on. The shelf is wooden. But the thing is
+      empty, unfortunately. There is an open frosted-glass door leading south.
+    location: Pantry
+    description: You find yourself in a pantry. A normal one. You start to take note
+      of what's in the room. You make out a shelf. Make a note of this, you might
+      have to put stuff on or in it later on. The shelf is wooden. But the thing is
+      empty, unfortunately. There is an open frosted-glass door leading south.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The pantry is empty, so the missing ingredients must be elsewhere in
+      the house. The kitchen has another exit south, so I should return there and
+      explore that direction.
+    action: go south
+- step_id: 13
+  env_state:
+    feedback: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The unexplored route from the kitchen is south, which may lead to other
+      rooms containing the missing ingredients, so I should go south.
+    action: go south
+- step_id: 14
+  env_state:
+    feedback: You're now in the livingroom. You see a sofa. The sofa is comfy. But
+      there isn't a thing on it. There is a closed front door leading south. You don't
+      like doors? Why not try going east, that entranceway is not blocked by one.
+      You need an exit without a door? You should try going north.
+    location: Livingroom
+    description: You're now in the livingroom. You see a sofa. The sofa is comfy.
+      But there isn't a thing on it. There is a closed front door leading south. You
+      don't like doors? Why not try going east, that entranceway is not blocked by
+      one. You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The livingroom has an unexplored exit east, and I still need ingredients,
+      so I should check that room next.
+    action: go east
+- step_id: 15
+  env_state:
+    feedback: You find yourself in a bedroom. A typical kind of place. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You can see a bed. But oh no! there's nothing on this piece of garbage.
+      Hm. Oh well You don't like doors? Why not try going south, that entranceway
+      is not blocked by one. You don't like doors? Why not try going west, that entranceway
+      is not blocked by one.
+    location: Bedroom
+    description: You find yourself in a bedroom. A typical kind of place. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You can see a bed. But oh no! there's nothing on this piece of garbage.
+      Hm. Oh well You don't like doors? Why not try going south, that entranceway
+      is not blocked by one. You don't like doors? Why not try going west, that entranceway
+      is not blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The bedroom has another unexplored exit south, so I should continue searching
+      there for the remaining ingredients.
+    action: go south
+- step_id: 16
+  env_state:
+    feedback: You arrive in a corridor. A normal kind of place. You need an exit without
+      a door? You should try going east. There is an exit to the north. Don't worry,
+      there is no door.
+    location: Corridor
+    description: You arrive in a corridor. A normal kind of place. You need an exit
+      without a door? You should try going east. There is an exit to the north. Don't
+      worry, there is no door.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The corridor has an unexplored exit east, which may reveal another room
+      with ingredients, so I should go east.
+    action: go east
+- step_id: 17
+  env_state:
+    feedback: You arrive in a bathroom. An usual one. You decide to just list off
+      a complete list of everything you see in the room, because hey, why not? Were
+      you looking for a toilet? Because look over there, it's a toilet. Unfortunately,
+      there isn't a thing on it. There is an exit to the west. Don't worry, there
+      is no door.
+    location: Bathroom
+    description: You arrive in a bathroom. An usual one. You decide to just list off
+      a complete list of everything you see in the room, because hey, why not? Were
+      you looking for a toilet? Because look over there, it's a toilet. Unfortunately,
+      there isn't a thing on it. There is an exit to the west. Don't worry, there
+      is no door.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The bathroom is a dead end with no ingredients, so I should return west
+      to the corridor and try the other unexplored path.
+    action: go west
+- step_id: 18
+  env_state:
+    feedback: You arrive in a corridor. A normal kind of place. You need an exit without
+      a door? You should try going east. There is an exit to the north. Don't worry,
+      there is no door.
+    location: Corridor
+    description: You arrive in a corridor. A normal kind of place. You need an exit
+      without a door? You should try going east. There is an exit to the north. Don't
+      worry, there is no door.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining unexplored exit from the corridor is north, so I should
+      go there to continue searching for the missing ingredients.
+    action: go north
+- step_id: 19
+  env_state:
+    feedback: You find yourself in a bedroom. A typical kind of place. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You can see a bed. But oh no! there's nothing on this piece of garbage.
+      Hm. Oh well You don't like doors? Why not try going south, that entranceway
+      is not blocked by one. You don't like doors? Why not try going west, that entranceway
+      is not blocked by one.
+    location: Bedroom
+    description: You find yourself in a bedroom. A typical kind of place. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. You can see a bed. But oh no! there's nothing on this piece of garbage.
+      Hm. Oh well You don't like doors? Why not try going south, that entranceway
+      is not blocked by one. You don't like doors? Why not try going west, that entranceway
+      is not blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This is the same bedroom already explored, so I should go west to return
+      to the livingroom and search the remaining unexplored area there.
+    action: go west
+- step_id: 20
+  env_state:
+    feedback: You're now in the livingroom. You see a sofa. The sofa is comfy. But
+      there isn't a thing on it. There is a closed front door leading south. You don't
+      like doors? Why not try going east, that entranceway is not blocked by one.
+      You need an exit without a door? You should try going north.
+    location: Livingroom
+    description: You're now in the livingroom. You see a sofa. The sofa is comfy.
+      But there isn't a thing on it. There is a closed front door leading south. You
+      don't like doors? Why not try going east, that entranceway is not blocked by
+      one. You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining unexplored route from the livingroom is the closed front
+      door to the south, so I should open it and continue searching beyond it.
+    action: open front door
+- step_id: 21
+  env_state:
+    feedback: You open front door.
+    location: Livingroom
+    description: You're now in the livingroom. You see a sofa. The sofa is comfy.
+      But there isn't a thing on it. There is an open front door leading south. You
+      don't like doors? Why not try going east, that entranceway is not blocked by
+      one. You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the front door now open, I should go south to explore outside or
+      another area for the remaining ingredients.
+    action: go south
+- step_id: 22
+  env_state:
+    feedback: You are in a driveway. A normal one. There is an open front door leading
+      north. There is an exit to the south. Don't worry, there is no door.
+    location: Driveway
+    description: You are in a driveway. A normal one. There is an open front door
+      leading north. There is an exit to the south. Don't worry, there is no door.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The driveway has an unexplored exit south, so I should follow it to continue
+      looking for the block of cheese and potatoes.
+    action: go south
+- step_id: 23
+  env_state:
+    feedback: You are in a street. An ordinary one. Okay, just remember what you're
+      here to do, and everything will go great. There is a closed sliding door leading
+      east. You don't like doors? Why not try going north, that entranceway is not
+      blocked by one.
+    location: Street
+    description: You are in a street. An ordinary one. Okay, just remember what you're
+      here to do, and everything will go great. There is a closed sliding door leading
+      east. You don't like doors? Why not try going north, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The street has an unexplored closed sliding door to the east, which may
+      lead to another area with ingredients, so I should open it.
+    action: open sliding door
+- step_id: 24
+  env_state:
+    feedback: You open sliding door.
+    location: Street
+    description: You are in a street. An ordinary one. Okay, just remember what you're
+      here to do, and everything will go great. There is an open sliding door leading
+      east. You don't like doors? Why not try going north, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the sliding door open, I should go east to search the new area for
+      the remaining recipe ingredients.
+    action: go east
+- step_id: 25
+  env_state:
+    feedback: You find yourself in a supermarket. An usual kind of place. The room
+      is well lit. You bend down to tie your shoe. When you stand up, you notice a
+      showcase. The showcase is metallic. On the showcase you can make out a block
+      of cheese. Suddenly, you bump your head on the ceiling, but it's not such a
+      bad bump that it's going to prevent you from looking at objects and even things.
+      There is an open sliding door leading west.
+    location: Supermarket
+    description: You find yourself in a supermarket. An usual kind of place. The room
+      is well lit. You bend down to tie your shoe. When you stand up, you notice a
+      showcase. The showcase is metallic. On the showcase you can make out a block
+      of cheese. Suddenly, you bump your head on the ceiling, but it's not such a
+      bad bump that it's going to prevent you from looking at objects and even things.
+      There is an open sliding door leading west.
+    inventory: 'You are carrying: a yellow apple, a knife and a carrot.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I found one required ingredient, the block of cheese, and still have
+      inventory space, so I should take it from the showcase.
+    action: take block of cheese from showcase
+- step_id: 26
+  env_state:
+    feedback: You take the block of cheese from the showcase. Your score has just
+      gone up by one point.
+    location: Supermarket
+    description: You find yourself in a supermarket. An usual kind of place. The room
+      is well lit. You bend down to tie your shoe. When you stand up, you notice a
+      showcase. The showcase is metallic. The showcase appears to be empty. There
+      is an open sliding door leading west.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The supermarket has no other visible items, so I should go back west
+      and continue searching for the yellow and purple potatoes.
+    action: go west
+- step_id: 27
+  env_state:
+    feedback: You are in a street. An ordinary one. Okay, just remember what you're
+      here to do, and everything will go great. There is an open sliding door leading
+      east. You don't like doors? Why not try going north, that entranceway is not
+      blocked by one.
+    location: Street
+    description: You are in a street. An ordinary one. Okay, just remember what you're
+      here to do, and everything will go great. There is an open sliding door leading
+      east. You don't like doors? Why not try going north, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The street's other route leads north back toward the house, but I still
+      need to find more locations. Since all direct branches here are explored, I
+      should return north and continue searching from there.
+    action: go north
+- step_id: 28
+  env_state:
+    feedback: You are in a driveway. A normal one. There is an open front door leading
+      north. There is an exit to the south. Don't worry, there is no door.
+    location: Driveway
+    description: You are in a driveway. A normal one. There is an open front door
+      leading north. There is an exit to the south. Don't worry, there is no door.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need more ingredients and have not explored the backyard's north path
+      or the BBQ yet, so I should head back toward the house and then to the backyard.
+    action: go north
+- step_id: 29
+  env_state:
+    feedback: You're now in the livingroom. You see a sofa. The sofa is comfy. But
+      there isn't a thing on it. There is an open front door leading south. You don't
+      like doors? Why not try going east, that entranceway is not blocked by one.
+      You need an exit without a door? You should try going north.
+    location: Livingroom
+    description: You're now in the livingroom. You see a sofa. The sofa is comfy.
+      But there isn't a thing on it. There is an open front door leading south. You
+      don't like doors? Why not try going east, that entranceway is not blocked by
+      one. You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To reach the backyard again and investigate the remaining unexplored
+      area there, I should go north to the kitchen.
+    action: go north
+- step_id: 30
+  env_state:
+    feedback: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the potatoes, and the backyard has an unexplored northern
+      exit plus the BBQ to inspect, so I should go east to the backyard.
+    action: go east
+- step_id: 31
+  env_state:
+    feedback: You are in a backyard. A normal one. You smell a great smell, and follow
+      it to a patio chair. The patio chair appears to be empty. You can make out a
+      patio table. However, the patio table, like an empty patio table, has nothing
+      on it. Silly patio table, silly, empty, good for nothing patio table. You can
+      see a closed BBQ nearby. There is an open barn door leading east. There is an
+      open screen door leading west. You need an exit without a door? You should try
+      going north.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see a closed BBQ nearby. There is an open barn door leading east. There
+      is an open screen door leading west. You need an exit without a door? You should
+      try going north.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The closed BBQ may be useful for grilling the carrot and could even contain
+      something, so I should open it now.
+    action: open BBQ
+- step_id: 32
+  env_state:
+    feedback: You open the BBQ.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There
+      is an open barn door leading east. There is an open screen door leading west.
+      You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The BBQ is empty but it will be needed later for grilling; for now I
+      should explore the remaining unexplored exit north from the backyard to find
+      the potatoes.
+    action: go north
+- step_id: 33
+  env_state:
+    feedback: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a raw purple potato, a raw yellow potato and a yellow
+      onion on the floor.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a raw purple potato, a raw yellow potato and a yellow
+      onion on the floor.
+    inventory: 'You are carrying: a block of cheese, a yellow apple, a knife and a
+      carrot.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I found both remaining required ingredients in the garden, but I only
+      have one free slot, so I should first take one of them, starting with the raw
+      yellow potato.
+    action: take raw yellow potato
+- step_id: 34
+  env_state:
+    feedback: You pick up the yellow potato from the ground. Your score has just gone
+      up by one point.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a raw purple potato and a yellow onion on the floor.
+    inventory: 'You are carrying: a raw yellow potato, a block of cheese, a yellow
+      apple, a knife and a carrot.'
+    items: 5
+    score: 3
+    reward: 0.1875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: My inventory is full, and the knife is only needed for prep in the kitchen.
+      Since the garden is adjacent to the backyard and kitchen is close, I can temporarily
+      free space by dropping the knife here, then pick up the purple potato.
+    action: drop knife
+- step_id: 35
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a knife, a raw purple potato and a yellow onion on
+      the floor.
+    inventory: 'You are carrying: a raw yellow potato, a block of cheese, a yellow
+      apple and a carrot.'
+    items: 4
+    score: 3
+    reward: 0.1875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have room for the last required ingredient here, so I should take
+      the raw purple potato.
+    action: take raw purple potato
+- step_id: 36
+  env_state:
+    feedback: You pick up the purple potato from the ground. Your score has just gone
+      up by one point.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a knife and a yellow onion on the floor.
+    inventory: 'You are carrying: a raw purple potato, a raw yellow potato, a block
+      of cheese, a yellow apple and a carrot.'
+    items: 5
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have all ingredients but need the knife for slicing, chopping,
+      and dicing, so I should free a slot by dropping a prepared-only ingredient near
+      the kitchen path; the carrot is needed later, but I can safely leave it here
+      momentarily and take the knife back.
+    action: drop carrot
+- step_id: 37
+  env_state:
+    feedback: You drop the carrot on the ground.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a carrot, a knife and a yellow onion on the floor.
+    inventory: 'You are carrying: a raw purple potato, a raw yellow potato, a block
+      of cheese and a yellow apple.'
+    items: 4
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With one slot open, I should pick the knife back up so I can prepare
+      the ingredients in the kitchen.
+    action: take knife
+- step_id: 38
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a carrot and a yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a block of cheese and a yellow apple.'
+    items: 5
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the carrot too, but inventory is full; the best place to stage
+      items is the nearby kitchen, so I should go south toward the backyard and kitchen
+      to start processing and shuttling items.
+    action: go south
+- step_id: 39
+  env_state:
+    feedback: You are in a backyard. A normal one. You smell a great smell, and follow
+      it to a patio chair. The patio chair appears to be empty. You can make out a
+      patio table. However, the patio table, like an empty patio table, has nothing
+      on it. Silly patio table, silly, empty, good for nothing patio table. You can
+      see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There is
+      an open barn door leading east. There is an open screen door leading west. You
+      need an exit without a door? You should try going north.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There
+      is an open barn door leading east. There is an open screen door leading west.
+      You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a block of cheese and a yellow apple.'
+    items: 5
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should move into the kitchen, where I can stage items and begin the
+      required slicing, chopping, dicing, frying, and roasting steps.
+    action: go west
+- step_id: 40
+  env_state:
+    feedback: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a block of cheese and a yellow apple.'
+    items: 5
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need to fetch the carrot later, but first I can reduce inventory
+      pressure by preparing an ingredient I'm carrying. The recipe says to slice the
+      block of cheese, so I should do that now with the knife.
+    action: slice block of cheese with knife
+- step_id: 41
+  env_state:
+    feedback: You slice the block of cheese. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a sliced block of cheese and a yellow apple.'
+    items: 5
+    score: 5
+    reward: 0.3125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next recipe step for the cheese is to fry it, and the stove is here
+      for frying, so I should cook the sliced block of cheese with the stove.
+    action: cook sliced block of cheese with stove
+- step_id: 42
+  env_state:
+    feedback: You fried the block of cheese. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see a closed oven in the room. You rest your hand
+      against a wall, but you miss the wall and fall onto a table. However, the table,
+      like an empty table, has nothing on it. You make out a counter. On the counter
+      you can make out a yellow bell pepper, a red apple and a cookbook. You idly
+      wonder how they came up with the name TextWorld for this place. It's pretty
+      fitting. If you haven't noticed it already, there seems to be something there
+      by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why
+      couldn't there just be stuff on it? There is an open screen door leading east.
+      There is an open frosted-glass door leading north. You don't like doors? Why
+      not try going south, that entranceway is not blocked by one.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 6
+    reward: 0.375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the oven for roasting both potatoes, so I should open it now before
+      continuing the prep steps.
+    action: open oven
+- step_id: 43
+  env_state:
+    feedback: You open the oven.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 6
+    reward: 0.375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires slicing the yellow potato before roasting it, so
+      I should slice the raw yellow potato with the knife next.
+    action: slice raw yellow potato with knife
+- step_id: 44
+  env_state:
+    feedback: You slice the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a knife, a raw purple potato, a sliced raw yellow
+      potato, a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 7
+    reward: 0.4375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that the yellow potato is sliced, the recipe says to roast it, and
+      the oven is open, so I should cook the sliced raw yellow potato with the oven.
+    action: cook sliced raw yellow potato with oven
+- step_id: 45
+  env_state:
+    feedback: You roasted the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a knife, a raw purple potato, a sliced roasted yellow
+      potato, a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 8
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires chopping the purple potato before roasting it, so
+      I should chop the raw purple potato with the knife.
+    action: chop raw purple potato with knife
+- step_id: 46
+  env_state:
+    feedback: You chop the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a knife, a chopped raw purple potato, a sliced roasted
+      yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 9
+    reward: 0.5625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The chopped purple potato now needs roasting, so I should cook the chopped
+      raw purple potato with the oven.
+    action: cook chopped raw purple potato with oven
+- step_id: 47
+  env_state:
+    feedback: You roasted the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one.
+    inventory: 'You are carrying: a knife, a chopped roasted purple potato, a sliced
+      roasted yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the carrot from the garden, and keeping the knife plus all
+      prepared ingredients leaves no space. Since the prepared meal can likely use
+      ingredients from inventory later, I should temporarily drop the knife here and
+      go fetch the carrot.
+    action: drop knife
+- step_id: 48
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a knife on the floor.
+    inventory: 'You are carrying: a chopped roasted purple potato, a sliced roasted
+      yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 4
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With one free slot, I should go back to the garden and retrieve the carrot
+      needed for the remaining recipe steps.
+    action: go east
+- step_id: 49
+  env_state:
+    feedback: You are in a backyard. A normal one. You smell a great smell, and follow
+      it to a patio chair. The patio chair appears to be empty. You can make out a
+      patio table. However, the patio table, like an empty patio table, has nothing
+      on it. Silly patio table, silly, empty, good for nothing patio table. You can
+      see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There is
+      an open barn door leading east. There is an open screen door leading west. You
+      need an exit without a door? You should try going north.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There
+      is an open barn door leading east. There is an open screen door leading west.
+      You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a chopped roasted purple potato, a sliced roasted
+      yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 4
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The carrot is in the garden north of here, so I should go north to pick
+      it up.
+    action: go north
+- step_id: 50
+  env_state:
+    feedback: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a carrot and a yellow onion on the floor.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a carrot and a yellow onion on the floor.
+    inventory: 'You are carrying: a chopped roasted purple potato, a sliced roasted
+      yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 4
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have space available and the carrot is required for the recipe, so
+      I should take it now.
+    action: take carrot
+- step_id: 51
+  env_state:
+    feedback: You pick up the carrot from the ground.
+    location: Garden
+    description: You're now in a garden. You need an exit without a door? You should
+      try going south. There is a yellow onion on the floor.
+    inventory: 'You are carrying: a carrot, a chopped roasted purple potato, a sliced
+      roasted yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have the carrot, but I need the knife in the kitchen to dice it
+      and the yellow apple. I should return south toward the kitchen.
+    action: go south
+- step_id: 52
+  env_state:
+    feedback: You are in a backyard. A normal one. You smell a great smell, and follow
+      it to a patio chair. The patio chair appears to be empty. You can make out a
+      patio table. However, the patio table, like an empty patio table, has nothing
+      on it. Silly patio table, silly, empty, good for nothing patio table. You can
+      see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There is
+      an open barn door leading east. There is an open screen door leading west. You
+      need an exit without a door? You should try going north.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There
+      is an open barn door leading east. There is an open screen door leading west.
+      You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a carrot, a chopped roasted purple potato, a sliced
+      roasted yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To retrieve the knife and continue prep, I should return west to the
+      kitchen.
+    action: go west
+- step_id: 53
+  env_state:
+    feedback: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a knife on the floor.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a knife on the floor.
+    inventory: 'You are carrying: a carrot, a chopped roasted purple potato, a sliced
+      roasted yellow potato, a sliced fried block of cheese and a yellow apple.'
+    items: 5
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife, but inventory is full. Since the cheese and potatoes
+      are already fully prepared, I can temporarily drop one completed ingredient
+      here to free a slot and pick the knife up.
+    action: drop sliced fried block of cheese
+- step_id: 54
+  env_state:
+    feedback: You drop the block of cheese on the ground.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a sliced fried block of cheese and a knife on the floor.
+    inventory: 'You are carrying: a carrot, a chopped roasted purple potato, a sliced
+      roasted yellow potato and a yellow apple.'
+    items: 4
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that I have room, I should pick up the knife so I can complete the
+      remaining cutting steps.
+    action: take knife
+- step_id: 55
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a sliced fried block of cheese on the floor.
+    inventory: 'You are carrying: a knife, a carrot, a chopped roasted purple potato,
+      a sliced roasted yellow potato and a yellow apple.'
+    items: 5
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires dicing the carrot before grilling it, so I should
+      dice the carrot with the knife next.
+    action: dice carrot with knife
+- step_id: 56
+  env_state:
+    feedback: You dice the carrot. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a sliced fried block of cheese on the floor.
+    inventory: 'You are carrying: a knife, a diced carrot, a chopped roasted purple
+      potato, a sliced roasted yellow potato and a yellow apple.'
+    items: 5
+    score: 11
+    reward: 0.6875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The diced carrot now needs grilling, which is done at the BBQ in the
+      backyard, so I should go east toward the backyard.
+    action: go east
+- step_id: 57
+  env_state:
+    feedback: You are in a backyard. A normal one. You smell a great smell, and follow
+      it to a patio chair. The patio chair appears to be empty. You can make out a
+      patio table. However, the patio table, like an empty patio table, has nothing
+      on it. Silly patio table, silly, empty, good for nothing patio table. You can
+      see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There is
+      an open barn door leading east. There is an open screen door leading west. You
+      need an exit without a door? You should try going north.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There
+      is an open barn door leading east. There is an open screen door leading west.
+      You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a knife, a diced carrot, a chopped roasted purple
+      potato, a sliced roasted yellow potato and a yellow apple.'
+    items: 5
+    score: 11
+    reward: 0.6875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I'm at the BBQ and the recipe requires grilling the diced carrot, so
+      I should cook it with the BBQ now.
+    action: cook diced carrot with BBQ
+- step_id: 58
+  env_state:
+    feedback: You grilled the carrot. Your score has just gone up by one point.
+    location: Backyard
+    description: You are in a backyard. A normal one. You smell a great smell, and
+      follow it to a patio chair. The patio chair appears to be empty. You can make
+      out a patio table. However, the patio table, like an empty patio table, has
+      nothing on it. Silly patio table, silly, empty, good for nothing patio table.
+      You can see an opened BBQ nearby. The BBQ is empty! What a waste of a day! There
+      is an open barn door leading east. There is an open screen door leading west.
+      You need an exit without a door? You should try going north.
+    inventory: 'You are carrying: a knife, a diced grilled carrot, a chopped roasted
+      purple potato, a sliced roasted yellow potato and a yellow apple.'
+    items: 5
+    score: 12
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining unfinished ingredient is the yellow apple, which must be
+      diced and fried, so I should return to the kitchen to use the knife and stove.
+    action: go west
+- step_id: 59
+  env_state:
+    feedback: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a sliced fried block of cheese on the floor.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a sliced fried block of cheese on the floor.
+    inventory: 'You are carrying: a knife, a diced grilled carrot, a chopped roasted
+      purple potato, a sliced roasted yellow potato and a yellow apple.'
+    items: 5
+    score: 12
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now in the kitchen with the knife, I should dice the yellow apple as
+      required by the recipe.
+    action: dice yellow apple with knife
+- step_id: 60
+  env_state:
+    feedback: You dice the yellow apple. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a sliced fried block of cheese on the floor.
+    inventory: 'You are carrying: a knife, a diced grilled carrot, a chopped roasted
+      purple potato, a sliced roasted yellow potato and a diced yellow apple.'
+    items: 5
+    score: 13
+    reward: 0.8125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The diced yellow apple now needs frying, and the stove is here, so I
+      should cook the diced yellow apple with the stove.
+    action: cook diced yellow apple with stove
+- step_id: 61
+  env_state:
+    feedback: You fried the yellow apple. Your score has just gone up by one point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a sliced fried block of cheese on the floor.
+    inventory: 'You are carrying: a knife, a diced grilled carrot, a chopped roasted
+      purple potato, a sliced roasted yellow potato and a diced fried yellow apple.'
+    items: 5
+    score: 14
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: All items in my inventory are recipe-ready, but the sliced fried block
+      of cheese is still on the kitchen floor and must be in my inventory to prepare
+      the meal. I no longer need the knife, so I should drop it to free a slot.
+    action: drop knife
+- step_id: 62
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a knife and a sliced fried block of cheese on the floor.
+    inventory: 'You are carrying: a diced grilled carrot, a chopped roasted purple
+      potato, a sliced roasted yellow potato and a diced fried yellow apple.'
+    items: 4
+    score: 14
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With a free slot, I should pick up the final prepared ingredient, the
+      sliced fried block of cheese, so I have all recipe components in inventory.
+    action: take sliced fried block of cheese
+- step_id: 63
+  env_state:
+    feedback: You pick up the block of cheese from the ground.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a knife on the floor.
+    inventory: 'You are carrying: a sliced fried block of cheese, a diced grilled
+      carrot, a chopped roasted purple potato, a sliced roasted yellow potato and
+      a diced fried yellow apple.'
+    items: 5
+    score: 14
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have all five correctly prepared ingredients in my inventory, so
+      the next step is to combine them by preparing the meal.
+    action: prepare meal
+- step_id: 64
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a knife on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 15
+    reward: 0.9375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared and the goal says to enjoy it once done, so I should
+      eat the meal now.
+    action: eat meal
+- step_id: 65
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 16 out of a possible 16, in 64 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You've entered a kitchen. You can see a fridge. The fridge is empty!
+      What a waste of a day! You see an opened oven in the room. Empty! What kind
+      of nightmare TextWorld is this? You rest your hand against a wall, but you miss
+      the wall and fall onto a table. However, the table, like an empty table, has
+      nothing on it. You make out a counter. On the counter you can make out a yellow
+      bell pepper, a red apple and a cookbook. You idly wonder how they came up with
+      the name TextWorld for this place. It's pretty fitting. If you haven't noticed
+      it already, there seems to be something there by the wall, it's a stove. Unfortunately,
+      there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There
+      is an open screen door leading east. There is an open frosted-glass door leading
+      north. You don't like doors? Why not try going south, that entranceway is not
+      blocked by one. There is a knife on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 16
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task with a perfect score, so I should quit the game.
+    action: quit

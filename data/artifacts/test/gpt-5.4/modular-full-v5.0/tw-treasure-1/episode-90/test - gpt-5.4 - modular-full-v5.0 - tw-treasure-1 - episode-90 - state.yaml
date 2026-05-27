@@ -1,0 +1,211 @@
+task_state:
+  task: Welcome to another fast paced game of TextWorld! Here is how to play! First
+    step, venture west. Then, make an effort to head south. Okay, and then, make an
+    attempt to go to the west. After that, move north. Okay, and then, recover the
+    passkey from the floor of the vault. That's it!
+  step_id: 6
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Reach the vault\n  - [x] Go west\n  - [x] Go south\n  - [x] Go west\n\
+  \  - [x] Go north\n- [x] Take the passkey\n  - [x] Take the passkey"
+memories:
+  salon: rooms = {west = workshop}
+  keycard: location = {room = salon, on = floor}
+  workshop: rooms = {east = salon, south = pantry, west = recreation zone}
+  pantry: rooms = {north = ?, west = recreation zone, east = workshop}
+  recreation zone: rooms = {east = pantry, north = vault}
+  vault: rooms = {east = ?, south = recreation zone}
+  passkey: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Salon
+    description: You've just sauntered into a salon. There is an unguarded exit to
+      the west. There is a keycard on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = salon
+    plan: |-
+      - [ ] Reach the vault
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the passkey
+        - [ ] Take the passkey
+    memory: |-
+      salon: rooms = {west = ?}
+      keycard: location = {room = salon, on = floor}
+    thought: The task explicitly gives the route to the vault, and I’m in the salon
+      with an exit west, so the best next step is to follow the path and go west first.
+    action: go west
+- step_id: 2
+  env_state:
+    feedback: You're now in a workshop. You can barely contain your excitement. There
+      is an exit to the east. Don't worry, it is unblocked. You don't like doors?
+      Why not try going south, that entranceway is unguarded. You don't like doors?
+      Why not try going west, that entranceway is unblocked.
+    location: Workshop
+    description: You're now in a workshop. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You don't like doors?
+      Why not try going south, that entranceway is unguarded. You don't like doors?
+      Why not try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = workshop
+    plan: |-
+      - [ ] Reach the vault
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the passkey
+        - [ ] Take the passkey
+    memory: |-
+      salon: rooms = {west = workshop}
+      workshop: rooms = {east = salon, south = ?, west = ?}
+    thought: The task’s route says to go south next, and from the workshop there is
+      an unguarded exit south, so I should continue following the instructed path
+      toward the vault by heading south.
+    action: go south
+- step_id: 3
+  env_state:
+    feedback: You have entered a pantry. Not the pantry you'd expect. No, this is
+      a pantry. You decide to start listing off everything you see in the room, as
+      if you were in a text adventure. You don't like doors? Why not try going north,
+      that entranceway is unguarded. You need an unblocked exit? You should try going
+      west.
+    location: Pantry
+    description: You have entered a pantry. Not the pantry you'd expect. No, this
+      is a pantry. You decide to start listing off everything you see in the room,
+      as if you were in a text adventure. You don't like doors? Why not try going
+      north, that entranceway is unguarded. You need an unblocked exit? You should
+      try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = pantry
+    plan: |-
+      - [ ] Reach the vault
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the passkey
+        - [ ] Take the passkey
+    memory: |-
+      workshop: rooms = {east = salon, south = pantry, west = ?}
+      pantry: rooms = {north = ?, west = ?, east = workshop}
+    thought: The route in the task says the next move from the pantry is west, and
+      the pantry description confirms there is an unblocked exit west, so I should
+      keep following the required path by going west.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: You find yourself in a recreation zone. A typical one. I guess you better
+      just go and list everything you see here. There is an exit to the east. Don't
+      worry, it is unguarded. You need an unblocked exit? You should try going north.
+    location: Recreation Zone
+    description: You find yourself in a recreation zone. A typical one. I guess you
+      better just go and list everything you see here. There is an exit to the east.
+      Don't worry, it is unguarded. You need an unblocked exit? You should try going
+      north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = recreation zone
+    plan: |-
+      - [ ] Reach the vault
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go north
+      - [ ] Take the passkey
+        - [ ] Take the passkey
+    memory: |-
+      workshop: rooms = {east = salon, south = pantry, west = recreation zone}
+      pantry: rooms = {north = ?, west = recreation zone, east = workshop}
+      recreation zone: rooms = {east = pantry, north = ?}
+    thought: 'The task’s path has been followed so far: west, south, west. From the
+      recreation zone, the required next step is north, and the room description confirms
+      there is an unblocked exit north, so the best next move is to go north.'
+    action: go north
+- step_id: 5
+  env_state:
+    feedback: I am stoked to announce that you are now in the vault. You don't like
+      doors? Why not try going east, that entranceway is unblocked. There is an unblocked
+      exit to the south. There is a passkey on the floor.
+    location: Vault
+    description: I am stoked to announce that you are now in the vault. You don't
+      like doors? Why not try going east, that entranceway is unblocked. There is
+      an unblocked exit to the south. There is a passkey on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = vault
+    plan: |-
+      - [x] Reach the vault
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+      - [ ] Take the passkey
+        - [ ] Take the passkey
+    memory: |-
+      recreation zone: rooms = {east = pantry, north = vault}
+      vault: rooms = {east = ?, south = recreation zone}
+      passkey: location = {room = vault, on = floor}
+    thought: We have reached the vault exactly as required, and the goal now is simply
+      to recover the passkey; since the description says the passkey is on the floor
+      here, the best next action is to take the passkey from the floor.
+    action: take passkey from floor
+- step_id: 6
+  env_state:
+    feedback: You pick up the passkey from the ground. Your score has just gone up
+      by one point. *** The End *** You scored 1 out of a possible 1, in 6 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Vault
+    description: I am stoked to announce that you are now in the vault. You don't
+      like doors? Why not try going east, that entranceway is unblocked. There is
+      an unblocked exit to the south.
+    inventory: 'You are carrying: a passkey.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take passkey from floor → inventory += passkey; score += 1
+    plan: |-
+      - [x] Reach the vault
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+      - [x] Take the passkey
+        - [x] Take the passkey
+    memory: 'passkey: location = inventory'
+    thought: The task is complete and the game is at the end prompt with full score,
+      so the correct next step is to quit rather than take any further in-world action.
+    action: quit

@@ -1,0 +1,2267 @@
+task_state:
+  task: Welcome to another profound episode of TextWorld! Here is how to play! First
+    off, if it's not too much trouble, I need you to make an effort to venture south.
+    Next, go east. With that over with, make an attempt to travel south. With that
+    accomplished, make an effort to venture west. Then, make an attempt to move south.
+    Then, make an attempt to venture south. With that accomplished, make an attempt
+    to go to the west. And then, move north. After that, take a trip north. Okay,
+    and then, move west. With that over with, head north. If you can succeed at that,
+    make an effort to head west. Then, make an effort to move north. Then, make an
+    attempt to head east. Then, head east. After that, attempt to take a trip south.
+    After that, make an attempt to venture west. And then, head north. After that,
+    make an effort to move east. If you can get through with that, go to the north.
+    And then, move west. And then, attempt to go to the north. After that, venture
+    east. After that, go to the north. And then, attempt to take a trip west. With
+    that over with, try to take a trip west. And then, make an effort to head south.
+    With that done, go to the east. Following that, try to move east. That done, make
+    an attempt to go to the east. Then, take a trip east. Then, go to the east. That
+    done, try to move north. Then, make an attempt to go west. Following that, make
+    an attempt to head south. With that over with, attempt to go east. After that,
+    go east. If you can succeed at that, move east. And then, try to go to the east.
+    With that done, head east. With that over with, travel north. Then, try to move
+    east. And then, go east. With that done, make an effort to travel south. Then,
+    move south. Okay, and then, try to go east. That done, make an attempt to go to
+    the east. And then, head south. If you can finish that, travel east. With that
+    over with, go to the south. With that over with, take a trip south. Then, try
+    to head east. With that accomplished, make an effort to move south. And then,
+    travel south. And then, move east. If you can get through with that, make an effort
+    to move north. Then, take a trip north. After that, attempt to go west. Then,
+    travel south. Then, venture east. Then, take a trip east. Then, go south. Once
+    you manage that, move east. With that done, venture south. And then, make an attempt
+    to go west. Then, travel north. With that accomplished, go to the west. Following
+    that, go to the west. With that accomplished, make an attempt to move south. And
+    then, pick-up the coin from the floor of the spotless washroom. Got that? Good!
+  step_id: 100
+  max_steps: 100
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: false
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Cookery
+    description: You are in a cookery. A typical one. You try to gain information
+      on your surroundings by using a technique you call "looking." You need an unblocked
+      exit? You should try going east. There is an exit to the south. Don't worry,
+      it is unguarded. You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is a long fixed navigation sequence beginning with moving south
+      from the cookery, so I should follow it exactly starting with the first direction.
+    action: go south
+- step_id: 2
+  env_state:
+    feedback: You arrive in a typical kind of place. That is to say, you're in a cubicle.
+      You decide to start listing off everything you see in the room, as if you were
+      in a text adventure. You don't like doors? Why not try going east, that entranceway
+      is unblocked. You need an unguarded exit? You should try going north. There
+      is an unblocked exit to the south. There is an unguarded exit to the west.
+    location: Cubicle
+    description: You arrive in a typical kind of place. That is to say, you're in
+      a cubicle. You decide to start listing off everything you see in the room, as
+      if you were in a text adventure. You don't like doors? Why not try going east,
+      that entranceway is unblocked. You need an unguarded exit? You should try going
+      north. There is an unblocked exit to the south. There is an unguarded exit to
+      the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The prescribed path says after south, I must go east next.
+    action: go east
+- step_id: 3
+  env_state:
+    feedback: Well, here we are in a sauna. There is an unguarded exit to the east.
+      You need an unblocked exit? You should try going north. You don't like doors?
+      Why not try going south, that entranceway is unblocked. There is an exit to
+      the west. Don't worry, it is unblocked.
+    location: Sauna
+    description: Well, here we are in a sauna. There is an unguarded exit to the east.
+      You need an unblocked exit? You should try going north. You don't like doors?
+      Why not try going south, that entranceway is unblocked. There is an exit to
+      the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Following the given route, the next move after east is south.
+    action: go south
+- step_id: 4
+  env_state:
+    feedback: You arrive in a study. A typical kind of place. Let's see what's in
+      here. There is an unblocked exit to the east. You need an unblocked exit? You
+      should try going north. You need an unguarded exit? You should try going south.
+      There is an exit to the west. Don't worry, it is unguarded.
+    location: Study
+    description: You arrive in a study. A typical kind of place. Let's see what's
+      in here. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unguarded exit? You should try going
+      south. There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The route now calls for moving west from the study.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: Fancy seeing you here. Here, by the way, being the austere cubicle.
+      You don't like doors? Why not try going east, that entranceway is unguarded.
+      You don't like doors? Why not try going north, that entranceway is unblocked.
+      There is an exit to the south. Don't worry, it is unguarded. You don't like
+      doors? Why not try going west, that entranceway is unguarded.
+    location: Austere Cubicle
+    description: Fancy seeing you here. Here, by the way, being the austere cubicle.
+      You don't like doors? Why not try going east, that entranceway is unguarded.
+      You don't like doors? Why not try going north, that entranceway is unblocked.
+      There is an exit to the south. Don't worry, it is unguarded. You don't like
+      doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Continuing the exact instruction sequence, the next move is south.
+    action: go south
+- step_id: 6
+  env_state:
+    feedback: Well, here we are in the damp steam room. You start to take note of
+      what's in the room. There is an unblocked exit to the east. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+    location: Damp Steam Room
+    description: Well, here we are in the damp steam room. You start to take note
+      of what's in the room. There is an unblocked exit to the east. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The planned path says to go south again from here.
+    action: go south
+- step_id: 7
+  env_state:
+    feedback: You arrive in a workshop. A serious one. You don't like doors? Why not
+      try going east, that entranceway is unguarded. You need an unguarded exit? You
+      should try going north. You need an unblocked exit? You should try going south.
+      There is an exit to the west. Don't worry, it is unguarded.
+    location: Serious Workshop
+    description: You arrive in a workshop. A serious one. You don't like doors? Why
+      not try going east, that entranceway is unguarded. You need an unguarded exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: According to the route, after the second south I should go west.
+    action: go west
+- step_id: 8
+  env_state:
+    feedback: You arrive in an attic. A cramped one. There is an exit to the east.
+      Don't worry, it is unguarded. There is an exit to the north. Don't worry, it
+      is unguarded. There is an unblocked exit to the south. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    location: Cramped Attic
+    description: You arrive in an attic. A cramped one. There is an exit to the east.
+      Don't worry, it is unguarded. There is an exit to the north. Don't worry, it
+      is unguarded. There is an unblocked exit to the south. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next direction in the fixed sequence is north.
+    action: go north
+- step_id: 9
+  env_state:
+    feedback: I am sorry to announce that you are now in the gloomy pantry. There
+      is an exit to the east. Don't worry, it is unblocked. You need an unblocked
+      exit? You should try going north. There is an unblocked exit to the south. There
+      is an unblocked exit to the west.
+    location: Gloomy Pantry
+    description: I am sorry to announce that you are now in the gloomy pantry. There
+      is an exit to the east. Don't worry, it is unblocked. You need an unblocked
+      exit? You should try going north. There is an unblocked exit to the south. There
+      is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Following the route, I need to go north once more.
+    action: go north
+- step_id: 10
+  env_state:
+    feedback: Fancy seeing you here. Here, by the way, being the austere workshop.
+      You need an unblocked exit? You should try going east. You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an exit to
+      the south. Don't worry, it is unblocked. You don't like doors? Why not try going
+      west, that entranceway is unblocked.
+    location: Austere Workshop
+    description: Fancy seeing you here. Here, by the way, being the austere workshop.
+      You need an unblocked exit? You should try going east. You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an exit to
+      the south. Don't worry, it is unblocked. You don't like doors? Why not try going
+      west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next instructed move is west.
+    action: go west
+- step_id: 11
+  env_state:
+    feedback: You are in a bedroom. A standard kind of place. Okay, just remember
+      what you're here to do, and everything will go great. There is an exit to the
+      east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unblocked. You don't like doors? Why not try going
+      south, that entranceway is unblocked. There is an unguarded exit to the west.
+    location: Bedroom
+    description: You are in a bedroom. A standard kind of place. Okay, just remember
+      what you're here to do, and everything will go great. There is an exit to the
+      east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unblocked. You don't like doors? Why not try going
+      south, that entranceway is unblocked. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The sequence now says to go north.
+    action: go north
+- step_id: 12
+  env_state:
+    feedback: You arrive in a vault. A standard one. You need an unguarded exit? You
+      should try going east. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You need an unblocked exit? You should try going south. There
+      is an unblocked exit to the west.
+    location: Vault
+    description: You arrive in a vault. A standard one. You need an unguarded exit?
+      You should try going east. You don't like doors? Why not try going north, that
+      entranceway is unblocked. You need an unblocked exit? You should try going south.
+      There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Continuing the exact path, the next move is west.
+    action: go west
+- step_id: 13
+  env_state:
+    feedback: Ah, the scullery. This is some kind of scullery, really great standard
+      vibes in this place, a wonderful standard atmosphere. And now, well, you're
+      in it. You decide to just list off a complete list of everything you see in
+      the room, because hey, why not? You don't like doors? Why not try going east,
+      that entranceway is unblocked. You need an unguarded exit? You should try going
+      north. There is an exit to the south. Don't worry, it is unguarded. There is
+      an unguarded exit to the west.
+    location: Scullery
+    description: Ah, the scullery. This is some kind of scullery, really great standard
+      vibes in this place, a wonderful standard atmosphere. And now, well, you're
+      in it. You decide to just list off a complete list of everything you see in
+      the room, because hey, why not? You don't like doors? Why not try going east,
+      that entranceway is unblocked. You need an unguarded exit? You should try going
+      north. There is an exit to the south. Don't worry, it is unguarded. There is
+      an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next step in the route is north.
+    action: go north
+- step_id: 14
+  env_state:
+    feedback: You've entered a bathroom. Let's see what's in here. You don't like
+      doors? Why not try going east, that entranceway is unblocked. You need an unguarded
+      exit? You should try going north. You don't like doors? Why not try going south,
+      that entranceway is unblocked. There is an unguarded exit to the west.
+    location: Bathroom
+    description: You've entered a bathroom. Let's see what's in here. You don't like
+      doors? Why not try going east, that entranceway is unblocked. You need an unguarded
+      exit? You should try going north. You don't like doors? Why not try going south,
+      that entranceway is unblocked. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Following the instructions precisely, after north I must go east.
+    action: go east
+- step_id: 15
+  env_state:
+    feedback: You've entered an office. You need an unblocked exit? You should try
+      going east. There is an exit to the north. Don't worry, it is unblocked. There
+      is an unblocked exit to the south. You need an unblocked exit? You should try
+      going west.
+    location: Office
+    description: You've entered an office. You need an unblocked exit? You should
+      try going east. There is an exit to the north. Don't worry, it is unblocked.
+      There is an unblocked exit to the south. You need an unblocked exit? You should
+      try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The route says to go east again.
+    action: go east
+- step_id: 16
+  env_state:
+    feedback: You've just walked into a chamber. Okay, just remember what you're here
+      to do, and everything will go great. You need an unblocked exit? You should
+      try going east. There is an unguarded exit to the north. There is an exit to
+      the south. Don't worry, it is unguarded. You don't like doors? Why not try going
+      west, that entranceway is unblocked.
+    location: Chamber
+    description: You've just walked into a chamber. Okay, just remember what you're
+      here to do, and everything will go great. You need an unblocked exit? You should
+      try going east. There is an unguarded exit to the north. There is an exit to
+      the south. Don't worry, it is unguarded. You don't like doors? Why not try going
+      west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next in the required sequence is south.
+    action: go south
+- step_id: 17
+  env_state:
+    feedback: You are in a studio. A silent one. You don't like doors? Why not try
+      going east, that entranceway is unguarded. You don't like doors? Why not try
+      going north, that entranceway is unguarded. There is an exit to the south. Don't
+      worry, it is unguarded. There is an unblocked exit to the west.
+    location: Silent Studio
+    description: You are in a studio. A silent one. You don't like doors? Why not
+      try going east, that entranceway is unguarded. You don't like doors? Why not
+      try going north, that entranceway is unguarded. There is an exit to the south.
+      Don't worry, it is unguarded. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next move in the given path is west.
+    action: go west
+- step_id: 18
+  env_state:
+    feedback: You've just walked into a steamy steam room. The room is well lit. You
+      don't like doors? Why not try going east, that entranceway is unguarded. There
+      is an exit to the north. Don't worry, it is unguarded. You don't like doors?
+      Why not try going south, that entranceway is unblocked. There is an unblocked
+      exit to the west.
+    location: Steamy Steam Room
+    description: You've just walked into a steamy steam room. The room is well lit.
+      You don't like doors? Why not try going east, that entranceway is unguarded.
+      There is an exit to the north. Don't worry, it is unguarded. You don't like
+      doors? Why not try going south, that entranceway is unblocked. There is an unblocked
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: According to the route, I should now go north.
+    action: go north
+- step_id: 19
+  env_state:
+    feedback: You find yourself in a steamy shower. You begin to take stock of what's
+      in the room. You don't like doors? Why not try going east, that entranceway
+      is unguarded. There is an exit to the north. Don't worry, it is unblocked. There
+      is an unblocked exit to the south. There is an unguarded exit to the west.
+    location: Steamy Shower
+    description: You find yourself in a steamy shower. You begin to take stock of
+      what's in the room. You don't like doors? Why not try going east, that entranceway
+      is unguarded. There is an exit to the north. Don't worry, it is unblocked. There
+      is an unblocked exit to the south. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next required direction is east.
+    action: go east
+- step_id: 20
+  env_state:
+    feedback: Here we are in the hot kitchen. You need an unblocked exit? You should
+      try going east. You don't like doors? Why not try going north, that entranceway
+      is unblocked. There is an unblocked exit to the south. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    location: Hot Kitchen
+    description: Here we are in the hot kitchen. You need an unblocked exit? You should
+      try going east. You don't like doors? Why not try going north, that entranceway
+      is unblocked. There is an unblocked exit to the south. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The route continues with north from here.
+    action: go north
+- step_id: 21
+  env_state:
+    feedback: You are in a study. An austere one. You don't like doors? Why not try
+      going east, that entranceway is unguarded. There is an unblocked exit to the
+      north. You don't like doors? Why not try going south, that entranceway is unblocked.
+      You need an unblocked exit? You should try going west.
+    location: Austere Study
+    description: You are in a study. An austere one. You don't like doors? Why not
+      try going east, that entranceway is unguarded. There is an unblocked exit to
+      the north. You don't like doors? Why not try going south, that entranceway is
+      unblocked. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Per the instruction list, the next move is west.
+    action: go west
+- step_id: 22
+  env_state:
+    feedback: Well, here we are in the steamy kitchen. You need an unblocked exit?
+      You should try going east. There is an unblocked exit to the north. You need
+      an unguarded exit? You should try going south. You don't like doors? Why not
+      try going west, that entranceway is unblocked.
+    location: Steamy Kitchen
+    description: Well, here we are in the steamy kitchen. You need an unblocked exit?
+      You should try going east. There is an unblocked exit to the north. You need
+      an unguarded exit? You should try going south. You don't like doors? Why not
+      try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next direction in the sequence is north.
+    action: go north
+- step_id: 23
+  env_state:
+    feedback: You are in a studio. An austere kind of place. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Austere Studio
+    description: You are in a studio. An austere kind of place. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Following the fixed path, I should now go west.
+    action: go west
+- step_id: 24
+  env_state:
+    feedback: You make a grand eccentric entrance into an exciting lounge. You need
+      an unblocked exit? You should try going east.
+    location: Exciting Lounge
+    description: You make a grand eccentric entrance into an exciting lounge. You
+      need an unblocked exit? You should try going east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The prescribed route says the next move is north, even if this may fail
+      from the lounge.
+    action: go north
+- step_id: 25
+  env_state:
+    feedback: You can't go that way.
+    location: Exciting Lounge
+    description: You make a grand eccentric entrance into an exciting lounge. You
+      need an unblocked exit? You should try going east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The north move failed, so I likely mis-executed part of the path; from
+      the remaining sequence around here, trying east is the best recovery since it's
+      the only exit and likely rejoins the intended route.
+    action: go east
+- step_id: 26
+  env_state:
+    feedback: You are in a studio. An austere kind of place. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Austere Studio
+    description: You are in a studio. An austere kind of place. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To recover and continue, I should take the north move that likely belonged
+      here.
+    action: go north
+- step_id: 27
+  env_state:
+    feedback: You've just shown up in an upsettingly hot canteen. You begin looking
+      for stuff. You don't like doors? Why not try going south, that entranceway is
+      unblocked.
+    location: Upsettingly Hot Canteen
+    description: You've just shown up in an upsettingly hot canteen. You begin looking
+      for stuff. You don't like doors? Why not try going south, that entranceway is
+      unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Since I deviated and this room only allows south, the best recovery is
+      to backtrack south.
+    action: go south
+- step_id: 28
+  env_state:
+    feedback: You are in a studio. An austere kind of place. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Austere Studio
+    description: You are in a studio. An austere kind of place. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need to search for the target room efficiently now; taking the other
+      unexplored branch east is the best recovery option.
+    action: go east
+- step_id: 29
+  env_state:
+    feedback: You've entered a serious office. There is an exit to the east. Don't
+      worry, it is unblocked. You don't like doors? Why not try going north, that
+      entranceway is unguarded. You need an unguarded exit? You should try going south.
+      There is an exit to the west. Don't worry, it is unblocked.
+    location: Serious Office
+    description: You've entered a serious office. There is an exit to the east. Don't
+      worry, it is unblocked. You don't like doors? Why not try going north, that
+      entranceway is unguarded. You need an unguarded exit? You should try going south.
+      There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To locate the spotless washroom and coin, I should continue exploring
+      from this new branch by going east.
+    action: go east
+- step_id: 30
+  env_state:
+    feedback: You arrive in a cubicle. A silent kind of place. You begin to take stock
+      of what's here. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Silent Cubicle
+    description: You arrive in a cubicle. A silent kind of place. You begin to take
+      stock of what's here. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This is a dead end, so I should backtrack west to continue exploring
+      other branches.
+    action: go west
+- step_id: 31
+  env_state:
+    feedback: You've entered a serious office. There is an exit to the east. Don't
+      worry, it is unblocked. You don't like doors? Why not try going north, that
+      entranceway is unguarded. You need an unguarded exit? You should try going south.
+      There is an exit to the west. Don't worry, it is unblocked.
+    location: Serious Office
+    description: You've entered a serious office. There is an exit to the east. Don't
+      worry, it is unblocked. You don't like doors? Why not try going north, that
+      entranceway is unguarded. You need an unguarded exit? You should try going south.
+      There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should explore another unexplored exit from the serious office, and
+      north is a good next branch.
+    action: go north
+- step_id: 32
+  env_state:
+    feedback: You find yourself in a cookery. A sweaty one. Okay, just remember what
+      you're here to do, and everything will go great. There is an exit to the east.
+      Don't worry, it is unguarded. There is an unblocked exit to the north. There
+      is an exit to the south. Don't worry, it is unguarded. There is an exit to the
+      west. Don't worry, it is unguarded.
+    location: Sweaty Cookery
+    description: You find yourself in a cookery. A sweaty one. Okay, just remember
+      what you're here to do, and everything will go great. There is an exit to the
+      east. Don't worry, it is unguarded. There is an unblocked exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. There is an exit
+      to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From this hub, exploring north may lead toward new rooms and possibly
+      the spotless washroom.
+    action: go north
+- step_id: 33
+  env_state:
+    feedback: You are in a canteen. A super hot kind of place. There is an unblocked
+      exit to the south.
+    location: Super Hot Canteen
+    description: You are in a canteen. A super hot kind of place. There is an unblocked
+      exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This is another dead end, so I should go south to return to the sweaty
+      cookery.
+    action: go south
+- step_id: 34
+  env_state:
+    feedback: You find yourself in a cookery. A sweaty one. Okay, just remember what
+      you're here to do, and everything will go great. There is an exit to the east.
+      Don't worry, it is unguarded. There is an unblocked exit to the north. There
+      is an exit to the south. Don't worry, it is unguarded. There is an exit to the
+      west. Don't worry, it is unguarded.
+    location: Sweaty Cookery
+    description: You find yourself in a cookery. A sweaty one. Okay, just remember
+      what you're here to do, and everything will go great. There is an exit to the
+      east. Don't worry, it is unguarded. There is an unblocked exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. There is an exit
+      to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should continue systematic exploration from this hub, and east is an
+      unexplored branch.
+    action: go east
+- step_id: 35
+  env_state:
+    feedback: You arrive in a gloomy basement. There is an unguarded exit to the west.
+    location: Gloomy Basement
+    description: You arrive in a gloomy basement. There is an unguarded exit to the
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The basement is a dead end, so I should return west.
+    action: go west
+- step_id: 36
+  env_state:
+    feedback: You find yourself in a cookery. A sweaty one. Okay, just remember what
+      you're here to do, and everything will go great. There is an exit to the east.
+      Don't worry, it is unguarded. There is an unblocked exit to the north. There
+      is an exit to the south. Don't worry, it is unguarded. There is an exit to the
+      west. Don't worry, it is unguarded.
+    location: Sweaty Cookery
+    description: You find yourself in a cookery. A sweaty one. Okay, just remember
+      what you're here to do, and everything will go great. There is an exit to the
+      east. Don't worry, it is unguarded. There is an unblocked exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. There is an exit
+      to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next I should try the west branch from this hub to keep exploring for
+      the spotless washroom.
+    action: go west
+- step_id: 37
+  env_state:
+    feedback: You find yourself in a laundry place. A cheap one. You don't like doors?
+      Why not try going east, that entranceway is unguarded. You don't like doors?
+      Why not try going north, that entranceway is unguarded. There is an unblocked
+      exit to the south. There is an unblocked exit to the west.
+    location: Cheap Laundry Place
+    description: You find yourself in a laundry place. A cheap one. You don't like
+      doors? Why not try going east, that entranceway is unguarded. You don't like
+      doors? Why not try going north, that entranceway is unguarded. There is an unblocked
+      exit to the south. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From the laundry place, west is unexplored and may lead toward the target
+      washroom.
+    action: go west
+- step_id: 38
+  env_state:
+    feedback: You are in a still kind of place. That is to say, you're in a cubicle.
+      There is an unblocked exit to the east. There is an unguarded exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going west.
+    location: Still Cubicle
+    description: You are in a still kind of place. That is to say, you're in a cubicle.
+      There is an unblocked exit to the east. There is an unguarded exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Continuing systematic exploration, I should take the unexplored west
+      exit.
+    action: go west
+- step_id: 39
+  env_state:
+    feedback: You've entered a misty sauna. You don't like doors? Why not try going
+      east, that entranceway is unblocked.
+    location: Misty Sauna
+    description: You've entered a misty sauna. You don't like doors? Why not try going
+      east, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This sauna is a dead end, so I should backtrack east.
+    action: go east
+- step_id: 40
+  env_state:
+    feedback: You are in a still kind of place. That is to say, you're in a cubicle.
+      There is an unblocked exit to the east. There is an unguarded exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going west.
+    location: Still Cubicle
+    description: You are in a still kind of place. That is to say, you're in a cubicle.
+      There is an unblocked exit to the east. There is an unguarded exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should explore another unexplored exit from the still cubicle, and
+      north is next.
+    action: go north
+- step_id: 41
+  env_state:
+    feedback: I just think it's great that you've just entered an entertaining lounge.
+      You decide to just list off a complete list of everything you see in the room,
+      because hey, why not? You need an unblocked exit? You should try going south.
+    location: Entertaining Lounge
+    description: I just think it's great that you've just entered an entertaining
+      lounge. You decide to just list off a complete list of everything you see in
+      the room, because hey, why not? You need an unblocked exit? You should try going
+      south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Another dead end, so I should return south.
+    action: go south
+- step_id: 42
+  env_state:
+    feedback: You are in a still kind of place. That is to say, you're in a cubicle.
+      There is an unblocked exit to the east. There is an unguarded exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going west.
+    location: Still Cubicle
+    description: You are in a still kind of place. That is to say, you're in a cubicle.
+      There is an unblocked exit to the east. There is an unguarded exit to the north.
+      There is an exit to the south. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining unexplored direction from here is south, so I should go
+      south.
+    action: go south
+- step_id: 43
+  env_state:
+    feedback: You're now in the spotless sauna. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. You need an unguarded
+      exit? You should try going west.
+    location: Spotless Sauna
+    description: You're now in the spotless sauna. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Since the goal mentions a spotless washroom, nearby spotless-themed rooms
+      may be promising, so I'll explore west from the spotless sauna.
+    action: go west
+- step_id: 44
+  env_state:
+    feedback: Guess what, you are in the place we're calling the cramped bathroom.
+      There is an unguarded exit to the east.
+    location: Cramped Bathroom
+    description: Guess what, you are in the place we're calling the cramped bathroom.
+      There is an unguarded exit to the east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This bathroom is a dead end and not the spotless washroom, so I should
+      go back east.
+    action: go east
+- step_id: 45
+  env_state:
+    feedback: You're now in the spotless sauna. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. You need an unguarded
+      exit? You should try going west.
+    location: Spotless Sauna
+    description: You're now in the spotless sauna. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should try another unexplored branch from the spotless sauna; going
+      south may lead to the spotless washroom.
+    action: go south
+- step_id: 46
+  env_state:
+    feedback: You're now in the hot cookery. There is an unblocked exit to the north.
+    location: Hot Cookery
+    description: You're now in the hot cookery. There is an unblocked exit to the
+      north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This is a dead end, so I should return north.
+    action: go north
+- step_id: 47
+  env_state:
+    feedback: You're now in the spotless sauna. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. You need an unguarded
+      exit? You should try going west.
+    location: Spotless Sauna
+    description: You're now in the spotless sauna. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The last unexplored branch here is east, which may reach the target washroom.
+    action: go east
+- step_id: 48
+  env_state:
+    feedback: You've entered an austere office. Let's see what's in here. You need
+      an unguarded exit? You should try going east. There is an unblocked exit to
+      the north. There is an exit to the south. Don't worry, it is unguarded. There
+      is an unguarded exit to the west.
+    location: Austere Office
+    description: You've entered an austere office. Let's see what's in here. You need
+      an unguarded exit? You should try going east. There is an unblocked exit to
+      the north. There is an exit to the south. Don't worry, it is unguarded. There
+      is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To continue searching efficiently for the spotless washroom, I'll explore
+      east from the austere office.
+    action: go east
+- step_id: 49
+  env_state:
+    feedback: You've entered a messy closet. There is an unblocked exit to the east.
+      There is an unguarded exit to the north. You need an unguarded exit? You should
+      try going south. There is an exit to the west. Don't worry, it is unblocked.
+    location: Messy Closet
+    description: You've entered a messy closet. There is an unblocked exit to the
+      east. There is an unguarded exit to the north. You need an unguarded exit? You
+      should try going south. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should keep exploring new branches from here, and east is a good next
+      option.
+    action: go east
+- step_id: 50
+  env_state:
+    feedback: You are in a workshop. A still one. There is an exit to the east. Don't
+      worry, it is unblocked. You don't like doors? Why not try going north, that
+      entranceway is unguarded. You need an unblocked exit? You should try going south.
+      There is an unblocked exit to the west.
+    location: Still Workshop
+    description: You are in a workshop. A still one. There is an exit to the east.
+      Don't worry, it is unblocked. You don't like doors? Why not try going north,
+      that entranceway is unguarded. You need an unblocked exit? You should try going
+      south. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Continuing the search, I should explore east from the still workshop.
+    action: go east
+- step_id: 51
+  env_state:
+    feedback: You are in a cellar. A spacious one. I guess you better just go and
+      list everything you see here. There is an exit to the east. Don't worry, it
+      is unblocked. There is an unblocked exit to the north. There is an exit to the
+      south. Don't worry, it is unguarded. There is an unblocked exit to the west.
+    location: Spacious Cellar
+    description: You are in a cellar. A spacious one. I guess you better just go and
+      list everything you see here. There is an exit to the east. Don't worry, it
+      is unblocked. There is an unblocked exit to the north. There is an exit to the
+      south. Don't worry, it is unguarded. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From this new hub, east is an unexplored branch, so I'll try it.
+    action: go east
+- step_id: 52
+  env_state:
+    feedback: You are in a recreation zone. A standard kind of place. You don't like
+      doors? Why not try going east, that entranceway is unblocked. You need an unblocked
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unblocked. There is an unguarded exit to the west.
+    location: Recreation Zone
+    description: You are in a recreation zone. A standard kind of place. You don't
+      like doors? Why not try going east, that entranceway is unblocked. You need
+      an unblocked exit? You should try going north. There is an exit to the south.
+      Don't worry, it is unblocked. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should continue along the unexplored eastward branch to look for the
+      spotless washroom.
+    action: go east
+- step_id: 53
+  env_state:
+    feedback: You arrive in a silent study. You begin looking for stuff. You don't
+      like doors? Why not try going west, that entranceway is unguarded.
+    location: Silent Study
+    description: You arrive in a silent study. You begin looking for stuff. You don't
+      like doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This is a dead end, so I should go back west.
+    action: go west
+- step_id: 54
+  env_state:
+    feedback: You are in a recreation zone. A standard kind of place. You don't like
+      doors? Why not try going east, that entranceway is unblocked. You need an unblocked
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unblocked. There is an unguarded exit to the west.
+    location: Recreation Zone
+    description: You are in a recreation zone. A standard kind of place. You don't
+      like doors? Why not try going east, that entranceway is unblocked. You need
+      an unblocked exit? You should try going north. There is an exit to the south.
+      Don't worry, it is unblocked. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should explore a different unexplored branch from the recreation zone,
+      and north is next.
+    action: go north
+- step_id: 55
+  env_state:
+    feedback: You have fallen into the most typical of all possible bedchambers. You
+      try to gain information on your surroundings by using a technique you call "looking."
+      There is an unguarded exit to the east. There is an unblocked exit to the north.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going west.
+    location: Bedchamber
+    description: You have fallen into the most typical of all possible bedchambers.
+      You try to gain information on your surroundings by using a technique you call
+      "looking." There is an unguarded exit to the east. There is an unblocked exit
+      to the north. There is an exit to the south. Don't worry, it is unblocked. You
+      need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From the bedchamber, north is an unexplored route and may lead to the
+      target.
+    action: go north
+- step_id: 56
+  env_state:
+    feedback: You're now in a well lit playroom. You don't like doors? Why not try
+      going south, that entranceway is unblocked.
+    location: Well Lit Playroom
+    description: You're now in a well lit playroom. You don't like doors? Why not
+      try going south, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This playroom is a dead end, so I should backtrack south.
+    action: go south
+- step_id: 57
+  env_state:
+    feedback: You have fallen into the most typical of all possible bedchambers. You
+      try to gain information on your surroundings by using a technique you call "looking."
+      There is an unguarded exit to the east. There is an unblocked exit to the north.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going west.
+    location: Bedchamber
+    description: You have fallen into the most typical of all possible bedchambers.
+      You try to gain information on your surroundings by using a technique you call
+      "looking." There is an unguarded exit to the east. There is an unblocked exit
+      to the north. There is an exit to the south. Don't worry, it is unblocked. You
+      need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should continue exploring other unvisited exits from the bedchamber,
+      and east is next.
+    action: go east
+- step_id: 58
+  env_state:
+    feedback: You've just walked into a shower. Let's see what's in here. You don't
+      like doors? Why not try going west, that entranceway is unguarded.
+    location: Shower
+    description: You've just walked into a shower. Let's see what's in here. You don't
+      like doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This shower is a dead end, so I should return west.
+    action: go west
+- step_id: 59
+  env_state:
+    feedback: You have fallen into the most typical of all possible bedchambers. You
+      try to gain information on your surroundings by using a technique you call "looking."
+      There is an unguarded exit to the east. There is an unblocked exit to the north.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going west.
+    location: Bedchamber
+    description: You have fallen into the most typical of all possible bedchambers.
+      You try to gain information on your surroundings by using a technique you call
+      "looking." There is an unguarded exit to the east. There is an unblocked exit
+      to the north. There is an exit to the south. Don't worry, it is unblocked. You
+      need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining unexplored branch from the bedchamber is west, so I should
+      go west.
+    action: go west
+- step_id: 60
+  env_state:
+    feedback: You've entered a spotless steam room. The room is well lit. There is
+      an exit to the east. Don't worry, it is unguarded. There is an exit to the north.
+      Don't worry, it is unguarded. You don't like doors? Why not try going south,
+      that entranceway is unblocked. You need an unguarded exit? You should try going
+      west.
+    location: Spotless Steam Room
+    description: You've entered a spotless steam room. The room is well lit. There
+      is an exit to the east. Don't worry, it is unguarded. There is an exit to the
+      north. Don't worry, it is unguarded. You don't like doors? Why not try going
+      south, that entranceway is unblocked. You need an unguarded exit? You should
+      try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Since spotless rooms seem nearby to the goal, I'll explore west from
+      the spotless steam room.
+    action: go west
+- step_id: 61
+  env_state:
+    feedback: You're now in the balmy kitchenette. You don't like doors? Why not try
+      going east, that entranceway is unguarded.
+    location: Balmy Kitchenette
+    description: You're now in the balmy kitchenette. You don't like doors? Why not
+      try going east, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This kitchenette is a dead end, so I should return east.
+    action: go east
+- step_id: 62
+  env_state:
+    feedback: You've entered a spotless steam room. The room is well lit. There is
+      an exit to the east. Don't worry, it is unguarded. There is an exit to the north.
+      Don't worry, it is unguarded. You don't like doors? Why not try going south,
+      that entranceway is unblocked. You need an unguarded exit? You should try going
+      west.
+    location: Spotless Steam Room
+    description: You've entered a spotless steam room. The room is well lit. There
+      is an exit to the east. Don't worry, it is unguarded. There is an exit to the
+      north. Don't worry, it is unguarded. You don't like doors? Why not try going
+      south, that entranceway is unblocked. You need an unguarded exit? You should
+      try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should try another unexplored exit from this spotless area, and north
+      is promising.
+    action: go north
+- step_id: 63
+  env_state:
+    feedback: You arrive in a cellar. An ugly one. You need an unguarded exit? You
+      should try going south.
+    location: Ugly Cellar
+    description: You arrive in a cellar. An ugly one. You need an unguarded exit?
+      You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This cellar is a dead end, so I should backtrack south.
+    action: go south
+- step_id: 64
+  env_state:
+    feedback: You've entered a spotless steam room. The room is well lit. There is
+      an exit to the east. Don't worry, it is unguarded. There is an exit to the north.
+      Don't worry, it is unguarded. You don't like doors? Why not try going south,
+      that entranceway is unblocked. You need an unguarded exit? You should try going
+      west.
+    location: Spotless Steam Room
+    description: You've entered a spotless steam room. The room is well lit. There
+      is an exit to the east. Don't worry, it is unguarded. There is an exit to the
+      north. Don't worry, it is unguarded. You don't like doors? Why not try going
+      south, that entranceway is unblocked. You need an unguarded exit? You should
+      try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining unexplored branch from the spotless steam room is south,
+      so I should go south.
+    action: go south
+- step_id: 65
+  env_state:
+    feedback: You've just sauntered into a gloomy closet. There is an exit to the
+      east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unguarded. There is an exit to the south. Don't worry,
+      it is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+    location: Gloomy Closet
+    description: You've just sauntered into a gloomy closet. There is an exit to the
+      east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unguarded. There is an exit to the south. Don't worry,
+      it is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need to keep exploring new territory for the spotless washroom, and
+      west is an unexplored exit here.
+    action: go west
+- step_id: 66
+  env_state:
+    feedback: You arrive in a bedroom. A cozy kind of place. You don't like doors?
+      Why not try going east, that entranceway is unblocked.
+    location: Cozy Bedroom
+    description: You arrive in a bedroom. A cozy kind of place. You don't like doors?
+      Why not try going east, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This bedroom is a dead end, so I should return east.
+    action: go east
+- step_id: 67
+  env_state:
+    feedback: You've just sauntered into a gloomy closet. There is an exit to the
+      east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unguarded. There is an exit to the south. Don't worry,
+      it is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+    location: Gloomy Closet
+    description: You've just sauntered into a gloomy closet. There is an exit to the
+      east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unguarded. There is an exit to the south. Don't worry,
+      it is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Another unexplored direction from the gloomy closet is east, so I'll
+      try that next.
+    action: go east
+- step_id: 68
+  env_state:
+    feedback: You arrive in a study. A serious kind of place. Okay, just remember
+      what you're here to do, and everything will go great. There is an exit to the
+      east. Don't worry, it is unblocked. There is an unguarded exit to the north.
+      You need an unblocked exit? You should try going south. There is an unblocked
+      exit to the west.
+    location: Serious Study
+    description: You arrive in a study. A serious kind of place. Okay, just remember
+      what you're here to do, and everything will go great. There is an exit to the
+      east. Don't worry, it is unblocked. There is an unguarded exit to the north.
+      You need an unblocked exit? You should try going south. There is an unblocked
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I'll continue exploring from this new room, and east is an unexplored
+      branch.
+    action: go east
+- step_id: 69
+  env_state:
+    feedback: You are in a crowded kind of place. That is to say, you're in a laundromat.
+      You need an unblocked exit? You should try going east. You don't like doors?
+      Why not try going north, that entranceway is unblocked. You don't like doors?
+      Why not try going south, that entranceway is unblocked. There is an unblocked
+      exit to the west.
+    location: Crowded Laundromat
+    description: You are in a crowded kind of place. That is to say, you're in a laundromat.
+      You need an unblocked exit? You should try going east. You don't like doors?
+      Why not try going north, that entranceway is unblocked. You don't like doors?
+      Why not try going south, that entranceway is unblocked. There is an unblocked
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To search efficiently, I'll keep following unexplored territory and go
+      east.
+    action: go east
+- step_id: 70
+  env_state:
+    feedback: Well, here we are in the fun lounge. You need an unguarded exit? You
+      should try going east. There is an exit to the north. Don't worry, it is unblocked.
+      There is an unguarded exit to the south. You need an unguarded exit? You should
+      try going west.
+    location: Fun Lounge
+    description: Well, here we are in the fun lounge. You need an unguarded exit?
+      You should try going east. There is an exit to the north. Don't worry, it is
+      unblocked. There is an unguarded exit to the south. You need an unguarded exit?
+      You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should continue exploring east from the fun lounge to seek the target
+      room.
+    action: go east
+- step_id: 71
+  env_state:
+    feedback: You've entered a serious cubicle. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unblocked.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going west.
+    location: Serious Cubicle
+    description: You've entered a serious cubicle. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unblocked.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From this junction, east remains unexplored, so I should try it.
+    action: go east
+- step_id: 72
+  env_state:
+    feedback: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Steam Room
+    description: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should keep exploring eastward from this steam room since it is an
+      unvisited branch.
+    action: go east
+- step_id: 73
+  env_state:
+    feedback: You are in a kitchen. An usual kind of place. The room is well lit.
+      You don't like doors? Why not try going west, that entranceway is unblocked.
+    location: Kitchen
+    description: You are in a kitchen. An usual kind of place. The room is well lit.
+      You don't like doors? Why not try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This kitchen is a dead end, so I should return west.
+    action: go west
+- step_id: 74
+  env_state:
+    feedback: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Steam Room
+    description: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should explore another unexplored exit from the steam room, and north
+      is next.
+    action: go north
+- step_id: 75
+  env_state:
+    feedback: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    location: Stuffed Basement
+    description: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From this new junction, north is an unexplored direction and may lead
+      closer to the goal.
+    action: go north
+- step_id: 76
+  env_state:
+    feedback: You find yourself in a studio 6. A serious one. You need an unblocked
+      exit? You should try going south.
+    location: Serious Studio 6
+    description: You find yourself in a studio 6. A serious one. You need an unblocked
+      exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This studio is a dead end, so I should return south.
+    action: go south
+- step_id: 77
+  env_state:
+    feedback: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    location: Stuffed Basement
+    description: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should keep exploring remaining exits from the stuffed basement, and
+      east is next.
+    action: go east
+- step_id: 78
+  env_state:
+    feedback: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Sweaty Kitchen
+    description: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From the sweaty kitchen, east is unexplored, so I'll search there next.
+    action: go east
+- step_id: 79
+  env_state:
+    feedback: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    location: Cellar
+    description: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This cellar offers several new branches; continuing east is a simple
+      systematic choice.
+    action: go east
+- step_id: 80
+  env_state:
+    feedback: You find yourself in a cookhouse. A standard one. You begin to take
+      stock of what's here. There is an unblocked exit to the west.
+    location: Cookhouse
+    description: You find yourself in a cookhouse. A standard one. You begin to take
+      stock of what's here. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This cookhouse is a dead end, so I should backtrack west.
+    action: go west
+- step_id: 81
+  env_state:
+    feedback: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    location: Cellar
+    description: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should explore another remaining branch from the cellar, and north
+      is next.
+    action: go north
+- step_id: 82
+  env_state:
+    feedback: Welcome to the silent studio 7. You decide to just list off a complete
+      list of everything you see in the room, because hey, why not? There is an unblocked
+      exit to the south.
+    location: Silent Studio 7
+    description: Welcome to the silent studio 7. You decide to just list off a complete
+      list of everything you see in the room, because hey, why not? There is an unblocked
+      exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This studio is a dead end, so I should return south.
+    action: go south
+- step_id: 83
+  env_state:
+    feedback: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    location: Cellar
+    description: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next unexplored option from the cellar is south, so I should go there.
+    action: go south
+- step_id: 84
+  env_state:
+    feedback: You find yourself in a laundromat. A standard one. You try to gain information
+      on your surroundings by using a technique you call "looking." You don't like
+      doors? Why not try going east, that entranceway is unblocked. There is an unguarded
+      exit to the north. There is an unblocked exit to the south. There is an unblocked
+      exit to the west.
+    location: Laundromat
+    description: You find yourself in a laundromat. A standard one. You try to gain
+      information on your surroundings by using a technique you call "looking." You
+      don't like doors? Why not try going east, that entranceway is unblocked. There
+      is an unguarded exit to the north. There is an unblocked exit to the south.
+      There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: From this laundromat, east is an unexplored branch and a good next search
+      direction.
+    action: go east
+- step_id: 85
+  env_state:
+    feedback: You're now in a salon. You don't like doors? Why not try going west,
+      that entranceway is unblocked.
+    location: Salon
+    description: You're now in a salon. You don't like doors? Why not try going west,
+      that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This salon is a dead end, so I should return west.
+    action: go west
+- step_id: 86
+  env_state:
+    feedback: You find yourself in a laundromat. A standard one. You try to gain information
+      on your surroundings by using a technique you call "looking." You don't like
+      doors? Why not try going east, that entranceway is unblocked. There is an unguarded
+      exit to the north. There is an unblocked exit to the south. There is an unblocked
+      exit to the west.
+    location: Laundromat
+    description: You find yourself in a laundromat. A standard one. You try to gain
+      information on your surroundings by using a technique you call "looking." You
+      don't like doors? Why not try going east, that entranceway is unblocked. There
+      is an unguarded exit to the north. There is an unblocked exit to the south.
+      There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I should try another unexplored route from the laundromat, and north
+      is next.
+    action: go north
+- step_id: 87
+  env_state:
+    feedback: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    location: Cellar
+    description: You have walked into a cellar. Not the cellar you'd expect. No, this
+      is a cellar. There is an unblocked exit to the east. You need an unblocked exit?
+      You should try going north. You need an unblocked exit? You should try going
+      south. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have already checked east, north, and south from this cellar, so west
+      is the remaining unexplored branch.
+    action: go west
+- step_id: 88
+  env_state:
+    feedback: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Sweaty Kitchen
+    description: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Back in the sweaty kitchen, I still have unexplored exits north and south;
+      I'll try north first.
+    action: go north
+- step_id: 89
+  env_state:
+    feedback: You find yourself in a cookery. A super hot one. There is an exit to
+      the south. Don't worry, it is unblocked.
+    location: Super Hot Cookery
+    description: You find yourself in a cookery. A super hot one. There is an exit
+      to the south. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This cookery is a dead end, so I should go back south.
+    action: go south
+- step_id: 90
+  env_state:
+    feedback: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Sweaty Kitchen
+    description: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The only unexplored exit left from the sweaty kitchen is south, so I
+      should search there.
+    action: go south
+- step_id: 91
+  env_state:
+    feedback: Well, here we are in the roomy spare room. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. You
+      need an unblocked exit? You should try going north.
+    location: Roomy Spare Room
+    description: Well, here we are in the roomy spare room. You decide to start listing
+      off everything you see in the room, as if you were in a text adventure. You
+      need an unblocked exit? You should try going north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This spare room is a dead end, so I should return north.
+    action: go north
+- step_id: 92
+  env_state:
+    feedback: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Sweaty Kitchen
+    description: You arrive in a sweaty kitchen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going north. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have exhausted the sweaty kitchen branches, so I should backtrack west
+      to continue exploring from earlier rooms.
+    action: go west
+- step_id: 93
+  env_state:
+    feedback: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    location: Stuffed Basement
+    description: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining untested branch from the stuffed basement is west, so I
+      should explore it.
+    action: go west
+- step_id: 94
+  env_state:
+    feedback: I never took you for the sort of person who would show up in an absurdly
+      hot kitchen, but I guess I was wrong. You need an unblocked exit? You should
+      try going east.
+    location: Absurdly Hot Kitchen
+    description: I never took you for the sort of person who would show up in an absurdly
+      hot kitchen, but I guess I was wrong. You need an unblocked exit? You should
+      try going east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This is a dead end, so I should return east.
+    action: go east
+- step_id: 95
+  env_state:
+    feedback: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    location: Stuffed Basement
+    description: You are in a basement. A stuffed one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You don't like doors? Why not
+      try going north, that entranceway is unblocked. There is an unblocked exit to
+      the south. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have explored all branches here, so I should backtrack south to continue
+      searching from the steam room.
+    action: go south
+- step_id: 96
+  env_state:
+    feedback: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Steam Room
+    description: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I already explored east and north from the steam room, so south is the
+      remaining unexplored branch.
+    action: go south
+- step_id: 97
+  env_state:
+    feedback: Well I'll be, you are in a place we're calling a hot cookhouse. You
+      don't like doors? Why not try going north, that entranceway is unblocked.
+    location: Hot Cookhouse
+    description: Well I'll be, you are in a place we're calling a hot cookhouse. You
+      don't like doors? Why not try going north, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: This cookhouse is a dead end, so I should go north to return.
+    action: go north
+- step_id: 98
+  env_state:
+    feedback: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Steam Room
+    description: You arrive in a steam room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The last unexplored exit from the steam room is west, so I should try
+      it.
+    action: go west
+- step_id: 99
+  env_state:
+    feedback: You've entered a serious cubicle. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unblocked.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going west.
+    location: Serious Cubicle
+    description: You've entered a serious cubicle. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the north. Don't worry, it is unblocked.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I haven't explored west from the serious cubicle yet, so that's the best
+      final search move.
+    action: go west
+- step_id: 100
+  env_state:
+    feedback: Well, here we are in the fun lounge. You need an unguarded exit? You
+      should try going east. There is an exit to the north. Don't worry, it is unblocked.
+      There is an unguarded exit to the south. You need an unguarded exit? You should
+      try going west.
+    location: Fun Lounge
+    description: Well, here we are in the fun lounge. You need an unguarded exit?
+      You should try going east. There is an exit to the north. Don't worry, it is
+      unblocked. There is an unguarded exit to the south. You need an unguarded exit?
+      You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have no steps left to continue searching, so I should quit.
+    action: quit

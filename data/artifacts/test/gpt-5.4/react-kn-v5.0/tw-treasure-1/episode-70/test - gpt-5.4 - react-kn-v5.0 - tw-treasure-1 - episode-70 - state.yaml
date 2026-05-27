@@ -1,0 +1,117 @@
+task_state:
+  task: Hey, thanks for coming over to the TextWorld today, there is something I need
+    you to do for me. First step, attempt to travel west. Then, venture south. Then,
+    venture west. Okay, and then, retrieve the grape from the floor of the laundry
+    place. Alright, thanks!
+  step_id: 5
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Cookery
+    description: You find yourself in a cookery. A normal one. Let's see what's in
+      here. There is an exit to the north. Don't worry, it is unblocked. There is
+      an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task explicitly says the first step is to attempt to travel west,
+      and there is an unguarded exit west from the cookery, so I should go west now.
+    action: go west
+- step_id: 2
+  env_state:
+    feedback: Well, here we are in a pantry. You don't like doors? Why not try going
+      east, that entranceway is unguarded. There is an exit to the south. Don't worry,
+      it is unblocked.
+    location: Pantry
+    description: Well, here we are in a pantry. You don't like doors? Why not try
+      going east, that entranceway is unguarded. There is an exit to the south. Don't
+      worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next required step is to venture south, and from the pantry there
+      is an unblocked exit to the south, so I should go south.
+    action: go south
+- step_id: 3
+  env_state:
+    feedback: You arrive in a cubicle. An usual one. There is an exit to the north.
+      Don't worry, it is unguarded. You need an unguarded exit? You should try going
+      west.
+    location: Cubicle
+    description: You arrive in a cubicle. An usual one. There is an exit to the north.
+      Don't worry, it is unguarded. You need an unguarded exit? You should try going
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The third instructed move is to venture west, and the cubicle has an
+      unguarded exit west, so I should go west now.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: You've just shown up in a laundry place. You begin to take stock of
+      what's in the room. There is an unguarded exit to the east. There is a grape
+      and a fondue on the floor.
+    location: Laundry Place
+    description: You've just shown up in a laundry place. You begin to take stock
+      of what's in the room. There is an unguarded exit to the east. There is a grape
+      and a fondue on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have reached the laundry place, and the task now is to retrieve the
+      grape from the floor, so I should take the grape.
+    action: take grape
+- step_id: 5
+  env_state:
+    feedback: You pick up the grape from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 5 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Laundry Place
+    description: You've just shown up in a laundry place. You begin to take stock
+      of what's in the room. There is an unguarded exit to the east. There is a fondue
+      on the floor.
+    inventory: 'You are carrying: a grape.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete and the game has ended successfully, so I should
+      quit.
+    action: quit

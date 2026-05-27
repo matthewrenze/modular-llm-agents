@@ -1,0 +1,32 @@
+--- user ---
+Task: Get ready to pick stuff up and put it in places, because you've just entered TextWorld! First of all, you could, like, head west. Then, move south. And then, doublecheck that the hatch within the laundry place is ajar. And then, try to venture west. Then, ensure that the gate is open. And then, take a trip west. Then, pick up the legume from the floor of the spare room. Got that? Good!
+
+History: N/A
+
+Memories:
+  cubicle: rooms = {west = ?}
+
+Plan: N/A.
+
+Step: 1 of 20
+Environment:
+  Location: Cubicle
+  Description: You have fallen into the most typical of all possible cubicles. You try to gain information on your surroundings by using a technique you call "looking." There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+- [ ] Reach the spare room
+  - [ ] Go west
+  - [ ] Go south
+  - [ ] Open the hatch
+  - [ ] Go west
+  - [ ] Open the gate
+  - [ ] Go west
+- [ ] Take the legume
+  - [ ] Take the legume
+

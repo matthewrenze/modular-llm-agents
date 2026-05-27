@@ -1,0 +1,54 @@
+--- Starting test - gpt-5.4 - modular-full-v5.0 - tw-treasure-1 - episode-10 ---
+Task: Your objective is to pick-up the shadfly from the floor of the study.
+Step: 1 of 20
+History: N/A
+Memories: N/A
+Plan: N/A.
+Environment:
+  Location: Study
+  Description: You are in a study. A normal kind of place. There is an exit to the east. Don't worry, it is unguarded. There is a shadfly on the floor.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: start → location = study
+  Memory:
+    study: rooms = {east = ?}
+    shadfly: location = {room = study, on = floor}
+  Plan:
+    - [ ] Pick up the shadfly
+      - [ ] Take the shadfly
+  Thought: The goal is simply to pick up the shadfly, and I'm already in the study where the shadfly is on the floor, so the next step is to take the shadfly.
+  Action: take shadfly
+
+Step: 2 of 20
+History:
+  Step 1: start → location = study
+Memories:
+  study: rooms = {east = ?}
+  shadfly: location = {room = study, on = floor}
+Plan:
+  - [ ] Pick up the shadfly
+    - [ ] Take the shadfly
+Environment:
+  Feedback: You pick up the shadfly from the ground. Your score has just gone up by one point. *** The End *** You scored 1 out of a possible 1, in 2 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+  Location: Study
+  Description: You are in a study. A normal kind of place. There is an exit to the east. Don't worry, it is unguarded.
+  Inventory: You are carrying: a shadfly.
+  Capacity: 1 of 10 items
+  Score: 1 of 1
+  Done: True
+Agent:
+  Summary: take shadfly → inventory += shadfly; score += 1
+  Memory:
+    shadfly: location = inventory
+  Plan:
+    - [x] Pick up the shadfly
+      - [x] Take the shadfly
+  Thought: The task is complete: I have the shadfly in inventory, the score is maxed, and the game is prompting for the end-of-game choice, so the best next action is to quit.
+  Action: quit
+Reward: 1.0
+Success: True
+--- End of task ---
+

@@ -1,0 +1,879 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 29
+  max_steps: 57
+  max_items: 4
+  max_score: 14
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. You can make out a closed
+      oven. You make out a table. You see a knife on the table. There's something
+      strange about this being here, but you can't put your finger on it. Hey, want
+      to see a counter? Look over there, a counter. Wow, isn't TextWorld just the
+      best? The counter is vast. On the counter you can see a green hot pepper, a
+      tomato, a raw purple potato, a raw yellow potato, a red hot pepper and a cookbook.
+      You see a stove. Wow, isn't TextWorld just the best? The stove is conventional.
+      However, the stove, like an empty stove, has nothing on it.
+    inventory: 'You are carrying: a yellow onion, a yellow apple and a white onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the correct meal, I should first read the cookbook to learn the
+      recipe and required preparation steps.
+    action: 'examine cookbook
+
+      Thought: To cook the correct meal, I should first read the cookbook to learn
+      the recipe and required preparation steps.
+
+      Action: examine cookbook'
+- step_id: 2
+  env_state:
+    feedback: You can't see any such thing.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. You can make out a closed
+      oven. You make out a table. You see a knife on the table. There's something
+      strange about this being here, but you can't put your finger on it. Hey, want
+      to see a counter? Look over there, a counter. Wow, isn't TextWorld just the
+      best? The counter is vast. On the counter you can see a green hot pepper, a
+      tomato, a raw purple potato, a raw yellow potato, a red hot pepper and a cookbook.
+      You see a stove. Wow, isn't TextWorld just the best? The stove is conventional.
+      However, the stove, like an empty stove, has nothing on it.
+    inventory: 'You are carrying: a yellow onion, a yellow apple and a white onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The cookbook is on the counter, so I should take it from the counter
+      first in order to inspect it.
+    action: take cookbook from counter
+- step_id: 3
+  env_state:
+    feedback: You take the cookbook from the counter.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. You can make out a closed
+      oven. You make out a table. You see a knife on the table. There's something
+      strange about this being here, but you can't put your finger on it. Hey, want
+      to see a counter? Look over there, a counter. Wow, isn't TextWorld just the
+      best? The counter is vast. On the counter you can see a green hot pepper, a
+      tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see
+      a stove. Wow, isn't TextWorld just the best? The stove is conventional. However,
+      the stove, like an empty stove, has nothing on it.
+    inventory: 'You are carrying: a cookbook, a yellow onion, a yellow apple and a
+      white onion.'
+    items: 4
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that I have the cookbook, I should examine it to learn the recipe.
+    action: examine cookbook
+- step_id: 4
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: block of cheese green hot
+      pepper red onion white tuna Directions: slice the block of cheese fry the block
+      of cheese dice the green hot pepper fry the green hot pepper slice the red onion
+      roast the red onion dice the white tuna roast the white tuna prepare meal'
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. You can make out a closed
+      oven. You make out a table. You see a knife on the table. There's something
+      strange about this being here, but you can't put your finger on it. Hey, want
+      to see a counter? Look over there, a counter. Wow, isn't TextWorld just the
+      best? The counter is vast. On the counter you can see a green hot pepper, a
+      tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see
+      a stove. Wow, isn't TextWorld just the best? The stove is conventional. However,
+      the stove, like an empty stove, has nothing on it.
+    inventory: 'You are carrying: a cookbook, a yellow onion, a yellow apple and a
+      white onion.'
+    items: 4
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need cheese, red onion, and white tuna in addition to the green hot
+      pepper; likely the missing ingredients are in the fridge, so I should open it
+      next.
+    action: open fridge
+- step_id: 5
+  env_state:
+    feedback: You open the fridge, revealing a red onion, a raw white tuna, a block
+      of cheese, an orange bell pepper and a carrot.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, a block of cheese, an orange bell pepper and a
+      carrot. You look around you, at all the containers and supporters, doors and
+      objects, and you think to yourself. Why? Why Textworld? You can make out a closed
+      oven. You make out a table. You see a knife on the table. There's something
+      strange about this being here, but you can't put your finger on it. Hey, want
+      to see a counter? Look over there, a counter. Wow, isn't TextWorld just the
+      best? The counter is vast. On the counter you can see a green hot pepper, a
+      tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see
+      a stove. Wow, isn't TextWorld just the best? The stove is conventional. However,
+      the stove, like an empty stove, has nothing on it.
+    inventory: 'You are carrying: a cookbook, a yellow onion, a yellow apple and a
+      white onion.'
+    items: 4
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: My inventory is full and the cookbook is no longer needed, so I should
+      drop it to free space for the recipe ingredients.
+    action: drop cookbook
+- step_id: 6
+  env_state:
+    feedback: You drop the cookbook on the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, a block of cheese, an orange bell pepper and a
+      carrot. You look around you, at all the containers and supporters, doors and
+      objects, and you think to yourself. Why? Why Textworld? You can make out a closed
+      oven. You make out a table. You see a knife on the table. There's something
+      strange about this being here, but you can't put your finger on it. Hey, want
+      to see a counter? Look over there, a counter. Wow, isn't TextWorld just the
+      best? The counter is vast. On the counter you can see a green hot pepper, a
+      tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see
+      a stove. Wow, isn't TextWorld just the best? The stove is conventional. However,
+      the stove, like an empty stove, has nothing on it. There is a cookbook on the
+      floor.
+    inventory: 'You are carrying: a yellow onion, a yellow apple and a white onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The yellow onion is not needed for the recipe, so I should drop it to
+      make room for required ingredients.
+    action: drop yellow onion
+- step_id: 7
+  env_state:
+    feedback: You drop the yellow onion on the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, a block of cheese, an orange bell pepper and a
+      carrot. You look around you, at all the containers and supporters, doors and
+      objects, and you think to yourself. Why? Why Textworld? You can make out a closed
+      oven. You make out a table. You see a knife on the table. There's something
+      strange about this being here, but you can't put your finger on it. Hey, want
+      to see a counter? Look over there, a counter. Wow, isn't TextWorld just the
+      best? The counter is vast. On the counter you can see a green hot pepper, a
+      tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see
+      a stove. Wow, isn't TextWorld just the best? The stove is conventional. However,
+      the stove, like an empty stove, has nothing on it. There is a yellow onion and
+      a cookbook on the floor.
+    inventory: 'You are carrying: a yellow apple and a white onion.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife to slice and dice ingredients, and there is room now,
+      so I should take it from the table.
+    action: take knife from table
+- step_id: 8
+  env_state:
+    feedback: You take the knife from the table.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, a block of cheese, an orange bell pepper and a
+      carrot. You look around you, at all the containers and supporters, doors and
+      objects, and you think to yourself. Why? Why Textworld? You can make out a closed
+      oven. You make out a table. But the thing is empty. Aw, and here you were, all
+      excited for there to be things on it! Hey, want to see a counter? Look over
+      there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On
+      the counter you can see a green hot pepper, a tomato, a raw purple potato, a
+      raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a knife, a yellow apple and a white onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the block of cheese for the recipe and currently have one free
+      slot, so I should take it from the fridge.
+    action: take block of cheese from fridge
+- step_id: 9
+  env_state:
+    feedback: You take the block of cheese from the fridge. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, an orange bell pepper and a carrot. You look around
+      you, at all the containers and supporters, doors and objects, and you think
+      to yourself. Why? Why Textworld? You can make out a closed oven. You make out
+      a table. But the thing is empty. Aw, and here you were, all excited for there
+      to be things on it! Hey, want to see a counter? Look over there, a counter.
+      Wow, isn't TextWorld just the best? The counter is vast. On the counter you
+      can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato
+      and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The
+      stove is conventional. However, the stove, like an empty stove, has nothing
+      on it. There is a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a block of cheese, a knife, a yellow apple and a
+      white onion.'
+    items: 4
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: My inventory is full and the yellow apple is not needed for the recipe,
+      so I should drop it to free space for more required ingredients.
+    action: drop yellow apple
+- step_id: 10
+  env_state:
+    feedback: You drop the yellow apple on the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, an orange bell pepper and a carrot. You look around
+      you, at all the containers and supporters, doors and objects, and you think
+      to yourself. Why? Why Textworld? You can make out a closed oven. You make out
+      a table. But the thing is empty. Aw, and here you were, all excited for there
+      to be things on it! Hey, want to see a counter? Look over there, a counter.
+      Wow, isn't TextWorld just the best? The counter is vast. On the counter you
+      can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato
+      and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The
+      stove is conventional. However, the stove, like an empty stove, has nothing
+      on it. There is a yellow apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a block of cheese, a knife and a white onion.'
+    items: 3
+    score: 1
+    reward: 0.07142857142857142
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the green hot pepper for the recipe, and there is one free slot,
+      so I should take it from the counter.
+    action: take green hot pepper from counter
+- step_id: 11
+  env_state:
+    feedback: You take the green hot pepper from the counter. Your score has just
+      gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, an orange bell pepper and a carrot. You look around
+      you, at all the containers and supporters, doors and objects, and you think
+      to yourself. Why? Why Textworld? You can make out a closed oven. You make out
+      a table. But the thing is empty. Aw, and here you were, all excited for there
+      to be things on it! Hey, want to see a counter? Look over there, a counter.
+      Wow, isn't TextWorld just the best? The counter is vast. On the counter you
+      can see a tomato, a raw purple potato, a raw yellow potato and a red hot pepper.
+      You see a stove. Wow, isn't TextWorld just the best? The stove is conventional.
+      However, the stove, like an empty stove, has nothing on it. There is a yellow
+      apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a green hot pepper, a block of cheese, a knife and
+      a white onion.'
+    items: 4
+    score: 2
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the red onion and white tuna, so I should free space by
+      dropping the unused white onion.
+    action: drop white onion
+- step_id: 12
+  env_state:
+    feedback: You drop the white onion on the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      red onion, a raw white tuna, an orange bell pepper and a carrot. You look around
+      you, at all the containers and supporters, doors and objects, and you think
+      to yourself. Why? Why Textworld? You can make out a closed oven. You make out
+      a table. But the thing is empty. Aw, and here you were, all excited for there
+      to be things on it! Hey, want to see a counter? Look over there, a counter.
+      Wow, isn't TextWorld just the best? The counter is vast. On the counter you
+      can see a tomato, a raw purple potato, a raw yellow potato and a red hot pepper.
+      You see a stove. Wow, isn't TextWorld just the best? The stove is conventional.
+      However, the stove, like an empty stove, has nothing on it. There is a white
+      onion, a yellow apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a green hot pepper, a block of cheese and a knife.'
+    items: 3
+    score: 2
+    reward: 0.14285714285714285
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the red onion for the recipe and have space now, so I should take
+      it from the fridge.
+    action: take red onion from fridge
+- step_id: 13
+  env_state:
+    feedback: You take the red onion from the fridge. Your score has just gone up
+      by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a white onion, a yellow apple,
+      a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a red onion, a green hot pepper, a block of cheese
+      and a knife.'
+    items: 4
+    score: 3
+    reward: 0.21428571428571427
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: 'I still need the white tuna, so I should create space by processing
+      an ingredient already in hand: slice the block of cheese with the knife.'
+    action: slice block of cheese with knife
+- step_id: 14
+  env_state:
+    feedback: You slice the block of cheese. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a white onion, a yellow apple,
+      a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a red onion, a green hot pepper, a sliced block
+      of cheese and a knife.'
+    items: 4
+    score: 4
+    reward: 0.2857142857142857
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The sliced cheese now needs frying, and cooking it may keep progress
+      moving without needing more space.
+    action: cook sliced block of cheese with stove
+- step_id: 15
+  env_state:
+    feedback: You fried the block of cheese. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a white onion, a yellow apple,
+      a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a red onion, a green hot pepper, a sliced fried
+      block of cheese and a knife.'
+    items: 4
+    score: 5
+    reward: 0.35714285714285715
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The green hot pepper must be diced next, and I already have the knife,
+      so I should do that now.
+    action: dice green hot pepper with knife
+- step_id: 16
+  env_state:
+    feedback: You dice the green hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a white onion, a yellow apple,
+      a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a red onion, a diced green hot pepper, a sliced
+      fried block of cheese and a knife.'
+    items: 4
+    score: 6
+    reward: 0.42857142857142855
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The diced green hot pepper now needs frying, so I should cook it with
+      the stove.
+    action: cook diced green hot pepper with stove
+- step_id: 17
+  env_state:
+    feedback: You fried the green hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a white onion, a yellow apple,
+      a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a red onion, a diced fried green hot pepper, a sliced
+      fried block of cheese and a knife.'
+    items: 4
+    score: 7
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The red onion must be sliced next according to the recipe, so I should
+      do that with the knife.
+    action: slice red onion with knife
+- step_id: 18
+  env_state:
+    feedback: You slice the red onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a white onion, a yellow apple,
+      a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a sliced red onion, a diced fried green hot pepper,
+      a sliced fried block of cheese and a knife.'
+    items: 4
+    score: 8
+    reward: 0.5714285714285714
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The sliced red onion now needs roasting, so I should use the oven on
+      it.
+    action: cook sliced red onion with oven
+- step_id: 19
+  env_state:
+    feedback: You roasted the red onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a white onion, a yellow apple,
+      a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a sliced roasted red onion, a diced fried green
+      hot pepper, a sliced fried block of cheese and a knife.'
+    items: 4
+    score: 9
+    reward: 0.6428571428571429
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the white tuna, so I should free a slot by dropping the
+      knife now that all slicing and dicing are done.
+    action: drop knife
+- step_id: 20
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains a
+      raw white tuna, an orange bell pepper and a carrot. You look around you, at
+      all the containers and supporters, doors and objects, and you think to yourself.
+      Why? Why Textworld? You can make out a closed oven. You make out a table. But
+      the thing is empty. Aw, and here you were, all excited for there to be things
+      on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld
+      just the best? The counter is vast. On the counter you can see a tomato, a raw
+      purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow,
+      isn't TextWorld just the best? The stove is conventional. However, the stove,
+      like an empty stove, has nothing on it. There is a knife, a white onion, a yellow
+      apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a sliced roasted red onion, a diced fried green
+      hot pepper and a sliced fried block of cheese.'
+    items: 3
+    score: 9
+    reward: 0.6428571428571429
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With a free slot, I should take the raw white tuna from the fridge because
+      it is the last required ingredient.
+    action: take raw white tuna from fridge
+- step_id: 21
+  env_state:
+    feedback: You take the white tuna from the fridge. Your score has just gone up
+      by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a knife, a white onion, a yellow apple, a
+      yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a raw white tuna, a sliced roasted red onion, a
+      diced fried green hot pepper and a sliced fried block of cheese.'
+    items: 4
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The tuna must be diced, so I need the knife back; to make space, I should
+      drop the already finished cheese.
+    action: drop sliced fried block of cheese
+- step_id: 22
+  env_state:
+    feedback: You drop the block of cheese on the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a sliced fried block of cheese, a knife,
+      a white onion, a yellow apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a raw white tuna, a sliced roasted red onion and
+      a diced fried green hot pepper.'
+    items: 3
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife to dice the tuna, and I now have space, so I should
+      pick it up.
+    action: take knife
+- step_id: 23
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a sliced fried block of cheese, a white onion,
+      a yellow apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a knife, a raw white tuna, a sliced roasted red
+      onion and a diced fried green hot pepper.'
+    items: 4
+    score: 10
+    reward: 0.7142857142857143
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that I have the knife again, I should dice the raw white tuna as
+      required by the recipe.
+    action: dice raw white tuna with knife
+- step_id: 24
+  env_state:
+    feedback: You dice the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a sliced fried block of cheese, a white onion,
+      a yellow apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a knife, a diced raw white tuna, a sliced roasted
+      red onion and a diced fried green hot pepper.'
+    items: 4
+    score: 11
+    reward: 0.7857142857142857
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The diced tuna now needs roasting, so I should cook it with the oven.
+    action: cook diced raw white tuna with oven
+- step_id: 25
+  env_state:
+    feedback: You roasted the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a sliced fried block of cheese, a white onion,
+      a yellow apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a knife, a diced roasted white tuna, a sliced roasted
+      red onion and a diced fried green hot pepper.'
+    items: 4
+    score: 12
+    reward: 0.8571428571428571
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: All recipe items are prepared, but I dropped the cheese, so I need to
+      free space by dropping the no-longer-needed knife.
+    action: drop knife
+- step_id: 26
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a knife, a sliced fried block of cheese,
+      a white onion, a yellow apple, a yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a diced roasted white tuna, a sliced roasted red
+      onion and a diced fried green hot pepper.'
+    items: 3
+    score: 12
+    reward: 0.8571428571428571
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need all prepared ingredients in inventory to prepare the meal, so
+      I should pick up the sliced fried block of cheese.
+    action: take sliced fried block of cheese
+- step_id: 27
+  env_state:
+    feedback: You pick up the block of cheese from the ground.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a knife, a white onion, a yellow apple, a
+      yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a sliced fried block of cheese, a diced roasted
+      white tuna, a sliced roasted red onion and a diced fried green hot pepper.'
+    items: 4
+    score: 12
+    reward: 0.8571428571428571
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have all four prepared ingredients required by the recipe, so I
+      should combine them using the meal preparation command.
+    action: prepare meal
+- step_id: 28
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a knife, a white onion, a yellow apple, a
+      yellow onion and a cookbook on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 13
+    reward: 0.9285714285714286
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared, and the goal says to enjoy it, so I should eat
+      the meal now.
+    action: eat meal
+- step_id: 29
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 14 out of a possible 14, in 28 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You're now in the kitchen. You begin to take stock of what's in the
+      room. You can see a fridge. There's something strange about this thing being
+      here, but you don't have time to worry about that now. The fridge contains an
+      orange bell pepper and a carrot. You look around you, at all the containers
+      and supporters, doors and objects, and you think to yourself. Why? Why Textworld?
+      You can make out a closed oven. You make out a table. But the thing is empty.
+      Aw, and here you were, all excited for there to be things on it! Hey, want to
+      see a counter? Look over there, a counter. Wow, isn't TextWorld just the best?
+      The counter is vast. On the counter you can see a tomato, a raw purple potato,
+      a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld
+      just the best? The stove is conventional. However, the stove, like an empty
+      stove, has nothing on it. There is a knife, a white onion, a yellow apple, a
+      yellow onion and a cookbook on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 14
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task and the game is over, so I should quit.
+    action: quit

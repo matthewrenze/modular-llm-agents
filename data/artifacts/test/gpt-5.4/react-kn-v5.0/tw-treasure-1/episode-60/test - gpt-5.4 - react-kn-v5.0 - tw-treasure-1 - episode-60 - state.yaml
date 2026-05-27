@@ -1,0 +1,94 @@
+task_state:
+  task: I hope you're ready to go into rooms and interact with objects, because you've
+    just entered TextWorld! First off, if it's not too much trouble, I need you to
+    head west. And then, make an effort to travel north. With that over with, lift
+    the nest of insects from the floor of the pantry. Alright, thanks!
+  step_id: 4
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Vault
+    description: You are in a vault. You try to gain information on your surroundings
+      by using a technique you call "looking." There is an exit to the north. Don't
+      worry, it is unguarded. You need an unguarded exit? You should try going west.
+      There is a key on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task requires going west first, and from the vault there is a west
+      exit available, so I should move west to start following the required route.
+    action: go west
+- step_id: 2
+  env_state:
+    feedback: You arrive in a sauna. A typical one. There is an unguarded exit to
+      the east. There is an exit to the north. Don't worry, it is unblocked. You need
+      an unblocked exit? You should try going south.
+    location: Sauna
+    description: You arrive in a sauna. A typical one. There is an unguarded exit
+      to the east. There is an exit to the north. Don't worry, it is unblocked. You
+      need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next required move is north, and the sauna has an unblocked exit
+      to the north, so I should go north.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You are in a pantry. A typical one. There is an unguarded exit to the
+      south. There is a nest of insects on the floor.
+    location: Pantry
+    description: You are in a pantry. A typical one. There is an unguarded exit to
+      the south. There is a nest of insects on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have reached the pantry after going west and north, and the nest of
+      insects is on the floor, so I should take it to complete the task.
+    action: take nest of insects from floor
+- step_id: 4
+  env_state:
+    feedback: You pick up the nest of insects from the ground. Your score has just
+      gone up by one point. *** The End *** You scored 1 out of a possible 1, in 4
+      turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last
+      command? >
+    location: Pantry
+    description: You are in a pantry. A typical one. There is an unguarded exit to
+      the south.
+    inventory: 'You are carrying: a nest of insects.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete and the game is over, so I should quit.
+    action: quit

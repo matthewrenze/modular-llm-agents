@@ -1,0 +1,76 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, try to venture east. With that over with, attempt to move east. After that, go north. And then, try to take a trip west. After that, go to the north. That done, travel west. Next, attempt to venture west. After that, make an effort to go to the south. And then, try to venture west. That done, go north. With that accomplished, attempt to travel west. Then, go to the north. Then, go north. Then, move east. Once you get around to doing that, attempt to go east. Then, take a trip north. Then, go north. Then, make an effort to head west. Next, make an effort to venture south. Okay, and then, venture east. That done, take a trip east. And then, go south. Next, travel west. And then, go south. And then, go to the west. With that done, head north. That done, attempt to go west. Okay, and then, venture south. And then, venture east. Next, attempt to head south. After that, go east. After that, head south. With that over with, make an effort to travel east. After that, make an attempt to go to the south. Next, move west. Okay, and then, venture north. Once you get around to doing that, venture west. Okay, and then, go north. Next, travel north. That done, make an effort to take a trip east. If you can get through with that, head east. After that, try to take a trip north. If you can finish that, make an effort to head west. Next, make an attempt to take a trip south. With that over with, go south. Then, make an effort to go to the west. That done, attempt to head north. And then, attempt to head north. Next, move north. And then, make an attempt to go north. With that accomplished, go north. Then, make an attempt to go to the north. Then, head north. Then, attempt to head north. And then, make an attempt to head west. Once you get through with that, move west. After that, attempt to go north. With that accomplished, attempt to head north. With that done, venture north. With that over with, attempt to head west. After that, make an attempt to head south. And then, go to the south. With that accomplished, venture east. Then, take a trip south. And then, take a trip west. And then, go west. After that, try to go south. With that done, make an effort to head east. With that done, attempt to move east. Following that, move south. After that, make an effort to travel west. After that, attempt to go south. With that accomplished, attempt to take a trip east. And then, go east. With that done, make an attempt to go to the east. With that done, make an effort to move north. And then, try to take a trip west. After that, try to take a trip south. With that done, take a trip west. And then, go north. After that, attempt to go to the east. After that, try to go north. Next, move west. With that accomplished, make an effort to take a trip west. With that done, try to take a trip north. After that, go east. After that, make an effort to travel north. Then, make an effort to move north. Okay, and then, make an effort to go east. If you can do that, pick up the coin from the floor of the well lit playroom. Alright, thanks!
+
+History:
+  Step 1: start → location = vault
+  Step 2: go east → location = workshop
+  Step 3: go east → location = lounge
+  Step 4: go north → location = playroom
+  Step 5: go west → location = study
+  Step 6: go north → location = launderette
+  Step 7: go west → location = forgotten pantry
+  Step 8: go west → location = laundromat
+  Step 9: go south → location = sauna
+  Step 10: go west → location = messy garage
+  Step 11: go north → location = pantry
+  Step 12: go west → location = recreation zone
+  Step 13: go north → location = gloomy basement
+  Step 14: go north → location = closet
+  Step 15: go east → location = salon
+  Step 16: go east → location = cookhouse
+  Step 17: go north → location = relaxing chamber
+  Step 18: go north → location = canteen
+  Step 19: go west → location = restroom
+  Step 20: go south → location = spare room
+  Step 21: go east → location = garage
+  Step 22: go east → location = office
+  Step 23: go south → location = kitchen
+  Step 24: go west → location = dish-pit
+  Step 25: go east → location = kitchen
+  Step 26: go north → location = office
+  Step 27: go west → location = garage
+  Step 28: go east → location = office
+  Step 29: go west → location = garage
+  Step 30: go south → failure = can't go that way
+  Step 31: go east → location = office
+  Step 32: go south → location = kitchen
+  Step 33: go south → failure = can't go that way
+  Step 34: go west → location = dish-pit
+  Step 35: go south → location = laundry place
+  Step 36: go north → location = dish-pit
+  Step 37: go west → failure = can't go that way
+  Step 38: go south → location = laundry place
+  Step 39: go west → location = bedroom
+  Step 40: go north → location = washroom
+  Step 41: go west → location = bedchamber
+  Step 42: go south → location = studio
+  Step 43: go east → location = basement
+  Step 44: go west → location = studio
+  Step 45: go east → location = basement
+  Step 46: go west → location = studio
+  Step 47: go south → failure = can't go that way
+  Step 48: go north → location = bedchamber
+  Step 49: go south → location = studio
+  Step 50: go south → failure = can't go that way
+  Step 51: go north → location = bedchamber
+
+Step: 51 of 100
+Agent:
+  Thought: The route desynced earlier, but from the original command sequence after recovering north to bedchamber, the next intended move is south; bedchamber has a valid south exit back to bedroom, which best realigns us with the scripted path and avoids another invalid move.
+  Action: go south
+
+Step: 52 of 100
+Environment:
+  Feedback: You find yourself in a studio. A normal one. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unguarded.
+  Location: Studio
+  Description: You find yourself in a studio. A normal one. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go south → location = studio
+

@@ -1,0 +1,49 @@
+task_state:
+  task: Your objective is to pick-up the shadfly from the floor of the study.
+  step_id: 2
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Study
+    description: You are in a study. A normal kind of place. There is an exit to the
+      east. Don't worry, it is unguarded. There is a shadfly on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The objective is to pick up the shadfly from the floor, and it is already
+      here in the study, so I should take it now.
+    action: take shadfly from floor
+- step_id: 2
+  env_state:
+    feedback: You pick up the shadfly from the ground. Your score has just gone up
+      by one point. *** The End *** You scored 1 out of a possible 1, in 2 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Study
+    description: You are in a study. A normal kind of place. There is an exit to the
+      east. Don't worry, it is unguarded.
+    inventory: 'You are carrying: a shadfly.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete and the game is done, so I should quit.
+    action: quit

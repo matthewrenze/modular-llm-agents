@@ -1,0 +1,60 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First stop, attempt to go east. With that over with, move south. With that done, travel south. Once you finish that, try to venture south. After that, go west. Then, attempt to go north. Once you accomplish that, head north. And then, make an effort to head north. If you can get through with that, make an attempt to take a trip west. Then, go to the north. And then, venture north. After that, go to the north. Then, move west. With that over with, try to take a trip north. Following that, go west. Once you manage that, head north. And then, make an attempt to take a trip north. Then, venture west. With that done, attempt to venture north. That done, make an effort to travel north. Next, make an effort to venture west. Then, take a trip south. And then, attempt to venture west. Then, take a trip south. Then, head east. Then, attempt to go to the south. With that accomplished, try to go to the east. That done, make an attempt to go north. Following that, try to go east. After that, attempt to venture north. With that done, venture west. And then, venture west. Then, go south. And then, venture south. After that, head east. And then, take a trip east. Then, attempt to head east. And then, go north. Then, make an attempt to take a trip north. Then, venture east. And then, try to venture east. Okay, and then, take a trip north. With that done, try to travel north. With that done, attempt to travel west. And then, make an attempt to move south. And then, move east. Then, try to go to the east. After that, make an attempt to go north. And then, go to the north. Then, make an effort to move north. After that, venture north. That done, make an effort to take a trip north. After that, make an attempt to go west. And then, travel north. If you can finish that, take a trip east. And then, try to go north. With that accomplished, make an effort to go east. With that done, try to move north. And then, go to the west. After that, move west. Then, make an attempt to take a trip north. And then, go north. After that, make an effort to go to the west. After that, venture south. And then, make an attempt to go to the east. Next, go south. That done, make an attempt to head west. With that done, head west. Then, make an attempt to move south. Then, make an effort to move east. Once you accomplish that, go south. After that, go east. And then, try to go north. After that, venture east. Then, head east. If you can get around to doing that, take a trip south. Then, attempt to take a trip east. After that, head north. Okay, and then, head west. And then, venture north. Then, attempt to venture east. And then, go to the north. Then, travel west. Following that, make an attempt to head north. And then, make an attempt to travel west. And then, make an attempt to take a trip west. With that accomplished, attempt to go to the north. Then, try to go to the north. After that, make an attempt to take a trip east. And then, go south. Okay, and then, go to the east. After that, travel south. Then, head west. And then, try to travel south. Following that, head east. Next, take a trip north. Then, venture north. And then, make an attempt to head west. Once you do that, move north. With that over with, pick up the coin from the floor of the sweaty canteen. Alright, thanks!
+
+History:
+  Step 1: start → location = attic
+  Step 2: go east → location = sauna
+  Step 3: go south → location = fun recreation zone
+  Step 4: go south → location = upsettingly hot cookhouse
+  Step 5: go south → location = salon
+  Step 6: go west → location = studio
+  Step 7: go north → location = super hot cookery
+  Step 8: go north → location = silent workshop
+  Step 9: go north → location = fun parlor
+  Step 10: go west → location = pleasant bedchamber
+  Step 11: go north → location = serious office
+  Step 12: go north → location = serious cubicle
+  Step 13: go north → location = spare room
+  Step 14: go west → location = shower
+  Step 15: go north → location = lounge
+  Step 16: go west → location = cubicle
+  Step 17: go north → location = exciting recreation zone
+  Step 18: go north → location = kitchenette
+  Step 19: go west → location = basement
+  Step 20: go north → location = spotless laundry place
+  Step 21: go north → location = laundry place
+  Step 22: go west → location = restroom
+  Step 23: go south → location = garage
+  Step 24: go west → location = washroom
+  Step 25: go south → location = bathroom
+  Step 26: go west → failure = can't go that way
+  Step 27: go east → location = dish-pit
+  Step 28: go south → location = cookery
+  Step 29: go north → location = dish-pit
+  Step 30: go south → location = cookery
+  Step 31: go north → location = dish-pit
+  Step 32: go east → failure = can't go that way
+  Step 33: go north → failure = can't go that way
+  Step 34: go south → location = cookery
+  Step 35: go east → location = parlor
+
+Step: 35 of 100
+Agent:
+  Thought: We are still off the scripted path, but from the current parlor the most reliable recovery is to backtrack to the known route hub at cookery by going north, since cookery is the last mapped junction with known connections and the original sequence around this point expected movement north after reaching it.
+  Action: go north
+
+Step: 36 of 100
+Environment:
+  Feedback: You find yourself in a bedchamber. An usual one. There is an unblocked exit to the east. There is an exit to the south. Don't worry, it is unguarded.
+  Location: Bedchamber
+  Description: You find yourself in a bedchamber. An usual one. There is an unblocked exit to the east. There is an exit to the south. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go north → location = bedchamber
+

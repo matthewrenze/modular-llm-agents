@@ -1,0 +1,248 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! First of all, venture north. Once
+    you manage that, make an attempt to move north. And then, make an attempt to go
+    west. Following that, make an attempt to head west. After that, make an effort
+    to go to the south. With that done, make an attempt to go to the west. With that
+    accomplished, attempt to go west. And then, move west. If you can succeed at that,
+    make an attempt to venture north. After that, retrieve the coin from the floor
+    of the cookhouse. And once you've done that, you win!
+  step_id: 11
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Closet
+    description: You find yourself in a closet. A normal one. You begin looking for
+      stuff. You don't like doors? Why not try going north, that entranceway is unguarded.
+      You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The goal gives a specific path starting with going north from the closet,
+      so I should follow it.
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: Well how about that, you are in the place we're calling the lounge.
+      You decide to start listing off everything you see in the room, as if you were
+      in a text adventure. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an unblocked exit to the south. You need an unguarded
+      exit? You should try going west.
+    location: Lounge
+    description: Well how about that, you are in the place we're calling the lounge.
+      You decide to start listing off everything you see in the room, as if you were
+      in a text adventure. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an unblocked exit to the south. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The instructed route says to move north again from the lounge, so I should
+      continue north.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You arrive in a cellar. A typical one. You need an unblocked exit? You
+      should try going east. You need an unguarded exit? You should try going south.
+      You need an unguarded exit? You should try going west.
+    location: Cellar
+    description: You arrive in a cellar. A typical one. You need an unblocked exit?
+      You should try going east. You need an unguarded exit? You should try going
+      south. You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The goal's next move after the second north is west, and west is available
+      from the cellar.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: You find yourself in a bar. A typical one. You need an unguarded exit?
+      You should try going east. There is an exit to the north. Don't worry, it is
+      unblocked. There is an unguarded exit to the west.
+    location: Bar
+    description: You find yourself in a bar. A typical one. You need an unguarded
+      exit? You should try going east. There is an exit to the north. Don't worry,
+      it is unblocked. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The route requires going west again from here, so I should head west
+      from the bar.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: You are in a dish-pit. An ordinary kind of place. There is an unguarded
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unguarded. You need an unblocked exit? You should try going south.
+    location: Dish-Pit
+    description: You are in a dish-pit. An ordinary kind of place. There is an unguarded
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unguarded. You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: According to the instructed path, after two west moves I should go south
+      from the dish-pit.
+    action: go south
+- step_id: 6
+  env_state:
+    feedback: You are in a steam room. A normal kind of place. You start to take note
+      of what's in the room. You need an unguarded exit? You should try going north.
+      There is an unguarded exit to the south. There is an unblocked exit to the west.
+    location: Steam Room
+    description: You are in a steam room. A normal kind of place. You start to take
+      note of what's in the room. You need an unguarded exit? You should try going
+      north. There is an unguarded exit to the south. There is an unblocked exit to
+      the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next instructed move is west, and the steam room has a west exit.
+    action: go west
+- step_id: 7
+  env_state:
+    feedback: You've just shown up in a kitchen. You begin to take stock of what's
+      here. There is an unblocked exit to the east. You need an unguarded exit? You
+      should try going south. There is an exit to the west. Don't worry, it is unblocked.
+    location: Kitchen
+    description: You've just shown up in a kitchen. You begin to take stock of what's
+      here. There is an unblocked exit to the east. You need an unguarded exit? You
+      should try going south. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The path says to go west again from the kitchen, so I should continue
+      west.
+    action: go west
+- step_id: 8
+  env_state:
+    feedback: You arrive in a sauna. You need an unblocked exit? You should try going
+      east. There is an unguarded exit to the south. You don't like doors? Why not
+      try going west, that entranceway is unguarded.
+    location: Sauna
+    description: You arrive in a sauna. You need an unblocked exit? You should try
+      going east. There is an unguarded exit to the south. You don't like doors? Why
+      not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The route still calls for another west move from the sauna, so I should
+      go west.
+    action: go west
+- step_id: 9
+  env_state:
+    feedback: You've entered a bedroom. You begin looking for stuff. There is an unblocked
+      exit to the east. You need an unblocked exit? You should try going north. You
+      don't like doors? Why not try going south, that entranceway is unguarded.
+    location: Bedroom
+    description: You've entered a bedroom. You begin looking for stuff. There is an
+      unblocked exit to the east. You need an unblocked exit? You should try going
+      north. You don't like doors? Why not try going south, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next step in the given path is to go north from the bedroom.
+    action: go north
+- step_id: 10
+  env_state:
+    feedback: You are in a cookhouse. A standard one. You don't like doors? Why not
+      try going south, that entranceway is unblocked. There is an exit to the west.
+      Don't worry, it is unblocked. There is a coin on the floor.
+    location: Cookhouse
+    description: You are in a cookhouse. A standard one. You don't like doors? Why
+      not try going south, that entranceway is unblocked. There is an exit to the
+      west. Don't worry, it is unblocked. There is a coin on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have reached the cookhouse and the goal is to retrieve the coin from
+      the floor, so I should take it.
+    action: take coin
+- step_id: 11
+  env_state:
+    feedback: You pick up the coin from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 11 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Cookhouse
+    description: You are in a cookhouse. A standard one. You don't like doors? Why
+      not try going south, that entranceway is unblocked. There is an exit to the
+      west. Don't worry, it is unblocked.
+    inventory: 'You are carrying: a coin.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete and the game is finished, so I should quit.
+    action: quit

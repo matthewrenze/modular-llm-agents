@@ -1,0 +1,159 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! First step, go to the north. After
+    that, head west. With that over with, try to head north. After that, pick-up the
+    pizza from the floor of the study. And if you do that, you're the winner!
+  step_id: 5
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Follow the route to the study\n  - [x] Go north\n  - [x] Go west\n  -\
+  \ [x] Go north\n- [x] Take the pizza\n  - [x] Take the pizza"
+memories:
+  restroom: rooms = {north = bedroom}
+  bedroom: rooms = {south = restroom, west = garage}
+  garage: rooms = {east = bedroom, north = study}
+  study: rooms = {east = ?, south = garage}
+  pizza: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Restroom
+    description: You are in a restroom. You begin to take stock of what's here. There
+      is an unguarded exit to the north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = restroom
+    plan: |-
+      - [ ] Follow the route to the study
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the pizza
+        - [ ] Take the pizza
+    memory: 'restroom: rooms = {north = ?}'
+    thought: 'The task explicitly gives the route: north, then west, then north, then
+      take the pizza in the study. I’m in the restroom with an exit to the north,
+      so the best next step is to start following that route by going north.'
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You've entered a bedroom. There is an unblocked exit to the south. You
+      need an unblocked exit? You should try going west.
+    location: Bedroom
+    description: You've entered a bedroom. There is an unblocked exit to the south.
+      You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = bedroom
+    plan: |-
+      - [ ] Follow the route to the study
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the pizza
+        - [ ] Take the pizza
+    memory: |-
+      restroom: rooms = {north = bedroom}
+      bedroom: rooms = {south = restroom, west = ?}
+    thought: The task’s route is fixed and the bedroom description explicitly suggests
+      west, matching the next instruction. I should continue following the route by
+      going west to get closer to the study.
+    action: go west
+- step_id: 3
+  env_state:
+    feedback: You arrive in a garage. A normal one. You can barely contain your excitement.
+      There is an unguarded exit to the east. You need an unguarded exit? You should
+      try going north.
+    location: Garage
+    description: You arrive in a garage. A normal one. You can barely contain your
+      excitement. There is an unguarded exit to the east. You need an unguarded exit?
+      You should try going north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = garage
+    plan: |-
+      - [ ] Follow the route to the study
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go north
+      - [ ] Take the pizza
+        - [ ] Take the pizza
+    memory: |-
+      bedroom: rooms = {south = restroom, west = garage}
+      garage: rooms = {east = bedroom, north = ?}
+    thought: The next required step in the task is north from the garage, and the
+      room description explicitly confirms that north is the way to go, so I should
+      continue the instructed route by heading north to reach the study and then take
+      the pizza.
+    action: go north
+- step_id: 4
+  env_state:
+    feedback: You've entered a study. There is an exit to the east. Don't worry, it
+      is unguarded. There is an unblocked exit to the south. There is a pizza on the
+      floor.
+    location: Study
+    description: You've entered a study. There is an exit to the east. Don't worry,
+      it is unguarded. There is an unblocked exit to the south. There is a pizza on
+      the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = study
+    plan: |-
+      - [x] Follow the route to the study
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+      - [ ] Take the pizza
+        - [x] Take the pizza
+    memory: |-
+      garage: rooms = {east = bedroom, north = study}
+      study: rooms = {east = ?, south = garage}
+      pizza: location = {room = study, on = floor}
+    thought: The route is complete and the pizza is here on the floor in the study,
+      so the winning action is to take the pizza from the floor.
+    action: take pizza from floor
+- step_id: 5
+  env_state:
+    feedback: You pick up the pizza from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 5 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Study
+    description: You've entered a study. There is an exit to the east. Don't worry,
+      it is unguarded. There is an unblocked exit to the south.
+    inventory: 'You are carrying: a pizza.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take pizza from floor → inventory += pizza; score += 1
+    plan: |-
+      - [x] Follow the route to the study
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+      - [x] Take the pizza
+        - [x] Take the pizza
+    memory: 'pizza: location = inventory'
+    thought: The task is complete with full score and Done is true, so the best next
+      action is to quit and end the episode cleanly.
+    action: quit

@@ -1,0 +1,118 @@
+--- user ---
+Task: I hope you're ready to go into rooms and interact with objects, because you've just entered TextWorld! Here is how to play! First off, head north. Then, go west. Following that, go south. Okay, and then, try to go to the west. After that, try to take a trip north. With that over with, try to move north. After that, go east. After that, go east. And then, try to go north. After that, head east. If you can succeed at that, take a trip south. And then, take a trip west. And then, make an attempt to go south. After that, attempt to travel south. With that accomplished, venture south. Once you get around to doing that, travel east. That done, travel east. If you can succeed at that, attempt to go to the east. And then, make an attempt to head north. And then, try to move north. Following that, attempt to venture east. Next, make an effort to take a trip south. Then, take a trip south. Okay, and then, try to head south. And then, travel east. And then, move north. With that accomplished, attempt to take a trip north. Okay, and then, take a trip west. After that, go to the north. After that, try to venture east. Then, make an effort to go south. After that, go east. If you can manage that, go north. And then, make an attempt to head north. And then, try to travel east. Okay, and then, attempt to go to the east. Next, take a trip south. If you can do that, go west. Once you get around to doing that, go to the west. With that over with, try to take a trip west. And then, make an effort to move west. And then, take a trip north. With that accomplished, make an attempt to venture west. After that, travel north. Once you finish that, head north. With that done, venture north. With that done, head west. Following that, make an effort to go to the south. After that, make an attempt to go west. Then, pick-up the coin from the floor of the well lit salon. That's it!
+
+History:
+  Step 1: start → location = spotless shower
+  Step 2: go north → location = basement
+  Step 3: go west → location = chamber
+  Step 4: go south → location = attic
+  Step 5: go west → location = steamy laundry place
+  Step 6: go north → location = stuffed vault
+  Step 7: go north → location = silent office
+  Step 8: go east → location = cramped laundromat
+  Step 9: go east → location = dish-pit
+  Step 10: go north → location = cellar
+  Step 11: go east → location = laundry place
+  Step 12: go south → location = bedroom
+  Step 13: go west → location = vault
+  Step 14: go south → location = pantry
+
+Step: 15 of 75
+Environment:
+  Feedback: You're now in a canteen. You try to gain information on your surroundings by using a technique you call "looking." There is an unblocked exit to the east. You don't like doors? Why not try going north, that entranceway is unguarded. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Canteen
+  Description: You're now in a canteen. You try to gain information on your surroundings by using a technique you call "looking." There is an unblocked exit to the east. You don't like doors? Why not try going north, that entranceway is unguarded. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: We are following the given path exactly. The last completed commanded move was the first required south from the pantry to the canteen, so the next required move is another south. South is available from the canteen, so continue with go south.
+  Action: go south
+
+Step: 16 of 75
+Environment:
+  Feedback: Okay, so you're in an attic, cool, but is it gloomy? You better believe it is. You need an unguarded exit? You should try going east. There is an unblocked exit to the north. There is an unguarded exit to the south. There is an unguarded exit to the west.
+  Location: Gloomy Attic
+  Description: Okay, so you're in an attic, cool, but is it gloomy? You better believe it is. You need an unguarded exit? You should try going east. There is an unblocked exit to the north. There is an unguarded exit to the south. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  spotless shower: rooms = {north = basement, east = ?, south = ?}
+  basement: rooms = {north = chamber, east = ?, south = spotless shower, west = ?}
+  chamber: rooms = {north = attic, east = ?, south = basement, west = ?}
+  attic: rooms = {north = ?, east = ?, south = chamber, west = steamy laundry place}
+  steamy laundry place: rooms = {north = stuffed vault, east = ?, south = ?, west = attic}
+  stuffed vault: rooms = {north = silent office, east = ?, south = steamy laundry place, west = ?}
+  silent office: rooms = {north = ?, east = cramped laundromat, south = stuffed vault, west = ?}
+  cramped laundromat: rooms = {north = ?, east = dish-pit, south = ?, west = silent office}
+  dish-pit: rooms = {north = cellar, east = ?, south = ?, west = cramped laundromat}
+  cellar: rooms = {north = laundry place, east = ?, south = dish-pit, west = ?}
+  laundry place: rooms = {north = bedroom, east = ?, south = cellar, west = ?}
+  bedroom: rooms = {north = vault, east = ?, south = laundry place, west = ?}
+  vault: rooms = {north = pantry, east = ?, south = bedroom, west = ?}
+  pantry: rooms = {north = canteen, east = ?, south = vault, west = ?}
+  canteen: rooms = {north = ?, east = ?, south = pantry, west = ?}
+  gloomy attic: rooms = {north = ?, east = ?, south = ?, west = ?}
+
+Plan:
+  - [ ] Follow the route to the well lit salon
+    - [x] Go north
+    - [x] Go west
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go south
+    - [x] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+  - [ ] Take the coin
+    - [ ] Take coin
+
+
+
+--- assistant ---
+go south
+

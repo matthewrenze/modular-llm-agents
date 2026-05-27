@@ -1,0 +1,77 @@
+task_state:
+  task: You are now playing a exciting game of TextWorld! First stop, go south. Then,
+    pick-up the stick of butter from the floor of the kitchenette. That's it!
+  step_id: 3
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Sauna
+    description: Well, here we are in the sauna. You need an unguarded exit? You should
+      try going east. You don't like doors? Why not try going south, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task says to first go south, and the sauna has an unguarded exit
+      to the south, so I should do that now.
+    action: go south
+- step_id: 2
+  env_state:
+    feedback: You find yourself in a kitchenette. A normal kind of place. You begin
+      to take stock of what's here. There is an unblocked exit to the east. You don't
+      like doors? Why not try going north, that entranceway is unblocked. There is
+      an unguarded exit to the west. There is a stick of butter on the floor.
+    location: Kitchenette
+    description: You find yourself in a kitchenette. A normal kind of place. You begin
+      to take stock of what's here. There is an unblocked exit to the east. You don't
+      like doors? Why not try going north, that entranceway is unblocked. There is
+      an unguarded exit to the west. There is a stick of butter on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have reached the kitchenette and the stick of butter is on the floor,
+      so I should pick it up to complete the task.
+    action: take stick of butter
+- step_id: 3
+  env_state:
+    feedback: You pick up the stick of butter from the ground. Your score has just
+      gone up by one point. *** The End *** You scored 1 out of a possible 1, in 3
+      turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last
+      command? >
+    location: Kitchenette
+    description: You find yourself in a kitchenette. A normal kind of place. You begin
+      to take stock of what's here. There is an unblocked exit to the east. You don't
+      like doors? Why not try going north, that entranceway is unblocked. There is
+      an unguarded exit to the west.
+    inventory: 'You are carrying: a stick of butter.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete and the game has ended successfully, so I should
+      quit.
+    action: quit

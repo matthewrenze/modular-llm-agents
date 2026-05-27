@@ -1,0 +1,155 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 57
+Environment:
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. You can make out a closed oven. You make out a table. You see a knife on the table. There's something strange about this being here, but you can't put your finger on it. Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato, a red hot pepper and a cookbook. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying: a yellow onion, a yellow apple and a white onion.
+  Capacity: 3 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the correct meal, I should first read the cookbook to learn the recipe and required preparation steps.
+Action: examine cookbook
+Thought: To cook the correct meal, I should first read the cookbook to learn the recipe and required preparation steps.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 57
+Environment:
+  Feedback: You can't see any such thing.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. You can make out a closed oven. You make out a table. You see a knife on the table. There's something strange about this being here, but you can't put your finger on it. Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato, a red hot pepper and a cookbook. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying: a yellow onion, a yellow apple and a white onion.
+  Capacity: 3 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: The cookbook is on the counter, so I should take it from the counter first in order to inspect it.
+Action: take cookbook from counter
+
+--- user ---
+Step: 3 of 57
+Environment:
+  Feedback: You take the cookbook from the counter.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. You can make out a closed oven. You make out a table. You see a knife on the table. There's something strange about this being here, but you can't put your finger on it. Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying: a cookbook, a yellow onion, a yellow apple and a white onion.
+  Capacity: 4 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now that I have the cookbook, I should examine it to learn the recipe.
+Action: examine cookbook
+
+--- user ---
+Step: 4 of 57
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: block of cheese green hot pepper red onion white tuna Directions: slice the block of cheese fry the block of cheese dice the green hot pepper fry the green hot pepper slice the red onion roast the red onion dice the white tuna roast the white tuna prepare meal
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. You can make out a closed oven. You make out a table. You see a knife on the table. There's something strange about this being here, but you can't put your finger on it. Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying: a cookbook, a yellow onion, a yellow apple and a white onion.
+  Capacity: 4 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need cheese, red onion, and white tuna in addition to the green hot pepper; likely the missing ingredients are in the fridge, so I should open it next.
+Action: open fridge
+
+--- user ---
+Step: 5 of 57
+Environment:
+  Feedback: You open the fridge, revealing a red onion, a raw white tuna, a block of cheese, an orange bell pepper and a carrot.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. The fridge contains a red onion, a raw white tuna, a block of cheese, an orange bell pepper and a carrot. You look around you, at all the containers and supporters, doors and objects, and you think to yourself. Why? Why Textworld? You can make out a closed oven. You make out a table. You see a knife on the table. There's something strange about this being here, but you can't put your finger on it. Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying: a cookbook, a yellow onion, a yellow apple and a white onion.
+  Capacity: 4 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: My inventory is full and the cookbook is no longer needed, so I should drop it to free space for the recipe ingredients.
+Action: drop cookbook
+
+--- user ---
+Step: 6 of 57
+Environment:
+  Feedback: You drop the cookbook on the ground.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. The fridge contains a red onion, a raw white tuna, a block of cheese, an orange bell pepper and a carrot. You look around you, at all the containers and supporters, doors and objects, and you think to yourself. Why? Why Textworld? You can make out a closed oven. You make out a table. You see a knife on the table. There's something strange about this being here, but you can't put your finger on it. Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it. There is a cookbook on the floor.
+  Inventory: You are carrying: a yellow onion, a yellow apple and a white onion.
+  Capacity: 3 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: The yellow onion is not needed for the recipe, so I should drop it to make room for required ingredients.
+Action: drop yellow onion
+
+--- user ---
+Step: 7 of 57
+Environment:
+  Feedback: You drop the yellow onion on the ground.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. The fridge contains a red onion, a raw white tuna, a block of cheese, an orange bell pepper and a carrot. You look around you, at all the containers and supporters, doors and objects, and you think to yourself. Why? Why Textworld? You can make out a closed oven. You make out a table. You see a knife on the table. There's something strange about this being here, but you can't put your finger on it. Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it. There is a yellow onion and a cookbook on the floor.
+  Inventory: You are carrying: a yellow apple and a white onion.
+  Capacity: 2 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need the knife to slice and dice ingredients, and there is room now, so I should take it from the table.
+Action: take knife from table
+
+--- user ---
+Step: 8 of 57
+Environment:
+  Feedback: You take the knife from the table.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. The fridge contains a red onion, a raw white tuna, a block of cheese, an orange bell pepper and a carrot. You look around you, at all the containers and supporters, doors and objects, and you think to yourself. Why? Why Textworld? You can make out a closed oven. You make out a table. But the thing is empty. Aw, and here you were, all excited for there to be things on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it. There is a yellow onion and a cookbook on the floor.
+  Inventory: You are carrying: a knife, a yellow apple and a white onion.
+  Capacity: 3 of 4 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need the block of cheese for the recipe and currently have one free slot, so I should take it from the fridge.
+Action: take block of cheese from fridge
+
+--- user ---
+Step: 9 of 57
+Environment:
+  Feedback: You take the block of cheese from the fridge. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You're now in the kitchen. You begin to take stock of what's in the room. You can see a fridge. There's something strange about this thing being here, but you don't have time to worry about that now. The fridge contains a red onion, a raw white tuna, an orange bell pepper and a carrot. You look around you, at all the containers and supporters, doors and objects, and you think to yourself. Why? Why Textworld? You can make out a closed oven. You make out a table. But the thing is empty. Aw, and here you were, all excited for there to be things on it! Hey, want to see a counter? Look over there, a counter. Wow, isn't TextWorld just the best? The counter is vast. On the counter you can see a green hot pepper, a tomato, a raw purple potato, a raw yellow potato and a red hot pepper. You see a stove. Wow, isn't TextWorld just the best? The stove is conventional. However, the stove, like an empty stove, has nothing on it. There is a yellow onion and a cookbook on the floor.
+  Inventory: You are carrying: a block of cheese, a knife, a yellow apple and a white onion.
+  Capacity: 4 of 4 items
+  Score: 1 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: My inventory is full and the yellow apple is not needed for the recipe, so I should drop it to free space for more required ingredients.
+Action: drop yellow apple
+

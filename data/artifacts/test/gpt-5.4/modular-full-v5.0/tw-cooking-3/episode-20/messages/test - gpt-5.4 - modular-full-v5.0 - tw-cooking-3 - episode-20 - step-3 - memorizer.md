@@ -1,0 +1,27 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = bathroom
+  Step 2: go east → location = corridor
+
+Memories:
+  bathroom: rooms = {east = corridor}
+  corridor: rooms = {south = ?, west = ?, east = bathroom}
+
+Step: 3 of 67
+Environment:
+  Feedback: You find yourself in a bedroom. A normal kind of place. Oh wow! Is that what I think it is? It is! It's a bed. The bed is large. However, the bed, like an empty bed, has nothing on it. There is an exit to the north. Don't worry, there is no door. There is an exit to the west. Don't worry, there is no door.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal kind of place. Oh wow! Is that what I think it is? It is! It's a bed. The bed is large. However, the bed, like an empty bed, has nothing on it. There is an exit to the north. Don't worry, there is no door. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+bedroom: rooms = {north = ?, west = corridor}
+corridor: rooms = {south = ?, west = bedroom, east = bathroom}
+

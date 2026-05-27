@@ -1,0 +1,87 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First thing I need you to do is to go to the north. Then, take a trip west. After that, venture south. Once you finish that, go east. With that done, make an effort to move north. And then, head west. Then, head north. And then, go to the west. Then, venture south. Then, travel south. And then, head south. And then, go south. Next, head west. With that done, try to venture west. After that, venture north. And then, travel north. And then, venture north. With that accomplished, attempt to go east. With that done, travel north. If you can get around to doing that, go to the east. And then, head north. After that, try to venture north. After that, make an attempt to move east. Then, make an attempt to head north. After that, go to the west. After that, make an effort to go to the west. With that over with, make an attempt to head south. Then, make an effort to travel south. With that over with, go to the west. After that, take a trip south. Then, make an attempt to go to the south. Then, make an effort to head west. Then, travel west. Then, move south. Next, move west. That done, make an attempt to move west. With that done, take a trip west. After that, make an effort to go south. And then, venture east. Okay, and then, make an attempt to go to the north. And then, make an attempt to venture north. With that done, make an effort to go north. If you can get through with that, make an attempt to go north. Then, make an effort to move west. That done, venture south. Following that, venture east. That done, take a trip east. And then, make an attempt to go south. With that done, try to head east. After that, take a trip north. Next, go to the north. Okay, and then, make an effort to go to the west. After that, go west. Then, make an effort to take a trip west. Then, attempt to take a trip north. After that, make an attempt to head east. And then, travel south. Then, move west. With that accomplished, try to move west. And then, retrieve the coin from the floor of the steamy laundromat. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = vault
+  Step 2: go north → location = playroom
+  Step 3: go west → location = bedchamber
+  Step 4: go south → location = steamy steam room
+  Step 5: go east → location = silent studio
+  Step 6: go north → location = cookery
+  Step 7: go west → location = balmy kitchenette
+  Step 8: go north → location = hot dish-pit
+  Step 9: go west → location = steamy kitchenette
+  Step 10: go south → location = silent study
+  Step 11: go south → location = pantry
+  Step 12: go south → location = kitchen
+  Step 13: go south → location = office
+  Step 14: go south → location = well lit bar
+  Step 15: go west → failure = can't go that way
+  Step 16: go north → location = office
+  Step 17: go west → location = study
+  Step 18: go west → location = sweaty kitchen
+  Step 19: go north → location = lounge
+  Step 20: go north → location = washroom
+  Step 21: go north → location = stuffed garage
+  Step 22: go east → location = austere studio
+  Step 23: go north → location = spacious garage
+  Step 24: go east → location = upsettingly hot kitchenette
+  Step 25: go north → location = austere cubicle
+  Step 26: go north → location = damp steam room
+  Step 27: go east → location = austere office
+  Step 28: go north → location = serious studio
+  Step 29: go west → location = steamy cookery
+  Step 30: go west → location = spotless shower
+  Step 31: go south → location = steamy cookhouse
+  Step 32: go west → location = sweaty kitchenette
+  Step 33: go east → location = steamy cookhouse
+  Step 34: go south → location = forgotten pantry
+  Step 35: go south → location = cheap launderette
+  Step 36: go west → failure = can't go that way
+  Step 37: go north → location = forgotten pantry
+  Step 38: go west → location = spacious vault
+  Step 39: go south → location = spacious closet
+  Step 40: go west → location = sweaty cookhouse
+  Step 41: go east → location = spacious closet
+  Step 42: go east → location = austere study
+  Step 43: go west → location = spacious closet
+  Step 44: go west → location = sweaty cookhouse
+  Step 45: go east → location = spacious closet
+  Step 46: go south → location = silent office
+  Step 47: go north → location = spacious closet
+  Step 48: go north → location = spacious vault
+  Step 49: go north → location = roomy basement
+  Step 50: go north → failure = can't go that way
+  Step 51: go south → location = spacious vault
+  Step 52: go west → location = luxurious sauna
+  Step 53: go east → location = spacious vault
+  Step 54: go south → location = spacious closet
+  Step 55: go east → location = austere study
+  Step 56: go west → failure = can't see any such thing
+  Step 57: go west → location = spacious closet
+  Step 58: go west → location = sweaty cookhouse
+  Step 59: go east → location = spacious closet
+  Step 60: go south → location = silent office
+  Step 61: go south → location = hot kitchenette
+  Step 62: go north → location = silent office
+
+Step: 62 of 90
+Agent:
+  Thought: We are back on track in the silent office after recovering from the mistaken south move into hot kitchenette; according to the remaining route, the next unfinished move from here is to go east.
+  Action: go east
+
+Step: 63 of 90
+Environment:
+  Feedback: You are in a parlor. A typical one. I guess you better just go and list everything you see here. There is an unblocked exit to the west.
+  Location: Parlor
+  Description: You are in a parlor. A typical one. I guess you better just go and list everything you see here. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go east → location = parlor
+

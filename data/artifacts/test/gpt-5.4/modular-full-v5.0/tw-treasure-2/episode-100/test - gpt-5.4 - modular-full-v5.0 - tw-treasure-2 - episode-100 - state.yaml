@@ -1,0 +1,458 @@
+task_state:
+  task: Welcome to TextWorld! Here is how to play! First of all, you could, like,
+    open the passageway. After that, make an effort to head south. If you can get
+    through with that, look and see that the hatch in the bedroom is opened. Then,
+    move south. Following that, make an effort to go to the west. With that done,
+    make an attempt to go to the west. Then, head south. And then, move east. And
+    then, try to head east. Once you accomplish that, retrieve the broccoli from the
+    floor of the bedchamber. Alright, thanks!
+  step_id: 11
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Follow the route to the bedchamber\n  - [x] Open the passageway\n  -\
+  \ [x] Go south\n  - [x] Open the hatch\n  - [x] Go south\n  - [x] Go west\n  - [x]\
+  \ Go west\n  - [x] Go south\n  - [x] Go east\n  - [x] Go east\n- [x] Take the broccoli\n\
+  \  - [x] Take the broccoli"
+memories:
+  canteen: rooms = {south = bedroom, west = ?}, doors = {south = passageway}
+  passageway: location = canteen, direction = south, state = open
+  bedroom: rooms = {north = canteen, south = spare room}, doors = {north = passageway,
+    south = hatch}
+  hatch: location = bedroom, direction = south, state = open
+  spare room: rooms = {north = bedroom, south = ?, west = salon}, doors = {north =
+    hatch}
+  salon: rooms = {east = spare room, south = ?, west = cellar}
+  cellar: rooms = {east = salon, south = office}
+  office: rooms = {north = ?, east = cellar, west = workshop}
+  workshop: rooms = {north = ?, east = bedchamber, west = office}
+  bedchamber: rooms = {north = ?, west = workshop}
+  broccoli: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Canteen
+    description: Well, here we are in a canteen. You make out a fridge. Hmmm... what
+      else, what else? You scan the room for a rack, and you find a rack. But there
+      isn't a thing on it. Oh! Why couldn't there just be stuff on it? You see a gleam
+      over in a corner, where you can see a plate. Why don't you take a picture of
+      it, it'll last longer! The plate is ordinary. The plate appears to be empty.
+      There is a closed passageway leading south. You don't like doors? Why not try
+      going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = canteen
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [ ] Open the passageway
+        - [ ] Go south
+        - [ ] Open the hatch
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      canteen: rooms = {south = ?, west = ?}, doors = {south = passageway}
+      passageway: location = canteen, direction = south, state = {closed}
+    thought: The task explicitly starts by opening the closed passageway to the south
+      from the canteen, so the best next step is to open that passageway before following
+      the rest of the route.
+    action: open passageway
+- step_id: 2
+  env_state:
+    feedback: You open passageway.
+    location: Canteen
+    description: Well, here we are in a canteen. You make out a fridge. Hmmm... what
+      else, what else? You scan the room for a rack, and you find a rack. But there
+      isn't a thing on it. Oh! Why couldn't there just be stuff on it? You see a gleam
+      over in a corner, where you can see a plate. Why don't you take a picture of
+      it, it'll last longer! The plate is ordinary. The plate appears to be empty.
+      There is an open passageway leading south. You don't like doors? Why not try
+      going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open passageway → passageway = open
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [ ] Go south
+        - [ ] Open the hatch
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: 'passageway: location = canteen, direction = south, state = open'
+    thought: The passageway is now open, and the task’s route says to head south next
+      from the canteen; we should continue following the exact instructed path toward
+      the bedchamber before worrying about the broccoli.
+    action: go south
+- step_id: 3
+  env_state:
+    feedback: I just think it's great that you've just entered a bedroom. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. There is an open passageway leading north. There is a closed hatch
+      leading south.
+    location: Bedroom
+    description: I just think it's great that you've just entered a bedroom. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. There is an open passageway leading north. There is a closed hatch
+      leading south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = bedroom
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [ ] Open the hatch
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      canteen: rooms = {south = bedroom, west = ?}, doors = {south = passageway}
+      bedroom: rooms = {north = canteen, south = ?}, doors = {north = passageway, south = hatch}
+      hatch: location = bedroom, direction = south, state = closed
+    thought: The next required step in the route is to open the hatch in the bedroom,
+      since it is currently closed and the task explicitly says to ensure the hatch
+      is opened before going south.
+    action: open hatch
+- step_id: 4
+  env_state:
+    feedback: You open hatch.
+    location: Bedroom
+    description: I just think it's great that you've just entered a bedroom. You decide
+      to start listing off everything you see in the room, as if you were in a text
+      adventure. There is an open passageway leading north. There is an open hatch
+      leading south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open hatch → hatch = open
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: 'hatch: location = bedroom, direction = south, state = open'
+    thought: The hatch is open and the route says to proceed south from the bedroom
+      next, so the best next step is to go south through the hatch.
+    action: go south
+- step_id: 5
+  env_state:
+    feedback: Look around you. Take it all in. It's not every day someone gets to
+      be in a spare room. You can barely contain your excitement. You see a case.
+      The case is empty! This is the worst thing that could possibly happen, ever!
+      You bend down to tie your shoe. When you stand up, you notice a table. The table
+      is ordinary. But the thing hasn't got anything on it. What, you think everything
+      in TextWorld should have stuff on it? There is an open hatch leading north.
+      There is an unguarded exit to the south. There is an exit to the west. Don't
+      worry, it is unguarded.
+    location: Spare Room
+    description: Look around you. Take it all in. It's not every day someone gets
+      to be in a spare room. You can barely contain your excitement. You see a case.
+      The case is empty! This is the worst thing that could possibly happen, ever!
+      You bend down to tie your shoe. When you stand up, you notice a table. The table
+      is ordinary. But the thing hasn't got anything on it. What, you think everything
+      in TextWorld should have stuff on it? There is an open hatch leading north.
+      There is an unguarded exit to the south. There is an exit to the west. Don't
+      worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = spare room
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      spare room: rooms = {north = bedroom, south = ?, west = ?}, doors = {north = hatch}
+      bedroom: rooms = {north = canteen, south = spare room}, doors = {north = passageway, south = hatch}
+      hatch: location = bedroom, direction = south, state = open
+    thought: 'We need respond with reasoning single line no action.
+
+      The instructions say that from the spare room the next move on the required
+      route is to go west, so the best next step is to head west and continue toward
+      the bedchamber and broccoli.'
+    action: go west
+- step_id: 6
+  env_state:
+    feedback: You are in a salon. A typical one. You decide to start listing off everything
+      you see in the room, as if you were in a text adventure. As if things weren't
+      amazing enough already, you can even see a stand. Why don't you take a picture
+      of it, it'll last longer! The stand is ordinary. But the thing hasn't got anything
+      on it. What, you think everything in TextWorld should have stuff on it? You
+      need an unguarded exit? You should try going east. You don't like doors? Why
+      not try going south, that entranceway is unguarded. You don't like doors? Why
+      not try going west, that entranceway is unblocked.
+    location: Salon
+    description: You are in a salon. A typical one. You decide to start listing off
+      everything you see in the room, as if you were in a text adventure. As if things
+      weren't amazing enough already, you can even see a stand. Why don't you take
+      a picture of it, it'll last longer! The stand is ordinary. But the thing hasn't
+      got anything on it. What, you think everything in TextWorld should have stuff
+      on it? You need an unguarded exit? You should try going east. You don't like
+      doors? Why not try going south, that entranceway is unguarded. You don't like
+      doors? Why not try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = salon
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      spare room: rooms = {north = bedroom, south = ?, west = salon}, doors = {north = hatch}
+      salon: rooms = {east = spare room, south = ?, west = ?}
+    thought: We are at the salon after completing the first west move from the spare
+      room, and the prescribed path says to go west again next; following the route
+      exactly is best to reach the bedchamber and the broccoli.
+    action: go west
+- step_id: 7
+  env_state:
+    feedback: You are in a cellar. An ordinary kind of place. You begin to take stock
+      of what's in the room. You can see a closed coffer. There is an unguarded exit
+      to the east. There is an exit to the south. Don't worry, it is unguarded.
+    location: Cellar
+    description: You are in a cellar. An ordinary kind of place. You begin to take
+      stock of what's in the room. You can see a closed coffer. There is an unguarded
+      exit to the east. There is an exit to the south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = cellar
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      cellar: rooms = {east = salon, south = ?}
+      salon: rooms = {east = spare room, south = ?, west = cellar}
+    thought: We have followed the route through the second west and are now in the
+      cellar; the task’s next required move is south, so continue south to stay on
+      the path toward the bedchamber and broccoli.
+    action: go south
+- step_id: 8
+  env_state:
+    feedback: Well, here we are in the office. You don't like doors? Why not try going
+      east, that entranceway is unblocked. There is an exit to the north. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Office
+    description: Well, here we are in the office. You don't like doors? Why not try
+      going east, that entranceway is unblocked. There is an exit to the north. Don't
+      worry, it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = office
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      cellar: rooms = {east = salon, south = office}
+      office: rooms = {north = ?, east = cellar, west = ?}
+    thought: We’ve completed the required south move from the cellar and are now in
+      the office; the task’s next instructed move is east, and the office description
+      confirms an open exit east, so we should go east to continue the route toward
+      the bedchamber and broccoli.
+    action: go east
+- step_id: 9
+  env_state:
+    feedback: You are in a workshop. A normal one. You begin to take stock of what's
+      in the room. You make out a desk. The desk is typical. The desk appears to be
+      empty. Hm. Oh well You don't like doors? Why not try going east, that entranceway
+      is unblocked. There is an unblocked exit to the north. You need an unblocked
+      exit? You should try going west.
+    location: Workshop
+    description: You are in a workshop. A normal one. You begin to take stock of what's
+      in the room. You make out a desk. The desk is typical. The desk appears to be
+      empty. Hm. Oh well You don't like doors? Why not try going east, that entranceway
+      is unblocked. There is an unblocked exit to the north. You need an unblocked
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = workshop
+    plan: |-
+      - [ ] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      workshop: rooms = {north = ?, east = ?, west = office}
+      office: rooms = {north = ?, east = cellar, west = workshop}
+    thought: The route says to go east once more from here, and the workshop description
+      confirms an open exit east, so the best next step is to continue east toward
+      the bedchamber and then take the broccoli.
+    action: go east
+- step_id: 10
+  env_state:
+    feedback: You make another one of your grand eccentric entrances into a bedchamber.
+      There is an unblocked exit to the north. There is an exit to the west. Don't
+      worry, it is unblocked. There is a broccoli on the floor.
+    location: Bedchamber
+    description: You make another one of your grand eccentric entrances into a bedchamber.
+      There is an unblocked exit to the north. There is an exit to the west. Don't
+      worry, it is unblocked. There is a broccoli on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = bedchamber
+    plan: |-
+      - [x] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+      - [ ] Take the broccoli
+        - [ ] Take the broccoli
+    memory: |-
+      bedchamber: rooms = {north = ?, west = workshop}
+      workshop: rooms = {north = ?, east = bedchamber, west = office}
+      broccoli: location = {room = bedchamber, on = floor}
+    thought: The route is complete and the broccoli is here on the floor in the bedchamber,
+      so the next step is to take the broccoli to finish the task.
+    action: take broccoli
+- step_id: 11
+  env_state:
+    feedback: You pick up the broccoli from the ground. Your score has just gone up
+      by one point. *** The End *** You scored 1 out of a possible 1, in 11 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Bedchamber
+    description: You make another one of your grand eccentric entrances into a bedchamber.
+      There is an unblocked exit to the north. There is an exit to the west. Don't
+      worry, it is unblocked.
+    inventory: 'You are carrying: a broccoli.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take broccoli → inventory += broccoli; score += 1
+    plan: |-
+      - [x] Follow the route to the bedchamber
+        - [x] Open the passageway
+        - [x] Go south
+        - [x] Open the hatch
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+      - [x] Take the broccoli
+        - [x] Take the broccoli
+    memory: 'broccoli: location = inventory'
+    thought: 'The task is complete: score is 1/1, Done is true, and the game is prompting
+      for QUIT/RESTART/UNDO. The best next action is to quit and end the episode cleanly.'
+    action: quit

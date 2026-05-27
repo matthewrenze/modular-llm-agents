@@ -1,0 +1,17 @@
+--- user ---
+Task: Who's got a virtual machine and is about to play through an profound round of TextWorld? You do! Here is your task for today. First off, if it's not too much trouble, I need you to make an effort to go to the west. With that accomplished, attempt to head north. After that, open the door within the bedchamber. Then, try to travel east. Then, make an effort to go north. Following that, lift the cushion from the floor of the salon. And if you do that, you're the winner!
+Step: 1 of 20
+Environment:
+  Location: Vault
+  Description: You arrive in a vault. You need an unguarded exit? You should try going east. There is an exit to the north. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The task explicitly says to first go west, and there is an unblocked exit to the west from the vault, so I should do that now.
+Action: go west
+

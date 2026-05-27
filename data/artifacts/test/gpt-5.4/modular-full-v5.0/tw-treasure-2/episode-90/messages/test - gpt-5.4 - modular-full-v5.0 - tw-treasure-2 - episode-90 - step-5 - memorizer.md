@@ -1,0 +1,32 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First stop, take a trip west. Next, look and see that the passageway in the vault is wide open. If you have pulled open the passageway, try to take a trip west. And then, go to the south. Next, try to go east. And then, venture east. And then, open the gate. And then, venture south. Once you finish that, pick-up the latchkey from the floor of the cookhouse. Once that's all handled, you can stop!
+
+History:
+  Step 1: start → location = workshop
+  Step 2: go west → location = vault
+  Step 3: look → failure = passageway is closed
+  Step 4: open passageway → passageway = open
+
+Memories:
+  workshop: rooms = {west = vault}
+  keycard: location = {room = workshop, on = desk}
+  vault: rooms = {west = ?, south = ?, east = workshop}, doors = {west = passageway, south = gateway}
+  passageway: location = vault, direction = west, state = open
+  gateway: location = vault, direction = south, state = open
+
+Step: 5 of 20
+Environment:
+  Feedback: You find yourself in a pantry. An usual one. You see a trunk. Huh, weird. You can see a closed chest in the corner. There is an open passageway leading east. You don't like doors? Why not try going north, that entranceway is unguarded. There is an exit to the south. Don't worry, it is unguarded.
+  Location: Pantry
+  Description: You find yourself in a pantry. An usual one. You see a trunk. Huh, weird. You can see a closed chest in the corner. There is an open passageway leading east. You don't like doors? Why not try going north, that entranceway is unguarded. There is an exit to the south. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+vault: rooms = {west = pantry, south = ?, east = workshop}, doors = {west = passageway, south = gateway}
+pantry: rooms = {east = vault, north = ?, south = ?}
+

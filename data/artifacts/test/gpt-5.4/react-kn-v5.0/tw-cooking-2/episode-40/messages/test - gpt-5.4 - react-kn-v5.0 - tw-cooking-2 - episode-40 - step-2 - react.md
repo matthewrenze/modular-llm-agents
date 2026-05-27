@@ -1,0 +1,34 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 42
+Environment:
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard one. You rest your hand against a wall, but you miss the wall and fall onto a fridge. You make out a closed oven here. You hear a noise behind you and spin around, but you can't see anything other than a table. The table is massive. But oh no! there's nothing on this piece of trash. Oh, great. Here's a counter. The counter is vast. On the counter you can see a raw yellow potato, a tomato, a green hot pepper, a cookbook and a knife. You scan the room, seeing a stove! The stove is conventional. But the thing hasn't got anything on it. What, you think everything in TextWorld should have stuff on it?
+  Inventory: You are carrying: a red hot pepper, a raw purple potato, a block of cheese and a raw white tuna.
+  Capacity: 4 of 4 items
+  Score: 0 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the correct meal, I first need to learn the recipe from the cookbook in the kitchen; since my inventory is full, I can examine it directly on the counter.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 42
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: block of cheese purple potato red hot pepper white tuna Directions: slice the block of cheese fry the block of cheese chop the purple potato roast the purple potato dice the red hot pepper fry the red hot pepper chop the white tuna roast the white tuna prepare meal
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard one. You rest your hand against a wall, but you miss the wall and fall onto a fridge. You make out a closed oven here. You hear a noise behind you and spin around, but you can't see anything other than a table. The table is massive. But oh no! there's nothing on this piece of trash. Oh, great. Here's a counter. The counter is vast. On the counter you can see a raw yellow potato, a tomato, a green hot pepper, a cookbook and a knife. You scan the room, seeing a stove! The stove is conventional. But the thing hasn't got anything on it. What, you think everything in TextWorld should have stuff on it?
+  Inventory: You are carrying: a red hot pepper, a raw purple potato, a block of cheese and a raw white tuna.
+  Capacity: 4 of 4 items
+  Score: 0 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: I know the recipe now; first I need the knife to process the ingredients, so I should free one inventory slot by dropping an unneeded kitchen item candidate like the raw yellow potato is not in inventory, thus I should drop a required ingredient temporarily, preferably the block of cheese, to take the knife.
+Action: drop block of cheese
+

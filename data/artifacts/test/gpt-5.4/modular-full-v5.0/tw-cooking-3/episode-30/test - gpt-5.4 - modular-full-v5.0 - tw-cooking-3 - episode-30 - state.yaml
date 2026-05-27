@@ -1,0 +1,2152 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 36
+  max_steps: 61
+  max_items: 5
+  max_score: 17
+  max_reward: 1.0
+  success: true
+plan: "- [x] Read the cookbook\n  - [x] Examine the cookbook\n- [x] Gather the recipe\
+  \ ingredients and tool\n  - [x] Take the knife\n  - [x] Take the yellow potato\n\
+  \  - [x] Take the purple potato\n  - [x] Take the red hot pepper\n  - [x] Take the\
+  \ yellow onion from the fridge\n  - [x] Take the red onion from the fridge\n  -\
+  \ [x] Take the purple potato\n  - [x] Take the knife\n- [x] Prepare the ingredients\
+  \ as the recipe requires\n  - [x] Take the knife\n  - [x] Chop the yellow onion\
+  \ with the knife\n  - [x] Take the red hot pepper\n  - [x] Dice the red hot pepper\
+  \ with the knife\n  - [x] Slice the red onion with the knife\n  - [x] Chop the purple\
+  \ potato with the knife\n  - [x] Slice the yellow potato with the knife\n- [x] Cook\
+  \ the meal as the recipe requires\n  - [x] Cook the yellow onion with the oven\n\
+  \  - [x] Cook the red hot pepper with the stove\n  - [x] Cook the red onion with\
+  \ the oven\n  - [x] Cook the purple potato with the oven\n  - [x] Cook the yellow\
+  \ potato with the oven\n- [x] Prepare and eat the meal\n  - [x] Drop the knife\n\
+  \  - [x] Take the chopped roasted yellow onion\n  - [x] Prepare meal\n  - [x] Eat\
+  \ the meal"
+memories:
+  kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+  frosted-glass door: location = kitchen, direction = south, state = closed
+  cookbook: location = {room = kitchen, on = counter}
+  knife: location = {room = kitchen, on = floor}
+  yellow potato: location = meal, state = {sliced, roasted}
+  purple potato: location = meal, state = {chopped, roasted}
+  red hot pepper: location = meal, state = {diced, fried}
+  green hot pepper: location = {room = kitchen, on = counter}
+  recipe 1: ingredients = {yellow onion, red hot pepper, red onion, purple potato,
+    yellow potato}, steps = {1. chop the yellow onion, 2. roast the yellow onion,
+    3. dice the red hot pepper, 4. fry the red hot pepper, 5. slice the red onion,
+    6. roast the red onion, 7. chop the purple potato, 8. roast the purple potato,
+    9. slice the yellow potato, 10. roast the yellow potato, 11. prepare meal}
+  oven: location = kitchen, state = closed
+  stove: location = kitchen
+  fridge: location = kitchen, state = open
+  yellow onion: location = meal, state = {chopped, roasted}
+  red onion: location = meal, state = {sliced, roasted}
+  meal: location = eaten
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see a closed fridge in the room. You can make out a closed
+      oven, which looks conventional, right there by you. You can make out a table.
+      The table is massive. But oh no! there's nothing on this piece of junk. You
+      see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato,
+      a green hot pepper, a cookbook and a knife on the counter. There's something
+      strange about this being here, but you can't put your finger on it. You bend
+      down to tie your shoe. When you stand up, you notice a stove. Looks like someone's
+      already been here and taken everything off it, though. There is a closed frosted-glass
+      door leading south. You need an exit without a door? You should try going east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = kitchen
+    plan: |-
+      - [ ] Read the cookbook
+        - [ ] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [ ] Take the cookbook
+        - [ ] Take the knife
+        - [ ] Take the yellow potato
+        - [ ] Take the purple potato
+        - [ ] Take the red hot pepper
+        - [ ] Take the green hot pepper
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Follow the cookbook instructions
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Use the required cooking appliance
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+      frosted-glass door: location = kitchen, direction = south, state = closed
+      cookbook: location = {room = kitchen, on = counter}
+      knife: location = {room = kitchen, on = counter}
+      yellow potato: location = {room = kitchen, on = counter}, state = raw
+      purple potato: location = {room = kitchen, on = counter}, state = raw
+      red hot pepper: location = {room = kitchen, on = counter}
+      green hot pepper: location = {room = kitchen, on = counter}
+    thought: We’re already in the kitchen with the cookbook visible, and the task
+      explicitly says to check it for the recipe before preparing anything. The best
+      next step is to examine the cookbook so we know which ingredients, cuts, and
+      cooking method are required.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: yellow onion red hot pepper
+      red onion purple potato yellow potato Directions: chop the yellow onion roast
+      the yellow onion dice the red hot pepper fry the red hot pepper slice the red
+      onion roast the red onion chop the purple potato roast the purple potato slice
+      the yellow potato roast the yellow potato prepare meal'
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see a closed fridge in the room. You can make out a closed
+      oven, which looks conventional, right there by you. You can make out a table.
+      The table is massive. But oh no! there's nothing on this piece of junk. You
+      see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato,
+      a green hot pepper, a cookbook and a knife on the counter. There's something
+      strange about this being here, but you can't put your finger on it. You bend
+      down to tie your shoe. When you stand up, you notice a stove. Looks like someone's
+      already been here and taken everything off it, though. There is a closed frosted-glass
+      door leading south. You need an exit without a door? You should try going east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: examine cookbook → failure = recipe revealed
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [ ] Take the knife
+        - [ ] Take the yellow potato
+        - [ ] Take the purple potato
+        - [ ] Take the red hot pepper
+        - [ ] Find the yellow onion
+        - [ ] Find the red onion
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      recipe 1: ingredients = {yellow onion, red hot pepper, red onion, purple potato, yellow potato}, steps = {1. chop the yellow onion, 2. roast the yellow onion, 3. dice the red hot pepper, 4. fry the red hot pepper, 5. slice the red onion, 6. roast the red onion, 7. chop the purple potato, 8. roast the purple potato, 9. slice the yellow potato, 10. roast the yellow potato, 11. prepare meal}
+      oven: location = kitchen
+      stove: location = kitchen
+      fridge: location = kitchen
+      kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+    thought: 'Need find missing ingredients likely in fridge/east/south.
+
+      We know the full recipe now, and the kitchen already contains the knife plus
+      three needed ingredients, but the yellow onion and red onion are missing. The
+      most efficient next move is to inspect the likely storage location in this room
+      first by opening the fridge, since onions are often stored there and it may
+      contain both missing ingredients.'
+    action: take knife from counter
+- step_id: 3
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see a closed fridge in the room. You can make out a closed
+      oven, which looks conventional, right there by you. You can make out a table.
+      The table is massive. But oh no! there's nothing on this piece of junk. You
+      see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato,
+      a green hot pepper and a cookbook on the counter. There's something strange
+      about this being here, but you can't put your finger on it. You bend down to
+      tie your shoe. When you stand up, you notice a stove. Looks like someone's already
+      been here and taken everything off it, though. There is a closed frosted-glass
+      door leading south. You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a knife.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: take knife from counter → inventory += knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [ ] Take the yellow potato
+        - [ ] Take the purple potato
+        - [ ] Take the red hot pepper
+        - [ ] Find the yellow onion
+        - [ ] Find the red onion
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'knife: location = inventory'
+    thought: We should search for the missing onions before grabbing more items, and
+      the fridge is the most likely nearby source; opening it also reveals whether
+      we can collect ingredients here without unnecessary movement.
+    action: open fridge
+- step_id: 4
+  env_state:
+    feedback: You open the fridge, revealing a yellow onion, a red onion, a yellow
+      apple and a white onion.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      onion, a red onion, a yellow apple and a white onion. You can make out a closed
+      oven, which looks conventional, right there by you. You can make out a table.
+      The table is massive. But oh no! there's nothing on this piece of junk. You
+      see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato,
+      a green hot pepper and a cookbook on the counter. There's something strange
+      about this being here, but you can't put your finger on it. You bend down to
+      tie your shoe. When you stand up, you notice a stove. Looks like someone's already
+      been here and taken everything off it, though. There is a closed frosted-glass
+      door leading south. You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a knife.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open fridge → fridge = open
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [ ] Take the yellow potato
+        - [ ] Take the purple potato
+        - [ ] Take the red hot pepper
+        - [ ] Take the yellow onion from the fridge
+        - [ ] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      fridge: location = kitchen, state = open
+      yellow onion: location = {room = kitchen, in = fridge}
+      red onion: location = {room = kitchen, in = fridge}
+    thought: We have the knife and the fridge is open, so the next efficient step
+      is to collect the needed ingredients starting with one revealed in the fridge;
+      take the yellow onion now since it is required by the recipe and is immediately
+      accessible.
+    action: take yellow onion from fridge
+- step_id: 5
+  env_state:
+    feedback: You take the yellow onion from the fridge. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a red
+      onion, a yellow apple and a white onion. You can make out a closed oven, which
+      looks conventional, right there by you. You can make out a table. The table
+      is massive. But oh no! there's nothing on this piece of junk. You see a counter.
+      You see a raw yellow potato, a red hot pepper, a raw purple potato, a green
+      hot pepper and a cookbook on the counter. There's something strange about this
+      being here, but you can't put your finger on it. You bend down to tie your shoe.
+      When you stand up, you notice a stove. Looks like someone's already been here
+      and taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a yellow onion and a knife.'
+    items: 2
+    score: 1
+    reward: 0.058823529411764705
+    is_done: false
+  agent_state:
+    summary: take yellow onion from fridge → inventory += yellow onion; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [ ] Take the yellow potato
+        - [ ] Take the purple potato
+        - [ ] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [ ] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      yellow onion: location = inventory
+      kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+    thought: We already have the knife and one required ingredient. Inventory capacity
+      is limited, but still has space, and the visible kitchen contains several other
+      required ingredients. The most direct progress is to keep gathering recipe items
+      before processing them; the next needed fridge item is the red onion, and taking
+      it also aligns with the scoring pattern for required ingredients.
+    action: take red onion from fridge
+- step_id: 6
+  env_state:
+    feedback: You take the red onion from the fridge. Your score has just gone up
+      by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a raw yellow
+      potato, a red hot pepper, a raw purple potato, a green hot pepper and a cookbook
+      on the counter. There's something strange about this being here, but you can't
+      put your finger on it. You bend down to tie your shoe. When you stand up, you
+      notice a stove. Looks like someone's already been here and taken everything
+      off it, though. There is a closed frosted-glass door leading south. You need
+      an exit without a door? You should try going east.
+    inventory: 'You are carrying: a red onion, a yellow onion and a knife.'
+    items: 3
+    score: 2
+    reward: 0.11764705882352941
+    is_done: false
+  agent_state:
+    summary: take red onion from fridge → inventory += red onion; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [ ] Take the yellow potato
+        - [ ] Take the purple potato
+        - [ ] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      red onion: location = inventory
+      fridge: location = kitchen, state = open
+      kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+    thought: We still need three recipe ingredients from the kitchen counter, and
+      with 3 of 5 slots used we can only take two more before needing to free space;
+      since all cutting requires ingredients in inventory, the best next step is to
+      keep gathering the needed items by taking the red hot pepper now, leaving one
+      slot for a potato before we start processing or dropping nonessential items
+      later.
+    action: take yellow potato from counter
+- step_id: 7
+  env_state:
+    feedback: You take the yellow potato from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a red hot
+      pepper, a raw purple potato, a green hot pepper and a cookbook on the counter.
+      There's something strange about this being here, but you can't put your finger
+      on it. You bend down to tie your shoe. When you stand up, you notice a stove.
+      Looks like someone's already been here and taken everything off it, though.
+      There is a closed frosted-glass door leading south. You need an exit without
+      a door? You should try going east.
+    inventory: 'You are carrying: a raw yellow potato, a red onion, a yellow onion
+      and a knife.'
+    items: 4
+    score: 3
+    reward: 0.17647058823529413
+    is_done: false
+  agent_state:
+    summary: take yellow potato from counter → inventory += yellow potato; score +=
+      1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [ ] Take the purple potato
+        - [ ] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'yellow potato: location = inventory, state = raw'
+    thought: Inventory is nearly full, but we still need the remaining recipe ingredients;
+      with one slot left, the best move is to take one of them now, and the red hot
+      pepper is required and will later be diced and fried on the stove, so taking
+      it next makes the most direct progress.
+    action: take red hot pepper from counter
+- step_id: 8
+  env_state:
+    feedback: You take the red hot pepper from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a raw purple
+      potato, a green hot pepper and a cookbook on the counter. There's something
+      strange about this being here, but you can't put your finger on it. You bend
+      down to tie your shoe. When you stand up, you notice a stove. Looks like someone's
+      already been here and taken everything off it, though. There is a closed frosted-glass
+      door leading south. You need an exit without a door? You should try going east.
+    inventory: 'You are carrying: a red hot pepper, a raw yellow potato, a red onion,
+      a yellow onion and a knife.'
+    items: 5
+    score: 4
+    reward: 0.23529411764705882
+    is_done: false
+  agent_state:
+    summary: take red hot pepper from counter → inventory += red hot pepper; score
+      += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [ ] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red hot pepper: location = inventory'
+    thought: Inventory is full, so before taking the purple potato I should process
+      an ingredient already in hand; the yellow onion is required to be chopped then
+      roasted, and cutting needs the item in inventory plus the knife, both of which
+      I have, so the best next move is to chop the yellow onion now.
+    action: drop knife
+- step_id: 9
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a raw purple
+      potato, a green hot pepper and a cookbook on the counter. There's something
+      strange about this being here, but you can't put your finger on it. You bend
+      down to tie your shoe. When you stand up, you notice a stove. Looks like someone's
+      already been here and taken everything off it, though. There is a closed frosted-glass
+      door leading south. You need an exit without a door? You should try going east.
+      There is a knife on the floor.
+    inventory: 'You are carrying: a red hot pepper, a raw yellow potato, a red onion
+      and a yellow onion.'
+    items: 4
+    score: 4
+    reward: 0.23529411764705882
+    is_done: false
+  agent_state:
+    summary: drop knife → inventory -= knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [ ] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      knife: location = {room = kitchen, on = floor}
+      kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+    thought: I need the knife to process ingredients and ultimately all five ingredients
+      for the recipe; with one free slot now, the best recovery is to pick the knife
+      back up before doing any cuts, since dropping it was a mistake and cutting requires
+      it in inventory.
+    action: take purple potato from counter
+- step_id: 10
+  env_state:
+    feedback: You take the purple potato from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife on the floor.
+    inventory: 'You are carrying: a raw purple potato, a red hot pepper, a raw yellow
+      potato, a red onion and a yellow onion.'
+    items: 5
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: take purple potato from counter → inventory += purple potato; score +=
+      1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [ ] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      purple potato: location = inventory, state = raw
+      kitchen: rooms = {south = ?, east = ?}, doors = {south = frosted-glass door}
+    thought: 'We need give reasoning only single line.
+
+      Inventory is full and I still need the knife in hand for every required cut,
+      so the next best move is to free one slot by dropping a recipe ingredient that
+      won’t be needed immediately, then pick up the knife; dropping the already-collected
+      red hot pepper is a sensible temporary choice since the green hot pepper and
+      other non-recipe items can be ignored.'
+    action: drop red hot pepper
+- step_id: 11
+  env_state:
+    feedback: You drop the red hot pepper on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a red hot pepper and a knife on the floor.
+    inventory: 'You are carrying: a raw purple potato, a raw yellow potato, a red
+      onion and a yellow onion.'
+    items: 4
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: drop red hot pepper → inventory -= red hot pepper
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [ ] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red hot pepper: location = {room = kitchen, on = floor}'
+    thought: Now that there is space in inventory, the immediate priority is to take
+      the knife from the floor because every required prep action needs it and we
+      can postpone re-taking the dropped red hot pepper until after using the knife
+      on the other ingredients or when needed.
+    action: take knife
+- step_id: 12
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a red hot pepper on the floor.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a red onion and a yellow onion.'
+    items: 5
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: take knife → inventory += knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'knife: location = inventory'
+    thought: Inventory is full, but to finish the recipe we still need the red hot
+      pepper from the floor. Since all required ingredients must eventually be in
+      inventory and cut actions require holding both ingredient and knife, the best
+      next move is to free one slot by processing an ingredient we already carry.
+      Starting with the first recipe step is sensible, so we should chop the yellow
+      onion with the knife now.
+    action: drop purple potato
+- step_id: 13
+  env_state:
+    feedback: You drop the purple potato on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a raw purple potato and a red hot pepper on the floor.
+    inventory: 'You are carrying: a knife, a raw yellow potato, a red onion and a
+      yellow onion.'
+    items: 4
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: drop purple potato → inventory -= purple potato
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'purple potato: location = {room = kitchen, on = floor}, state = raw'
+    thought: We have space now and the dropped purple potato and red hot pepper are
+      on the floor, so before processing ingredients it makes sense to recover the
+      missing required ingredient while a slot is open; the best next step is to take
+      the red hot pepper from the floor, then we can temporarily drop and process
+      items as needed.
+    action: take red hot pepper
+- step_id: 14
+  env_state:
+    feedback: You pick up the red hot pepper from the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a raw purple potato on the floor.
+    inventory: 'You are carrying: a red hot pepper, a knife, a raw yellow potato,
+      a red onion and a yellow onion.'
+    items: 5
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: take red hot pepper → inventory += red hot pepper
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red hot pepper: location = inventory'
+    thought: Inventory is full and the purple potato is still required, so we should
+      free one slot by dropping a currently held ingredient that can be recovered
+      later; the best candidate is the already unprocessed red hot pepper since it’s
+      on the floor before and easy to retake, then pick up the purple potato next.
+    action: drop knife
+- step_id: 15
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife and a raw purple potato on the floor.
+    inventory: 'You are carrying: a red hot pepper, a raw yellow potato, a red onion
+      and a yellow onion.'
+    items: 4
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: drop knife → inventory -= knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [ ] Take the purple potato
+        - [ ] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'knife: location = {room = kitchen, on = floor}'
+    thought: We need the purple potato for the recipe and now have one free slot,
+      so the best next move is to take the raw purple potato from the floor before
+      doing any prep.
+    action: take purple potato
+- step_id: 16
+  env_state:
+    feedback: You pick up the purple potato from the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife on the floor.
+    inventory: 'You are carrying: a raw purple potato, a red hot pepper, a raw yellow
+      potato, a red onion and a yellow onion.'
+    items: 5
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: take purple potato → inventory += purple potato
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'purple potato: location = inventory, state = raw'
+    thought: Inventory is full and we still need the knife for all prep; the knife
+      is on the floor in the kitchen, so the best next move is to free one slot by
+      dropping a prepared-later ingredient that can be recovered easily here, then
+      take the knife—dropping the red hot pepper is sensible since it will stay in
+      the room and we can pick it back up after finishing some cuts.
+    action: drop red hot pepper
+- step_id: 17
+  env_state:
+    feedback: You drop the red hot pepper on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a red hot pepper and a knife on the floor.
+    inventory: 'You are carrying: a raw purple potato, a raw yellow potato, a red
+      onion and a yellow onion.'
+    items: 4
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: drop red hot pepper → inventory -= red hot pepper
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [ ] Take the knife
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red hot pepper: location = {room = kitchen, on = floor}'
+    thought: We freed a slot and the knife is on the floor, which is necessary for
+      all required cuts; before any prep can happen, we should pick up the knife now
+      while still in the kitchen, then start processing the ingredients in recipe
+      order.
+    action: take knife
+- step_id: 18
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a red hot pepper on the floor.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a red onion and a yellow onion.'
+    items: 5
+    score: 5
+    reward: 0.29411764705882354
+    is_done: false
+  agent_state:
+    summary: take knife → inventory += knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [ ] Chop the yellow onion with the knife
+        - [ ] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'knife: location = inventory'
+    thought: We’re at full capacity holding four required ingredients plus the knife,
+      so the next efficient step is to start prep with items already in inventory;
+      the recipe begins by chopping the yellow onion, and cutting requires the item
+      in inventory, which it is, so we should chop the yellow onion with the knife
+      now before worrying about the dropped red hot pepper.
+    action: chop yellow onion with knife
+- step_id: 19
+  env_state:
+    feedback: You chop the yellow onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a red hot pepper on the floor.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a red onion and a chopped yellow onion.'
+    items: 5
+    score: 6
+    reward: 0.35294117647058826
+    is_done: false
+  agent_state:
+    summary: chop yellow onion with knife → yellow onion = chopped; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [ ] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [ ] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'yellow onion: location = inventory, state = chopped'
+    thought: The yellow onion is already chopped and still in inventory, and the recipe’s
+      next required action is to roast it; since the oven is here in the kitchen,
+      progressing with cooking an already-prepped ingredient is best before juggling
+      inventory to recover the red hot pepper.
+    action: cook yellow onion with oven
+- step_id: 20
+  env_state:
+    feedback: You roasted the yellow onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a red hot pepper on the floor.
+    inventory: 'You are carrying: a knife, a raw purple potato, a raw yellow potato,
+      a red onion and a chopped roasted yellow onion.'
+    items: 5
+    score: 7
+    reward: 0.4117647058823529
+    is_done: false
+  agent_state:
+    summary: cook yellow onion with oven → yellow onion = roasted; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [ ] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      yellow onion: location = inventory, state = {chopped, roasted}
+      oven: location = kitchen, state = closed
+    thought: Inventory is full, and the next required ingredient step is the red hot
+      pepper, which is on the floor. The roasted yellow onion is already completed
+      and likely needed later for meal prep, so I shouldn’t drop it. The knife is
+      needed for cutting, and the raw potatoes and red onion are still required too.
+      The most expendable item right now is the already-finished yellow onion only
+      if prepared ingredients can stay outside inventory, but that risks blocking
+      meal prep; safer is to free space by processing an item already in hand. Since
+      I have the knife and red onion in inventory, the best next move is to slice
+      the red onion to make progress without changing inventory.
+    action: drop knife
+- step_id: 21
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife and a red hot pepper on the floor.
+    inventory: 'You are carrying: a raw purple potato, a raw yellow potato, a red
+      onion and a chopped roasted yellow onion.'
+    items: 4
+    score: 7
+    reward: 0.4117647058823529
+    is_done: false
+  agent_state:
+    summary: drop knife → inventory -= knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [ ] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'knife: location = {room = kitchen, on = floor}'
+    thought: We need the knife again to do the remaining cutting steps, and with one
+      free slot this is the best immediate recovery from the mistaken drop. Pick up
+      the knife from the floor before taking or processing the red hot pepper.
+    action: take red hot pepper
+- step_id: 22
+  env_state:
+    feedback: You pick up the red hot pepper from the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife on the floor.
+    inventory: 'You are carrying: a red hot pepper, a raw purple potato, a raw yellow
+      potato, a red onion and a chopped roasted yellow onion.'
+    items: 5
+    score: 7
+    reward: 0.4117647058823529
+    is_done: false
+  agent_state:
+    summary: take red hot pepper → inventory += red hot pepper
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red hot pepper: location = inventory, state = raw'
+    thought: Inventory is full and the knife is on the floor, but the immediate recipe
+      step is to dice the red hot pepper and we need the knife to continue any prep.
+      Since the chopped roasted yellow onion is already finished for the recipe, the
+      best move is to free one slot by dropping that completed ingredient, then pick
+      up the knife next.
+    action: drop chopped roasted yellow onion
+- step_id: 23
+  env_state:
+    feedback: You drop the yellow onion on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion and a knife on the floor.
+    inventory: 'You are carrying: a red hot pepper, a raw purple potato, a raw yellow
+      potato and a red onion.'
+    items: 4
+    score: 7
+    reward: 0.4117647058823529
+    is_done: false
+  agent_state:
+    summary: drop chopped roasted yellow onion → inventory -= chopped roasted yellow
+      onion
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      yellow onion: location = {room = kitchen, on = floor}, state = {chopped, roasted}
+      knife: location = {room = kitchen, on = floor}
+    thought: We freed a slot, and the knife is on the floor, which is required for
+      all remaining prep steps. The dropped roasted yellow onion is already completed
+      and can be retrieved later before preparing the meal, so the best next move
+      is to take the knife now.
+    action: take knife
+- step_id: 24
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a red hot pepper, a raw purple potato,
+      a raw yellow potato and a red onion.'
+    items: 5
+    score: 7
+    reward: 0.4117647058823529
+    is_done: false
+  agent_state:
+    summary: take knife → inventory += knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'knife: location = inventory'
+    thought: Inventory is full, but all remaining prep requires the knife and the
+      current ingredients except the already-finished yellow onion, which is safely
+      on the floor. The best next step is to process an ingredient already in inventory;
+      starting with the red hot pepper follows the recipe and needs no extra pickup,
+      so we should dice the red hot pepper with the knife.
+    action: dice red hot pepper with knife
+- step_id: 25
+  env_state:
+    feedback: You dice the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced red hot pepper, a raw purple potato,
+      a raw yellow potato and a red onion.'
+    items: 5
+    score: 8
+    reward: 0.47058823529411764
+    is_done: false
+  agent_state:
+    summary: dice red hot pepper with knife → red hot pepper = diced; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [ ] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red hot pepper: location = inventory, state = diced'
+    thought: The red hot pepper is prepped and in inventory; the next recipe step
+      is to fry it on the stove, which also frees no extra space issues and keeps
+      us following the cookbook order before slicing the remaining vegetables.
+    action: cook diced red hot pepper with stove
+- step_id: 26
+  env_state:
+    feedback: You fried the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a raw purple
+      potato, a raw yellow potato and a red onion.'
+    items: 5
+    score: 9
+    reward: 0.5294117647058824
+    is_done: false
+  agent_state:
+    summary: cook diced red hot pepper with stove → red hot pepper = fried; score
+      += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      red hot pepper: location = inventory, state = {diced, fried}
+      oven: location = kitchen, state = closed
+    thought: 'We should continue following the recipe in order: the next required
+      step after frying the red hot pepper is to slice the red onion, and we already
+      have both the knife and the red onion in inventory, so the best next move is
+      to slice the red onion with the knife.'
+    action: slice red onion with knife
+- step_id: 27
+  env_state:
+    feedback: You slice the red onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a raw purple
+      potato, a raw yellow potato and a sliced red onion.'
+    items: 5
+    score: 10
+    reward: 0.5882352941176471
+    is_done: false
+  agent_state:
+    summary: slice red onion with knife → red onion = sliced; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [ ] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Drop an item
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red onion: location = inventory, state = sliced'
+    thought: The sliced red onion is already in inventory and the recipe says to roast
+      it next, so the best next action is to cook the red onion with the oven.
+    action: cook red onion with oven
+- step_id: 28
+  env_state:
+    feedback: You roasted the red onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a raw purple
+      potato, a raw yellow potato and a sliced roasted red onion.'
+    items: 5
+    score: 11
+    reward: 0.6470588235294118
+    is_done: false
+  agent_state:
+    summary: cook red onion with oven → red onion = roasted; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Drop an item
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'red onion: location = inventory, state = {sliced, roasted}'
+    thought: Inventory is full, and the next required ingredient to process is the
+      purple potato; since the chopped roasted yellow onion is already finished but
+      needed later for meal prep, the best move is to free one slot by dropping the
+      knife now, because we won’t need it again until after taking or handling the
+      onion for final assembly.
+    action: chop purple potato with knife
+- step_id: 29
+  env_state:
+    feedback: You chop the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a chopped
+      raw purple potato, a raw yellow potato and a sliced roasted red onion.'
+    items: 5
+    score: 12
+    reward: 0.7058823529411765
+    is_done: false
+  agent_state:
+    summary: chop purple potato with knife → purple potato = chopped; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Drop an item
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'purple potato: location = inventory, state = {chopped, raw}'
+    thought: The purple potato is now correctly chopped, and the next recipe step
+      is to roast it in the oven; since it is already in inventory and the oven is
+      present here, the best next move is to cook the chopped purple potato with the
+      oven.
+    action: cook purple potato with oven
+- step_id: 30
+  env_state:
+    feedback: You roasted the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a chopped
+      roasted purple potato, a raw yellow potato and a sliced roasted red onion.'
+    items: 5
+    score: 13
+    reward: 0.7647058823529411
+    is_done: false
+  agent_state:
+    summary: cook purple potato with oven → purple potato = roasted; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [ ] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [x] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Drop the knife
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'purple potato: location = inventory, state = {chopped, roasted}'
+    thought: The remaining required prep is to slice the yellow potato, then roast
+      it, and only after that can we assemble the meal. We already have the knife
+      and the raw yellow potato in inventory, so the best next step is to slice the
+      yellow potato with the knife.
+    action: slice yellow potato with knife
+- step_id: 31
+  env_state:
+    feedback: You slice the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a chopped
+      roasted purple potato, a sliced raw yellow potato and a sliced roasted red onion.'
+    items: 5
+    score: 14
+    reward: 0.8235294117647058
+    is_done: false
+  agent_state:
+    summary: slice yellow potato with knife → yellow potato = sliced; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [ ] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Slice the yellow potato with the knife
+      - [ ] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [x] Cook the purple potato with the oven
+        - [ ] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Drop the knife
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'yellow potato: location = inventory, state = sliced'
+    thought: The next required recipe step is to roast the sliced yellow potato. It’s
+      already in inventory, and using the oven directly is the most efficient move;
+      if the oven being closed matters, the game will usually handle that or we can
+      open it next, but the best immediate action is to cook the yellow potato with
+      the oven.
+    action: cook yellow potato with oven
+- step_id: 32
+  env_state:
+    feedback: You roasted the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a chopped
+      roasted purple potato, a sliced roasted yellow potato and a sliced roasted red
+      onion.'
+    items: 5
+    score: 15
+    reward: 0.8823529411764706
+    is_done: false
+  agent_state:
+    summary: cook yellow potato with oven → yellow potato = roasted; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [x] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Slice the yellow potato with the knife
+      - [x] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [ ] Drop the knife
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'yellow potato: location = inventory, state = {sliced, roasted}'
+    thought: All recipe prep and cooking steps are complete; the only missing ingredient
+      for “prepare meal” is the chopped roasted yellow onion, which is on the floor,
+      but inventory is full, so the best next move is to free one slot by dropping
+      the knife since it’s no longer needed, then we can pick up the onion and prepare
+      the meal.
+    action: drop knife
+- step_id: 33
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife and a chopped roasted yellow onion on the floor.
+    inventory: 'You are carrying: a diced fried red hot pepper, a chopped roasted
+      purple potato, a sliced roasted yellow potato and a sliced roasted red onion.'
+    items: 4
+    score: 15
+    reward: 0.8823529411764706
+    is_done: false
+  agent_state:
+    summary: drop knife → inventory -= knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [x] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Slice the yellow potato with the knife
+      - [x] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [x] Drop the knife
+        - [ ] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'knife: location = {room = kitchen, on = floor}'
+    thought: 'The next goal is to collect the last prepared ingredient: the chopped
+      roasted yellow onion is on the floor, inventory now has space, and all recipe
+      steps are already complete, so picking up that onion is the best next move before
+      preparing and eating the meal.'
+    action: take chopped roasted yellow onion
+- step_id: 34
+  env_state:
+    feedback: You pick up the yellow onion from the ground.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife on the floor.
+    inventory: 'You are carrying: a chopped roasted yellow onion, a diced fried red
+      hot pepper, a chopped roasted purple potato, a sliced roasted yellow potato
+      and a sliced roasted red onion.'
+    items: 5
+    score: 15
+    reward: 0.8823529411764706
+    is_done: false
+  agent_state:
+    summary: take chopped roasted yellow onion → inventory += chopped roasted yellow
+      onion
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [x] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Slice the yellow potato with the knife
+      - [x] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [x] Drop the knife
+        - [x] Take the chopped roasted yellow onion
+        - [ ] Prepare meal
+        - [ ] Eat the meal
+    memory: 'yellow onion: location = inventory, state = {chopped, roasted}'
+    thought: All required ingredients are now correctly prepared and in inventory,
+      and the recipe’s final step is to combine them, so the best next move is to
+      prepare the meal now; after that, we can eat it to finish the task.
+    action: prepare meal
+- step_id: 35
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 16
+    reward: 0.9411764705882353
+    is_done: false
+  agent_state:
+    summary: prepare meal → inventory += meal; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [x] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Slice the yellow potato with the knife
+      - [x] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the yellow potato with the oven
+      - [ ] Prepare and eat the meal
+        - [x] Drop the knife
+        - [x] Take the chopped roasted yellow onion
+        - [x] Prepare meal
+        - [ ] Eat the meal
+    memory: |-
+      knife: location = {room = kitchen, on = floor}
+      yellow potato: location = meal, state = {sliced, roasted}
+      purple potato: location = meal, state = {chopped, roasted}
+      red hot pepper: location = meal, state = {diced, fried}
+      yellow onion: location = meal, state = {chopped, roasted}
+      red onion: location = meal, state = {sliced, roasted}
+      meal: location = inventory
+    thought: The meal is prepared and in inventory, and the remaining objective is
+      simply to consume it to finish the task, so the best next step is to eat the
+      meal.
+    action: eat meal
+- step_id: 36
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 17 out of a possible 17, in 36 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You have come into a kitchen. Not the kitchen you'd expect. No, this
+      is a kitchen. You see an opened fridge in the room. The fridge contains a yellow
+      apple and a white onion. You can make out a closed oven, which looks conventional,
+      right there by you. You can make out a table. The table is massive. But oh no!
+      there's nothing on this piece of junk. You see a counter. You see a green hot
+      pepper and a cookbook on the counter. There's something strange about this being
+      here, but you can't put your finger on it. You bend down to tie your shoe. When
+      you stand up, you notice a stove. Looks like someone's already been here and
+      taken everything off it, though. There is a closed frosted-glass door leading
+      south. You need an exit without a door? You should try going east. There is
+      a knife on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 17
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: eat meal → inventory -= meal; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Gather the recipe ingredients and tool
+        - [x] Take the knife
+        - [x] Take the yellow potato
+        - [x] Take the purple potato
+        - [x] Take the red hot pepper
+        - [x] Take the yellow onion from the fridge
+        - [x] Take the red onion from the fridge
+        - [x] Take the purple potato
+        - [x] Take the knife
+      - [x] Prepare the ingredients as the recipe requires
+        - [x] Take the knife
+        - [x] Chop the yellow onion with the knife
+        - [x] Take the red hot pepper
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the red onion with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Slice the yellow potato with the knife
+      - [x] Cook the meal as the recipe requires
+        - [x] Cook the yellow onion with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the red onion with the oven
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the yellow potato with the oven
+      - [x] Prepare and eat the meal
+        - [x] Drop the knife
+        - [x] Take the chopped roasted yellow onion
+        - [x] Prepare meal
+        - [x] Eat the meal
+    memory: 'meal: location = eaten'
+    thought: 'The task is complete: score is 17/17, Done is True, and the game is
+      prompting for QUIT or other post-game options, so the correct next step is to
+      quit cleanly.'
+    action: quit

@@ -1,0 +1,116 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 4
+  max_steps: 20
+  max_items: 10
+  max_score: 2
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. The fridge contains a
+      raw chicken leg and an orange bell pepper. Something scurries by right in the
+      corner of your eye. Probably nothing. You see an oven. What a letdown! The oven
+      is empty! Oh, great. Here's a table. But there isn't a thing on it. You make
+      out a counter. The counter is vast. On the counter you can make out a cookbook
+      and a knife. You make out a stove. The stove is conventional. But there isn't
+      a thing on it.
+    inventory: 'You are carrying: a sliced fried white onion, a raw white tuna and
+      a red onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the required meal, I should first read the cookbook on the counter
+      to learn the recipe and required preparation steps.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: white onion Directions:
+      slice the white onion fry the white onion prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. The fridge contains a
+      raw chicken leg and an orange bell pepper. Something scurries by right in the
+      corner of your eye. Probably nothing. You see an oven. What a letdown! The oven
+      is empty! Oh, great. Here's a table. But there isn't a thing on it. You make
+      out a counter. The counter is vast. On the counter you can make out a cookbook
+      and a knife. You make out a stove. The stove is conventional. But there isn't
+      a thing on it.
+    inventory: 'You are carrying: a sliced fried white onion, a raw white tuna and
+      a red onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires a sliced fried white onion, which I already have
+      in my inventory, so I can directly prepare the meal.
+    action: prepare meal
+- step_id: 3
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. The fridge contains a
+      raw chicken leg and an orange bell pepper. Something scurries by right in the
+      corner of your eye. Probably nothing. You see an oven. What a letdown! The oven
+      is empty! Oh, great. Here's a table. But there isn't a thing on it. You make
+      out a counter. The counter is vast. On the counter you can make out a cookbook
+      and a knife. You make out a stove. The stove is conventional. But there isn't
+      a thing on it.
+    inventory: 'You are carrying: a meal, a raw white tuna and a red onion.'
+    items: 3
+    score: 1
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared and the goal says to enjoy it, so I should eat the
+      meal now to complete the task.
+    action: eat meal
+- step_id: 4
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 2 out of a possible 2, in 4 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. You bend down to
+      tie your shoe. When you stand up, you notice a fridge. The fridge contains a
+      raw chicken leg and an orange bell pepper. Something scurries by right in the
+      corner of your eye. Probably nothing. You see an oven. What a letdown! The oven
+      is empty! Oh, great. Here's a table. But there isn't a thing on it. You make
+      out a counter. The counter is vast. On the counter you can make out a cookbook
+      and a knife. You make out a stove. The stove is conventional. But there isn't
+      a thing on it.
+    inventory: 'You are carrying: a raw white tuna and a red onion.'
+    items: 2
+    score: 2
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task and the game is asking for a final choice, so I
+      should quit.
+    action: quit

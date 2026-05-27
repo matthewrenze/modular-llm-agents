@@ -1,0 +1,33 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = shed
+  Step 2: open barn door → barn door = open
+  Step 3: go west → location = backyard
+  Step 4: go north → location = garden
+  Step 5: go south → location = backyard
+  Step 6: open screen door → screen door = open
+  Step 7: go west → location = kitchen
+  Step 8: examine cookbook → failure = recipe revealed
+
+Step: 8 of 96
+Agent:
+  Thought: We now know the full recipe and already have the carrot; the next high-value action is to take the knife in the kitchen because it is required for nearly all prep steps and should be secured before gathering and processing ingredients.
+  Action: take knife from table
+
+Step: 9 of 96
+Environment:
+  Feedback: You take the knife from the table.
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. However, the table, like an empty table, has nothing on it. You make out a counter. On the counter you can make out a yellow apple, a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is a closed frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a knife and a carrot.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+take knife from table → inventory += knife
+

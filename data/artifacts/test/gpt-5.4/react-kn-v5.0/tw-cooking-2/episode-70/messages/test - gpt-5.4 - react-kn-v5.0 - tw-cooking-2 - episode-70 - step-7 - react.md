@@ -1,0 +1,119 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 51
+Environment:
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard kind of place. You begin to take stock of what's in the room. You make out a closed fridge. You can see a closed oven. You make out a table. You see a cookbook on the table. You can make out a counter. On the counter you can see a raw yellow potato and a knife. Hmmm... what else, what else? You see a stove! The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well
+  Inventory: You are carrying: a yellow apple, an orange bell pepper, a raw purple potato, a raw white tuna and a red hot pepper.
+  Capacity: 5 of 5 items
+  Score: 0 of 12
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the required meal, I first need to read the cookbook for the recipe, and it is on the table in this kitchen.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 51
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: orange bell pepper purple potato red hot pepper white tuna yellow apple Directions: chop the orange bell pepper fry the orange bell pepper chop the purple potato roast the purple potato dice the red hot pepper fry the red hot pepper slice the white tuna fry the white tuna chop the yellow apple fry the yellow apple prepare meal
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard kind of place. You begin to take stock of what's in the room. You make out a closed fridge. You can see a closed oven. You make out a table. You see a cookbook on the table. You can make out a counter. On the counter you can see a raw yellow potato and a knife. Hmmm... what else, what else? You see a stove! The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well
+  Inventory: You are carrying: a yellow apple, an orange bell pepper, a raw purple potato, a raw white tuna and a red hot pepper.
+  Capacity: 5 of 5 items
+  Score: 0 of 12
+  Done: False
+
+
+
+--- assistant ---
+Thought: I know the recipe now and need the knife to process the ingredients, so I should take the knife from the counter.
+Action: take knife from counter
+
+--- user ---
+Step: 3 of 51
+Environment:
+  Feedback: You're carrying too many things already.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard kind of place. You begin to take stock of what's in the room. You make out a closed fridge. You can see a closed oven. You make out a table. You see a cookbook on the table. You can make out a counter. On the counter you can see a raw yellow potato and a knife. Hmmm... what else, what else? You see a stove! The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well
+  Inventory: You are carrying: a yellow apple, an orange bell pepper, a raw purple potato, a raw white tuna and a red hot pepper.
+  Capacity: 5 of 5 items
+  Score: 0 of 12
+  Done: False
+
+
+
+--- assistant ---
+Thought: My inventory is full, and the yellow potato is not part of the recipe, so I can free space by dropping one recipe ingredient temporarily since I will stay in the kitchen; I'll drop the yellow apple to pick up the knife.
+Action: drop yellow apple
+
+--- user ---
+Step: 4 of 51
+Environment:
+  Feedback: You drop the yellow apple on the ground.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard kind of place. You begin to take stock of what's in the room. You make out a closed fridge. You can see a closed oven. You make out a table. You see a cookbook on the table. You can make out a counter. On the counter you can see a raw yellow potato and a knife. Hmmm... what else, what else? You see a stove! The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well There is a yellow apple on the floor.
+  Inventory: You are carrying: an orange bell pepper, a raw purple potato, a raw white tuna and a red hot pepper.
+  Capacity: 4 of 5 items
+  Score: 0 of 12
+  Done: False
+
+
+
+--- assistant ---
+Thought: I freed one inventory slot, so now I should take the knife to process the recipe ingredients.
+Action: take knife from counter
+
+--- user ---
+Step: 5 of 51
+Environment:
+  Feedback: You take the knife from the counter.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard kind of place. You begin to take stock of what's in the room. You make out a closed fridge. You can see a closed oven. You make out a table. You see a cookbook on the table. You can make out a counter. On the counter you can see a raw yellow potato. Hmmm... what else, what else? You see a stove! The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well There is a yellow apple on the floor.
+  Inventory: You are carrying: a knife, an orange bell pepper, a raw purple potato, a raw white tuna and a red hot pepper.
+  Capacity: 5 of 5 items
+  Score: 0 of 12
+  Done: False
+
+
+
+--- assistant ---
+Thought: Next I should start preparing the ingredients per the recipe, beginning by chopping the orange bell pepper with the knife.
+Action: chop orange bell pepper with knife
+
+--- user ---
+Step: 6 of 51
+Environment:
+  Feedback: You chop the orange bell pepper. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard kind of place. You begin to take stock of what's in the room. You make out a closed fridge. You can see a closed oven. You make out a table. You see a cookbook on the table. You can make out a counter. On the counter you can see a raw yellow potato. Hmmm... what else, what else? You see a stove! The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well There is a yellow apple on the floor.
+  Inventory: You are carrying: a knife, a chopped orange bell pepper, a raw purple potato, a raw white tuna and a red hot pepper.
+  Capacity: 5 of 5 items
+  Score: 1 of 12
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe says to fry the chopped orange bell pepper next, and the stove is available for frying.
+Action: cook chopped orange bell pepper with stove
+
+--- user ---
+Step: 7 of 51
+Environment:
+  Feedback: You fried the orange bell pepper. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You find yourself in a kitchen. A standard kind of place. You begin to take stock of what's in the room. You make out a closed fridge. You can see a closed oven. You make out a table. You see a cookbook on the table. You can make out a counter. On the counter you can see a raw yellow potato. Hmmm... what else, what else? You see a stove! The stove is conventional. Looks like someone's already been here and taken everything off it, though. Hm. Oh well There is a yellow apple on the floor.
+  Inventory: You are carrying: a knife, a chopped fried orange bell pepper, a raw purple potato, a raw white tuna and a red hot pepper.
+  Capacity: 5 of 5 items
+  Score: 2 of 12
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now I should follow the recipe for the purple potato by chopping it with the knife.
+Action: chop purple potato with knife
+

@@ -1,0 +1,121 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 93
+Environment:
+  Location: Backyard
+  Description: You find yourself in a backyard. A standard one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You hear a noise behind you and spin around, but you can't see anything other than a patio chair. The patio chair is stylish. The patio chair appears to be empty. You make a mental note to not get your hopes up the next time you see a patio chair in a room. You lean against the wall, inadvertently pressing a secret button. The wall opens up to reveal a patio table. But the thing is empty. You see a BBQ. There is a closed wooden door leading north. There is a closed screen door leading south. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow onion, a raw yellow potato and a white onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need the cookbook in the kitchen to know the recipe. From the backyard, the likely path is through the wooden door north, so I should open it first.
+Action: open wooden door
+Thought: I need the cookbook in the kitchen to know the recipe. From the backyard, the likely path is through the wooden door north, so I should open it first.
+Action: open wooden door
+
+--- user ---
+Step: 2 of 93
+Environment:
+  Feedback: I only understood you as far as wanting to open wooden door.
+  Location: Backyard
+  Description: You find yourself in a backyard. A standard one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You hear a noise behind you and spin around, but you can't see anything other than a patio chair. The patio chair is stylish. The patio chair appears to be empty. You make a mental note to not get your hopes up the next time you see a patio chair in a room. You lean against the wall, inadvertently pressing a secret button. The wall opens up to reveal a patio table. But the thing is empty. You see a BBQ. There is a closed wooden door leading north. There is a closed screen door leading south. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow onion, a raw yellow potato and a white onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The parser likely wants the exact object name without an article issue, and I need to get north toward the kitchen, so I'll try the door action again.
+Action: open wooden door
+
+--- user ---
+Step: 3 of 93
+Environment:
+  Feedback: You open wooden door.
+  Location: Backyard
+  Description: You find yourself in a backyard. A standard one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You hear a noise behind you and spin around, but you can't see anything other than a patio chair. The patio chair is stylish. The patio chair appears to be empty. You make a mental note to not get your hopes up the next time you see a patio chair in a room. You lean against the wall, inadvertently pressing a secret button. The wall opens up to reveal a patio table. But the thing is empty. You see a BBQ. There is an open wooden door leading north. There is a closed screen door leading south. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow onion, a raw yellow potato and a white onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The wooden door is open, so I should go north to reach the kitchen and find the cookbook.
+Action: go north
+
+--- user ---
+Step: 4 of 93
+Environment:
+  Feedback: You're now in the shed. You see a toolbox. Is this it? Is this what you came to TextWorld to see? a toolbox? You see a workbench. But the thing is empty, unfortunately. There is an open wooden door leading south.
+  Location: Shed
+  Description: You're now in the shed. You see a toolbox. Is this it? Is this what you came to TextWorld to see? a toolbox? You see a workbench. But the thing is empty, unfortunately. There is an open wooden door leading south.
+  Inventory: You are carrying: a yellow onion, a raw yellow potato and a white onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: North led to the shed, not the kitchen. I need to explore another route from the backyard, so I'll go back south.
+Action: go south
+
+--- user ---
+Step: 5 of 93
+Environment:
+  Feedback: You find yourself in a backyard. A standard one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You hear a noise behind you and spin around, but you can't see anything other than a patio chair. The patio chair is stylish. The patio chair appears to be empty. You make a mental note to not get your hopes up the next time you see a patio chair in a room. You lean against the wall, inadvertently pressing a secret button. The wall opens up to reveal a patio table. But the thing is empty. You see a BBQ. There is an open wooden door leading north. There is a closed screen door leading south. There is an exit to the west. Don't worry, there is no door.
+  Location: Backyard
+  Description: You find yourself in a backyard. A standard one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You hear a noise behind you and spin around, but you can't see anything other than a patio chair. The patio chair is stylish. The patio chair appears to be empty. You make a mental note to not get your hopes up the next time you see a patio chair in a room. You lean against the wall, inadvertently pressing a secret button. The wall opens up to reveal a patio table. But the thing is empty. You see a BBQ. There is an open wooden door leading north. There is a closed screen door leading south. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow onion, a raw yellow potato and a white onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: Another likely route to the house is through the screen door to the south, so I should open it.
+Action: open screen door
+
+--- user ---
+Step: 6 of 93
+Environment:
+  Feedback: You open screen door.
+  Location: Backyard
+  Description: You find yourself in a backyard. A standard one. You decide to start listing off everything you see in the room, as if you were in a text adventure. You hear a noise behind you and spin around, but you can't see anything other than a patio chair. The patio chair is stylish. The patio chair appears to be empty. You make a mental note to not get your hopes up the next time you see a patio chair in a room. You lean against the wall, inadvertently pressing a secret button. The wall opens up to reveal a patio table. But the thing is empty. You see a BBQ. There is an open wooden door leading north. There is an open screen door leading south. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow onion, a raw yellow potato and a white onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The screen door is open, so I'll go south to search for the kitchen and cookbook.
+Action: go south
+
+--- user ---
+Step: 7 of 93
+Environment:
+  Feedback: You're now in the kitchen. You can see a closed fridge close by. You can make out an oven. You can see a table. You see a cookbook and a knife on the table. You see a counter. The counter is vast. But the thing is empty. You can make out a stove. The stove is conventional. But the thing hasn't got anything on it. Hm. Oh well There is an open screen door leading north. There is a closed frosted-glass door leading west. There is an exit to the east. Don't worry, there is no door.
+  Location: Kitchen
+  Description: You're now in the kitchen. You can see a closed fridge close by. You can make out an oven. You can see a table. You see a cookbook and a knife on the table. You see a counter. The counter is vast. But the thing is empty. You can make out a stove. The stove is conventional. But the thing hasn't got anything on it. Hm. Oh well There is an open screen door leading north. There is a closed frosted-glass door leading west. There is an exit to the east. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow onion, a raw yellow potato and a white onion.
+  Capacity: 3 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I'm in the kitchen and need the recipe, so I should examine the cookbook on the table.
+Action: examine cookbook
+

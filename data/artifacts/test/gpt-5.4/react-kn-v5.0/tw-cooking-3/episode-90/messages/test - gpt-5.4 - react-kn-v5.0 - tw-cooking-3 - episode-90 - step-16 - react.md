@@ -1,0 +1,274 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 96
+Environment:
+  Location: Shed
+  Description: You're now in a shed. If you haven't noticed it already, there seems to be something there by the wall, it's a toolbox. You make out a workbench. The workbench is wooden. The workbench appears to be empty. What, you think everything in TextWorld should have stuff on it? There is a closed barn door leading west.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the required meal, I need to reach the kitchen and read the cookbook for the recipe. From the shed, the obvious path is through the closed barn door to the west, so I should open it first.
+Action: open barn door
+Thought: To cook the required meal, I need to reach the kitchen and read the cookbook for the recipe. From the shed, the obvious path is through the closed barn door to the west, so I should open it first.
+Action: open barn door
+
+--- user ---
+Step: 2 of 96
+Environment:
+  Feedback: I only understood you as far as wanting to open barn door.
+  Location: Shed
+  Description: You're now in a shed. If you haven't noticed it already, there seems to be something there by the wall, it's a toolbox. You make out a workbench. The workbench is wooden. The workbench appears to be empty. What, you think everything in TextWorld should have stuff on it? There is a closed barn door leading west.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The parser likely wants the object name without the adjective. I should open the door so I can head west toward the kitchen.
+Action: open door
+
+--- user ---
+Step: 3 of 96
+Environment:
+  Feedback: You open barn door.
+  Location: Shed
+  Description: You're now in a shed. If you haven't noticed it already, there seems to be something there by the wall, it's a toolbox. You make out a workbench. The workbench is wooden. The workbench appears to be empty. What, you think everything in TextWorld should have stuff on it? There is an open barn door leading west.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The barn door is open, so I should go west to continue toward rooms that may lead to the kitchen.
+Action: go west
+
+--- user ---
+Step: 4 of 96
+Environment:
+  Feedback: You are in a backyard. A normal one. You smell a great smell, and follow it to a patio chair. The patio chair appears to be empty. You can make out a patio table. However, the patio table, like an empty patio table, has nothing on it. Silly patio table, silly, empty, good for nothing patio table. You can see a closed BBQ nearby. There is an open barn door leading east. There is a closed screen door leading west. You need an exit without a door? You should try going north.
+  Location: Backyard
+  Description: You are in a backyard. A normal one. You smell a great smell, and follow it to a patio chair. The patio chair appears to be empty. You can make out a patio table. However, the patio table, like an empty patio table, has nothing on it. Silly patio table, silly, empty, good for nothing patio table. You can see a closed BBQ nearby. There is an open barn door leading east. There is a closed screen door leading west. You need an exit without a door? You should try going north.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The kitchen is likely through the screen door to the west from the backyard, so I should open that door next.
+Action: open screen door
+
+--- user ---
+Step: 5 of 96
+Environment:
+  Feedback: You open screen door.
+  Location: Backyard
+  Description: You are in a backyard. A normal one. You smell a great smell, and follow it to a patio chair. The patio chair appears to be empty. You can make out a patio table. However, the patio table, like an empty patio table, has nothing on it. Silly patio table, silly, empty, good for nothing patio table. You can see a closed BBQ nearby. There is an open barn door leading east. There is an open screen door leading west. You need an exit without a door? You should try going north.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: With the screen door open, I should go west to enter the house and find the kitchen cookbook.
+Action: go west
+
+--- user ---
+Step: 6 of 96
+Environment:
+  Feedback: You've entered a kitchen. You can see a fridge. You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. You see a knife on the table. You make out a counter. On the counter you can make out a yellow apple, a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is a closed frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. You see a knife on the table. You make out a counter. On the counter you can make out a yellow apple, a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is a closed frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I'm in the kitchen, and the task says to check the cookbook for the recipe first, so I should examine the cookbook on the counter.
+Action: examine cookbook
+
+--- user ---
+Step: 7 of 96
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: block of cheese yellow potato purple potato carrot yellow apple Directions: slice the block of cheese fry the block of cheese slice the yellow potato roast the yellow potato chop the purple potato roast the purple potato dice the carrot grill the carrot dice the yellow apple fry the yellow apple prepare meal
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. You see a knife on the table. You make out a counter. On the counter you can make out a yellow apple, a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is a closed frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a carrot.
+  Capacity: 1 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I now know the recipe and will need the knife for slicing, chopping, and dicing, so the best next step is to take the knife from the table.
+Action: take knife from table
+
+--- user ---
+Step: 8 of 96
+Environment:
+  Feedback: You take the knife from the table.
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. However, the table, like an empty table, has nothing on it. You make out a counter. On the counter you can make out a yellow apple, a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is a closed frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a knife and a carrot.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I already have the carrot and knife, and the recipe requires a yellow apple from the counter, so I should take the yellow apple now.
+Action: take yellow apple from counter
+
+--- user ---
+Step: 9 of 96
+Environment:
+  Feedback: You take the yellow apple from the counter. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. However, the table, like an empty table, has nothing on it. You make out a counter. On the counter you can make out a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is a closed frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I still need the block of cheese and both potatoes, which are not visible here. The closed fridge is the most likely place for some ingredients, so I should open it.
+Action: open fridge
+
+--- user ---
+Step: 10 of 96
+Environment:
+  Feedback: You open the fridge.
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. The fridge is empty! What a waste of a day! You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. However, the table, like an empty table, has nothing on it. You make out a counter. On the counter you can make out a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is a closed frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The fridge is empty, so the missing ingredients must be elsewhere. The closed frosted-glass door to the north likely leads to another room with food, so I should open it.
+Action: open frosted-glass door
+
+--- user ---
+Step: 11 of 96
+Environment:
+  Feedback: You open frosted-glass door.
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. The fridge is empty! What a waste of a day! You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. However, the table, like an empty table, has nothing on it. You make out a counter. On the counter you can make out a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is an open frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: With the north door open, I should explore that room to look for the missing cheese and potatoes.
+Action: go north
+
+--- user ---
+Step: 12 of 96
+Environment:
+  Feedback: You find yourself in a pantry. A normal one. You start to take note of what's in the room. You make out a shelf. Make a note of this, you might have to put stuff on or in it later on. The shelf is wooden. But the thing is empty, unfortunately. There is an open frosted-glass door leading south.
+  Location: Pantry
+  Description: You find yourself in a pantry. A normal one. You start to take note of what's in the room. You make out a shelf. Make a note of this, you might have to put stuff on or in it later on. The shelf is wooden. But the thing is empty, unfortunately. There is an open frosted-glass door leading south.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The pantry is empty, so the missing ingredients must be elsewhere in the house. The kitchen has another exit south, so I should return there and explore that direction.
+Action: go south
+
+--- user ---
+Step: 13 of 96
+Environment:
+  Feedback: You've entered a kitchen. You can see a fridge. The fridge is empty! What a waste of a day! You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. However, the table, like an empty table, has nothing on it. You make out a counter. On the counter you can make out a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is an open frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Location: Kitchen
+  Description: You've entered a kitchen. You can see a fridge. The fridge is empty! What a waste of a day! You see a closed oven in the room. You rest your hand against a wall, but you miss the wall and fall onto a table. However, the table, like an empty table, has nothing on it. You make out a counter. On the counter you can make out a yellow bell pepper, a red apple and a cookbook. You idly wonder how they came up with the name TextWorld for this place. It's pretty fitting. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. Unfortunately, there isn't a thing on it. Oh! Why couldn't there just be stuff on it? There is an open screen door leading east. There is an open frosted-glass door leading north. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The unexplored route from the kitchen is south, which may lead to other rooms containing the missing ingredients, so I should go south.
+Action: go south
+
+--- user ---
+Step: 14 of 96
+Environment:
+  Feedback: You're now in the livingroom. You see a sofa. The sofa is comfy. But there isn't a thing on it. There is a closed front door leading south. You don't like doors? Why not try going east, that entranceway is not blocked by one. You need an exit without a door? You should try going north.
+  Location: Livingroom
+  Description: You're now in the livingroom. You see a sofa. The sofa is comfy. But there isn't a thing on it. There is a closed front door leading south. You don't like doors? Why not try going east, that entranceway is not blocked by one. You need an exit without a door? You should try going north.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The livingroom has an unexplored exit east, and I still need ingredients, so I should check that room next.
+Action: go east
+
+--- user ---
+Step: 15 of 96
+Environment:
+  Feedback: You find yourself in a bedroom. A typical kind of place. You decide to start listing off everything you see in the room, as if you were in a text adventure. You can see a bed. But oh no! there's nothing on this piece of garbage. Hm. Oh well You don't like doors? Why not try going south, that entranceway is not blocked by one. You don't like doors? Why not try going west, that entranceway is not blocked by one.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A typical kind of place. You decide to start listing off everything you see in the room, as if you were in a text adventure. You can see a bed. But oh no! there's nothing on this piece of garbage. Hm. Oh well You don't like doors? Why not try going south, that entranceway is not blocked by one. You don't like doors? Why not try going west, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The bedroom has another unexplored exit south, so I should continue searching there for the remaining ingredients.
+Action: go south
+
+--- user ---
+Step: 16 of 96
+Environment:
+  Feedback: You arrive in a corridor. A normal kind of place. You need an exit without a door? You should try going east. There is an exit to the north. Don't worry, there is no door.
+  Location: Corridor
+  Description: You arrive in a corridor. A normal kind of place. You need an exit without a door? You should try going east. There is an exit to the north. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow apple, a knife and a carrot.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The corridor has an unexplored exit east, which may reveal another room with ingredients, so I should go east.
+Action: go east
+

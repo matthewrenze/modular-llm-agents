@@ -1,0 +1,195 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, venture south. That done, move west. Then, go to the west. After that, venture north. Then, make an attempt to travel west. And then, go north. After that, go north. Then, go east. After that, try to go north. Next, venture north. With that done, venture west. Following that, make an effort to move west. Once you finish that, make an effort to move west. Then, go to the north. With that over with, take a trip north. Following that, head north. Next, attempt to venture north. And then, make an effort to head north. And then, take a trip east. With that done, try to venture east. With that accomplished, move north. And then, try to take a trip west. After that, make an effort to venture south. Then, attempt to travel east. With that done, travel east. Then, make an attempt to venture north. Then, attempt to head north. After that, travel north. Next, attempt to go north. Then, move west. After that, try to head west. After that, attempt to travel north. And then, venture west. After that, go south. Next, go to the south. And then, go south. And then, go south. Then, make an attempt to go to the east. And then, attempt to go north. With that accomplished, try to venture east. Once you accomplish that, go to the east. And then, try to go south. And then, head south. Then, attempt to go south. With that over with, attempt to venture west. Following that, venture west. Then, take a trip south. Then, head west. Following that, attempt to go to the west. Then, move west. And then, attempt to move south. With that over with, make an effort to move south. After that, try to head east. With that over with, attempt to move east. After that, travel east. That done, make an effort to go to the east. That done, try to move east. With that done, move south. Following that, make an effort to head east. After that, travel north. With that done, make an effort to take a trip west. Once you succeed at that, travel west. Then, travel south. Then, attempt to go west. With that done, make an effort to take a trip north. Then, make an attempt to go east. Then, go to the south. Then, head south. After that, travel south. After that, make an effort to take a trip east. With that over with, head south. Following that, make an effort to move south. Next, head south. After that, travel west. Okay, and then, travel north. Then, travel north. After that, head east. Then, go to the east. And then, make an attempt to go to the north. Okay, and then, pick up the coin from the floor of the misty laundry place. And if you do that, you're the winner!
+
+History:
+  Step 1: start → location = bedroom
+
+Memories:
+  bedroom: rooms = {east = ?, south = parlor, west = ?}
+  parlor: rooms = {north = ?, south = ?, east = ?, west = ?, north = ?, south = ?, west = ?, east = bedroom}
+
+Plan:
+  - [ ] Follow the route to the misty laundry place
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+  - [ ] Take the coin
+    - [ ] Take coin
+
+Step: 1 of 100
+Agent:
+  Thought: The route begins with going south from the bedroom, and that exit is available, so the best next step is to follow the prescribed path and move south.
+  Action: go south
+
+Step: 2 of 100
+Environment:
+  Feedback: You find yourself in a parlor. A typical one. There is an unblocked exit to the east. You need an unguarded exit? You should try going north. You need an unblocked exit? You should try going south. You need an unblocked exit? You should try going west.
+  Location: Parlor
+  Description: You find yourself in a parlor. A typical one. There is an unblocked exit to the east. You need an unguarded exit? You should try going north. You need an unblocked exit? You should try going south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+- [ ] Follow the route to the misty laundry place
+  - [x] Go south
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go north
+  - [ ] Go west
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go east
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go north
+  - [ ] Go west
+  - [ ] Go south
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go north
+  - [ ] Go west
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go east
+  - [ ] Go north
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go south
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go south
+  - [ ] Go east
+  - [ ] Go north
+  - [ ] Go west
+  - [ ] Go west
+  - [ ] Go south
+  - [ ] Go west
+  - [ ] Go north
+  - [ ] Go east
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go east
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go south
+  - [ ] Go west
+  - [ ] Go north
+  - [ ] Go north
+  - [ ] Go east
+  - [ ] Go east
+  - [ ] Go north
+- [ ] Take the coin
+  - [ ] Take coin
+

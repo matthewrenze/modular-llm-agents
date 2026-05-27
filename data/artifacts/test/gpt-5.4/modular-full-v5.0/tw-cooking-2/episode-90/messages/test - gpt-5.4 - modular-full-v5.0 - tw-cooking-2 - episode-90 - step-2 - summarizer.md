@@ -1,0 +1,26 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = kitchen
+
+Step: 1 of 61
+Agent:
+  Thought: We need the recipe before choosing ingredients or prep, and the cookbook is right here on the table, so the best next step is to examine the cookbook to learn exactly which items, cuts, and cooking methods are required.
+  Action: examine cookbook
+
+Step: 2 of 61
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: white tuna red hot pepper block of cheese red onion green hot pepper Directions: chop the white tuna fry the white tuna dice the red hot pepper fry the red hot pepper slice the block of cheese fry the block of cheese slice the red onion roast the red onion chop the green hot pepper roast the green hot pepper prepare meal
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical kind of place. You make out a closed fridge. You can make out an oven. As if things weren't amazing enough already, you can even see a table. On the table you can make out a cookbook. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw purple potato and a knife. You smell an interesting smell, and follow it to a stove. You wonder idly who left that here. The stove is conventional. But the thing is empty, unfortunately.
+  Inventory: You are carrying: a red onion and a white onion.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+examine cookbook → failure = recipe revealed
+

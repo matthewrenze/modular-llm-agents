@@ -1,0 +1,102 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 40
+Environment:
+  Location: Kitchen
+  Description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't TextWorld just the best? The table is massive. But the thing is empty. This always happens, here in TextWorld! You see a counter. The counter is vast. On the counter you see a raw yellow potato, a tomato, a red hot pepper, a red onion, a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like in the movies! You make out a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your TextWorld experience!
+  Inventory: You are carrying: a yellow onion, a yellow apple and a white onion.
+  Capacity: 3 of 3 items
+  Score: 0 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the meal, I first need to read the cookbook for the recipe. My inventory is full, but examining the cookbook doesn't require carrying it.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 40
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: white tuna yellow onion yellow potato Directions: chop the white tuna roast the white tuna slice the yellow onion fry the yellow onion slice the yellow potato roast the yellow potato prepare meal
+  Location: Kitchen
+  Description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't TextWorld just the best? The table is massive. But the thing is empty. This always happens, here in TextWorld! You see a counter. The counter is vast. On the counter you see a raw yellow potato, a tomato, a red hot pepper, a red onion, a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like in the movies! You make out a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your TextWorld experience!
+  Inventory: You are carrying: a yellow onion, a yellow apple and a white onion.
+  Capacity: 3 of 3 items
+  Score: 0 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: I know the recipe now. I already have the yellow onion, but I need white tuna and yellow potato, and my inventory is full, so I should free space by dropping an unneeded item first.
+Action: drop yellow apple
+
+--- user ---
+Step: 3 of 40
+Environment:
+  Feedback: You drop the yellow apple on the ground.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't TextWorld just the best? The table is massive. But the thing is empty. This always happens, here in TextWorld! You see a counter. The counter is vast. On the counter you see a raw yellow potato, a tomato, a red hot pepper, a red onion, a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like in the movies! You make out a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your TextWorld experience! There is a yellow apple on the floor.
+  Inventory: You are carrying: a yellow onion and a white onion.
+  Capacity: 2 of 3 items
+  Score: 0 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: I still need white tuna and yellow potato. The yellow potato is here in the kitchen, so I should pick it up while I have space.
+Action: take raw yellow potato from counter
+
+--- user ---
+Step: 4 of 40
+Environment:
+  Feedback: You take the yellow potato from the counter. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't TextWorld just the best? The table is massive. But the thing is empty. This always happens, here in TextWorld! You see a counter. The counter is vast. On the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like in the movies! You make out a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your TextWorld experience! There is a yellow apple on the floor.
+  Inventory: You are carrying: a raw yellow potato, a yellow onion and a white onion.
+  Capacity: 3 of 3 items
+  Score: 1 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: My inventory is full again, and the white onion is not needed for the recipe. I should drop it to make room for the white tuna.
+Action: drop white onion
+
+--- user ---
+Step: 5 of 40
+Environment:
+  Feedback: You drop the white onion on the ground.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't TextWorld just the best? The table is massive. But the thing is empty. This always happens, here in TextWorld! You see a counter. The counter is vast. On the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like in the movies! You make out a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your TextWorld experience! There is a white onion and a yellow apple on the floor.
+  Inventory: You are carrying: a raw yellow potato and a yellow onion.
+  Capacity: 2 of 3 items
+  Score: 1 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need the knife to slice and chop ingredients, and I currently have one free slot, so I should take the knife now.
+Action: take knife from counter
+
+--- user ---
+Step: 6 of 40
+Environment:
+  Feedback: You take the knife from the counter.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't TextWorld just the best? The table is massive. But the thing is empty. This always happens, here in TextWorld! You see a counter. The counter is vast. On the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook. Wow! Just like in the movies! You make out a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your TextWorld experience! There is a white onion and a yellow apple on the floor.
+  Inventory: You are carrying: a knife, a raw yellow potato and a yellow onion.
+  Capacity: 3 of 3 items
+  Score: 1 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: I still need the white tuna, which is likely in the fridge. To make room for it while keeping needed ingredients and the knife, I should temporarily drop the yellow onion and pick it back up later.
+Action: drop yellow onion
+

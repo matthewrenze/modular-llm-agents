@@ -1,0 +1,85 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 61
+Environment:
+  Location: Kitchen
+  Description: I am stoked to announce that you are now in the kitchen. You bend down to tie your shoe. When you stand up, you notice a fridge. You can make out an oven. You make out a table. You see a cookbook on the table. You can see a counter. Make a note of this, you might have to put stuff on or in it later on. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a raw purple potato, a tomato, an orange bell pepper, a raw yellow potato and a knife. You see a stove. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the required meal, I need to learn the recipe from the cookbook first since I'm already in the kitchen and it is on the table.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 61
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: green hot pepper block of cheese red hot pepper white tuna yellow apple Directions: dice the green hot pepper fry the green hot pepper chop the block of cheese fry the block of cheese dice the red hot pepper fry the red hot pepper dice the white tuna fry the white tuna slice the yellow apple fry the yellow apple prepare meal
+  Location: Kitchen
+  Description: I am stoked to announce that you are now in the kitchen. You bend down to tie your shoe. When you stand up, you notice a fridge. You can make out an oven. You make out a table. You see a cookbook on the table. You can see a counter. Make a note of this, you might have to put stuff on or in it later on. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a raw purple potato, a tomato, an orange bell pepper, a raw yellow potato and a knife. You see a stove. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: I know the recipe now and already see several needed ingredients plus the knife; I should first find the missing ingredients by checking the fridge.
+Action: open fridge
+
+--- user ---
+Step: 3 of 61
+Environment:
+  Feedback: You open the fridge, revealing a raw white tuna, a block of cheese, a red onion, a white onion, a carrot and a yellow onion.
+  Location: Kitchen
+  Description: I am stoked to announce that you are now in the kitchen. You bend down to tie your shoe. When you stand up, you notice a fridge. The fridge contains a raw white tuna, a block of cheese, a red onion, a white onion, a carrot and a yellow onion. You wonder idly who left that here. You can make out an oven. You make out a table. You see a cookbook on the table. You can see a counter. Make a note of this, you might have to put stuff on or in it later on. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a raw purple potato, a tomato, an orange bell pepper, a raw yellow potato and a knife. You see a stove. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe needs the knife and five ingredients, but inventory is limited, so I should start by taking the knife to process items efficiently.
+Action: take knife from counter
+
+--- user ---
+Step: 4 of 61
+Environment:
+  Feedback: You take the knife from the counter.
+  Location: Kitchen
+  Description: I am stoked to announce that you are now in the kitchen. You bend down to tie your shoe. When you stand up, you notice a fridge. The fridge contains a raw white tuna, a block of cheese, a red onion, a white onion, a carrot and a yellow onion. You wonder idly who left that here. You can make out an oven. You make out a table. You see a cookbook on the table. You can see a counter. Make a note of this, you might have to put stuff on or in it later on. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a raw purple potato, a tomato, an orange bell pepper and a raw yellow potato. You see a stove. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying: a knife.
+  Capacity: 1 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: Next I should take one recipe ingredient from the counter and begin prepping it; the green hot pepper is needed and must be diced then fried.
+Action: take green hot pepper from counter
+
+--- user ---
+Step: 5 of 61
+Environment:
+  Feedback: You take the green hot pepper from the counter. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: I am stoked to announce that you are now in the kitchen. You bend down to tie your shoe. When you stand up, you notice a fridge. The fridge contains a raw white tuna, a block of cheese, a red onion, a white onion, a carrot and a yellow onion. You wonder idly who left that here. You can make out an oven. You make out a table. You see a cookbook on the table. You can see a counter. Make a note of this, you might have to put stuff on or in it later on. The counter is vast. On the counter you make out a red hot pepper, a yellow apple, a raw purple potato, a tomato, an orange bell pepper and a raw yellow potato. You see a stove. However, the stove, like an empty stove, has nothing on it.
+  Inventory: You are carrying: a green hot pepper and a knife.
+  Capacity: 2 of 5 items
+  Score: 1 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: I have the green hot pepper and knife, so I should perform the required prep step on it now.
+Action: dice green hot pepper with knife
+

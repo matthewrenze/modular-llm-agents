@@ -1,0 +1,102 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First stop, attempt to go east. With that over with, move south. With that done, travel south. Once you finish that, try to venture south. After that, go west. Then, attempt to go north. Once you accomplish that, head north. And then, make an effort to head north. If you can get through with that, make an attempt to take a trip west. Then, go to the north. And then, venture north. After that, go to the north. Then, move west. With that over with, try to take a trip north. Following that, go west. Once you manage that, head north. And then, make an attempt to take a trip north. Then, venture west. With that done, attempt to venture north. That done, make an effort to travel north. Next, make an effort to venture west. Then, take a trip south. And then, attempt to venture west. Then, take a trip south. Then, head east. Then, attempt to go to the south. With that accomplished, try to go to the east. That done, make an attempt to go north. Following that, try to go east. After that, attempt to venture north. With that done, venture west. And then, venture west. Then, go south. And then, venture south. After that, head east. And then, take a trip east. Then, attempt to head east. And then, go north. Then, make an attempt to take a trip north. Then, venture east. And then, try to venture east. Okay, and then, take a trip north. With that done, try to travel north. With that done, attempt to travel west. And then, make an attempt to move south. And then, move east. Then, try to go to the east. After that, make an attempt to go north. And then, go to the north. Then, make an effort to move north. After that, venture north. That done, make an effort to take a trip north. After that, make an attempt to go west. And then, travel north. If you can finish that, take a trip east. And then, try to go north. With that accomplished, make an effort to go east. With that done, try to move north. And then, go to the west. After that, move west. Then, make an attempt to take a trip north. And then, go north. After that, make an effort to go to the west. After that, venture south. And then, make an attempt to go to the east. Next, go south. That done, make an attempt to head west. With that done, head west. Then, make an attempt to move south. Then, make an effort to move east. Once you accomplish that, go south. After that, go east. And then, try to go north. After that, venture east. Then, head east. If you can get around to doing that, take a trip south. Then, attempt to take a trip east. After that, head north. Okay, and then, head west. And then, venture north. Then, attempt to venture east. And then, go to the north. Then, travel west. Following that, make an attempt to head north. And then, make an attempt to travel west. And then, make an attempt to take a trip west. With that accomplished, attempt to go to the north. Then, try to go to the north. After that, make an attempt to take a trip east. And then, go south. Okay, and then, go to the east. After that, travel south. Then, head west. And then, try to travel south. Following that, head east. Next, take a trip north. Then, venture north. And then, make an attempt to head west. Once you do that, move north. With that over with, pick up the coin from the floor of the entertaining lounge 16. Alright, thanks!
+Step: 1 of 100
+Environment:
+  Location: Sauna
+  Description: I am honoured to announce that you are now in the sauna. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The task explicitly says to first attempt to go east, and from the sauna there is an unguarded exit east, so I should do that now.
+Action: go east
+
+--- user ---
+Step: 2 of 100
+Environment:
+  Feedback: You've entered a spare room. You don't like doors? Why not try going east, that entranceway is unblocked. There is an unguarded exit to the south. You need an unguarded exit? You should try going west.
+  Location: Spare Room
+  Description: You've entered a spare room. You don't like doors? Why not try going east, that entranceway is unblocked. There is an unguarded exit to the south. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instructed move is south, and the spare room has an unguarded exit to the south, so I should go south.
+Action: go south
+
+--- user ---
+Step: 3 of 100
+Environment:
+  Feedback: You are in a basement. A typical kind of place. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unblocked. You don't like doors? Why not try going south, that entranceway is unblocked.
+  Location: Basement
+  Description: You are in a basement. A typical kind of place. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unblocked. You don't like doors? Why not try going south, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The route says to travel south again, and from the basement there is an unblocked exit south, so I should continue south.
+Action: go south
+
+--- user ---
+Step: 4 of 100
+Environment:
+  Feedback: You are in a laundry place. A spotless kind of place. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unblocked. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Location: Spotless Laundry Place
+  Description: You are in a laundry place. A spotless kind of place. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unblocked. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instruction is to try to venture south, and the laundry place has an exit south, so I should go south.
+Action: go south
+
+--- user ---
+Step: 5 of 100
+Environment:
+  Feedback: Well I'll be, you are in the place we're calling the restroom. You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unguarded. There is an unguarded exit to the west.
+  Location: Restroom
+  Description: Well I'll be, you are in the place we're calling the restroom. You need an unblocked exit? You should try going east. There is an exit to the north. Don't worry, it is unguarded. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next required move is west, and the restroom has an unguarded exit west, so I should go west.
+Action: go west
+
+--- user ---
+Step: 6 of 100
+Environment:
+  Feedback: This might come as a shock to you, but you've just entered a balmy canteen. Let's see what's in here. There is an unblocked exit to the east. There is an exit to the north. Don't worry, it is unguarded. You don't like doors? Why not try going south, that entranceway is unguarded.
+  Location: Balmy Canteen
+  Description: This might come as a shock to you, but you've just entered a balmy canteen. Let's see what's in here. There is an unblocked exit to the east. There is an exit to the north. Don't worry, it is unguarded. You don't like doors? Why not try going south, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instruction is to go north, and the balmy canteen has an unguarded exit north, so I should continue north.
+Action: go north
+

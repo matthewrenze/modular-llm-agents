@@ -1,0 +1,102 @@
+--- user ---
+Task: Welcome to TextWorld! First of all, look and see that the antique trunk within the bedroom is opened. And then, recover the old key from the antique trunk inside the bedroom. And then, unlock the wooden door with the old key. After that, open the wooden door. And then, try to go east. Next, open the screen door. And then, venture east. Following that, make an effort to move south. Once you finish that, recover the half of a bag of chips from the floor of the garden. After you have picked up the half of a bag of chips, head north. After that, travel west. And then, rest the half of a bag of chips on the stove within the kitchen. And once you've done that, you win!
+Step: 1 of 20
+Environment:
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You can see a closed chest drawer in the corner. You see an antique trunk. Look over there! a king-size bed. You shudder, but continue examining the king-size bed. The king-size bed is normal. The king-size bed appears to be empty. Oh! Why couldn't there just be stuff on it? There is a closed wooden door leading east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to verify and ensure the antique trunk in the bedroom is open before taking the old key, so the first step is to inspect the room state with a look.
+Action: look
+
+--- user ---
+Step: 2 of 20
+Environment:
+  Feedback: You find yourself in a bedroom. A normal one. You can see a closed chest drawer in the corner. You see an antique trunk. Look over there! a king-size bed. You shudder, but continue examining the king-size bed. The king-size bed is normal. The king-size bed appears to be empty. Oh! Why couldn't there just be stuff on it? There is a closed wooden door leading east.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You can see a closed chest drawer in the corner. You see an antique trunk. Look over there! a king-size bed. You shudder, but continue examining the king-size bed. The king-size bed is normal. The king-size bed appears to be empty. Oh! Why couldn't there just be stuff on it? There is a closed wooden door leading east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The trunk is present but not stated as open, and the task requires it to be opened first, so I should open the antique trunk now.
+Action: open antique trunk
+
+--- user ---
+Step: 3 of 20
+Environment:
+  Feedback: You open the antique trunk, revealing an old key.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You can see a closed chest drawer in the corner. You see an antique trunk. The antique trunk contains an old key. Look over there! a king-size bed. You shudder, but continue examining the king-size bed. The king-size bed is normal. The king-size bed appears to be empty. Oh! Why couldn't there just be stuff on it? There is a closed wooden door leading east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The antique trunk is now open and contains the old key, so I should take the old key from the trunk.
+Action: take old key from antique trunk
+
+--- user ---
+Step: 4 of 20
+Environment:
+  Feedback: You take the old key from the antique trunk.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You can see a closed chest drawer in the corner. You see an antique trunk. Empty! What kind of nightmare TextWorld is this? Look over there! a king-size bed. You shudder, but continue examining the king-size bed. The king-size bed is normal. The king-size bed appears to be empty. Oh! Why couldn't there just be stuff on it? There is a closed wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: I have the old key, and the next required step is to unlock the wooden door with it.
+Action: unlock wooden door with old key
+
+--- user ---
+Step: 5 of 20
+Environment:
+  Feedback: You unlock wooden door.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You can see a closed chest drawer in the corner. You see an antique trunk. Empty! What kind of nightmare TextWorld is this? Look over there! a king-size bed. You shudder, but continue examining the king-size bed. The king-size bed is normal. The king-size bed appears to be empty. Oh! Why couldn't there just be stuff on it? There is a closed wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The wooden door is unlocked, so I should open it as instructed.
+Action: open wooden door
+
+--- user ---
+Step: 6 of 20
+Environment:
+  Feedback: You open wooden door.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You can see a closed chest drawer in the corner. You see an antique trunk. Empty! What kind of nightmare TextWorld is this? Look over there! a king-size bed. You shudder, but continue examining the king-size bed. The king-size bed is normal. The king-size bed appears to be empty. Oh! Why couldn't there just be stuff on it? There is an open wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The wooden door is open, and the next task step is to try going east through it.
+Action: go east
+

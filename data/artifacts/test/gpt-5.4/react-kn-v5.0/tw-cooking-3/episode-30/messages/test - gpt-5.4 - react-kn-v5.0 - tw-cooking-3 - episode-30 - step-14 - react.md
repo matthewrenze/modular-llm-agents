@@ -1,0 +1,238 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 61
+Environment:
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see a closed fridge in the room. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper, a cookbook and a knife on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the correct meal, I should first read the cookbook on the counter to learn the recipe and required preparation steps.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 61
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: yellow onion red hot pepper red onion purple potato yellow potato Directions: chop the yellow onion roast the yellow onion dice the red hot pepper fry the red hot pepper slice the red onion roast the red onion chop the purple potato roast the purple potato slice the yellow potato roast the yellow potato prepare meal
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see a closed fridge in the room. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper, a cookbook and a knife on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: I know the recipe now and need more ingredients, so I should inspect the kitchen further starting with the fridge to find the yellow onion and red onion.
+Action: open fridge
+
+--- user ---
+Step: 3 of 61
+Environment:
+  Feedback: You open the fridge, revealing a yellow onion, a red onion, a yellow apple and a white onion.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a yellow onion, a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper, a cookbook and a knife on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 5 items
+  Score: 0 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe needs five specific ingredients, and inventory space is limited, so I should start by taking one required ingredient and processing it fully; first I'll take the yellow onion from the fridge.
+Action: take yellow onion from fridge
+
+--- user ---
+Step: 4 of 61
+Environment:
+  Feedback: You take the yellow onion from the fridge. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper, a cookbook and a knife on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a yellow onion.
+  Capacity: 1 of 5 items
+  Score: 1 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: To follow the recipe for the yellow onion, I need the knife before I can chop it.
+Action: take knife from counter
+
+--- user ---
+Step: 5 of 61
+Environment:
+  Feedback: You take the knife from the counter.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a knife and a yellow onion.
+  Capacity: 2 of 5 items
+  Score: 1 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now that I have the yellow onion and knife, I should perform the first required prep step and chop the yellow onion.
+Action: chop yellow onion with knife
+
+--- user ---
+Step: 6 of 61
+Environment:
+  Feedback: You chop the yellow onion. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a knife and a chopped yellow onion.
+  Capacity: 2 of 5 items
+  Score: 2 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe next requires the chopped yellow onion to be roasted, so I should use the oven for that.
+Action: cook chopped yellow onion with oven
+
+--- user ---
+Step: 7 of 61
+Environment:
+  Feedback: You roasted the yellow onion. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a red hot pepper, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a knife and a chopped roasted yellow onion.
+  Capacity: 2 of 5 items
+  Score: 3 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: Next I should process the red hot pepper from the counter, beginning by taking it.
+Action: take red hot pepper from counter
+
+--- user ---
+Step: 8 of 61
+Environment:
+  Feedback: You take the red hot pepper from the counter. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a red hot pepper, a knife and a chopped roasted yellow onion.
+  Capacity: 3 of 5 items
+  Score: 4 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe says to dice the red hot pepper before frying it, and I have the knife already.
+Action: dice red hot pepper with knife
+
+--- user ---
+Step: 9 of 61
+Environment:
+  Feedback: You dice the red hot pepper. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a diced red hot pepper, a knife and a chopped roasted yellow onion.
+  Capacity: 3 of 5 items
+  Score: 5 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: The diced red hot pepper now needs to be fried, which should be done using the stove.
+Action: cook diced red hot pepper with stove
+
+--- user ---
+Step: 10 of 61
+Environment:
+  Feedback: You fried the red hot pepper. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a red onion, a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a diced fried red hot pepper, a knife and a chopped roasted yellow onion.
+  Capacity: 3 of 5 items
+  Score: 6 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: Next required ingredient is the red onion from the fridge, so I should take it now.
+Action: take red onion from fridge
+
+--- user ---
+Step: 11 of 61
+Environment:
+  Feedback: You take the red onion from the fridge. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a red onion, a diced fried red hot pepper, a knife and a chopped roasted yellow onion.
+  Capacity: 4 of 5 items
+  Score: 7 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe says to slice the red onion before roasting it, and I have room to keep working.
+Action: slice red onion with knife
+
+--- user ---
+Step: 12 of 61
+Environment:
+  Feedback: You slice the red onion. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a sliced red onion, a diced fried red hot pepper, a knife and a chopped roasted yellow onion.
+  Capacity: 4 of 5 items
+  Score: 8 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now I should complete the red onion's cooking step by roasting the sliced red onion in the oven.
+Action: cook sliced red onion with oven
+
+--- user ---
+Step: 13 of 61
+Environment:
+  Feedback: You roasted the red onion. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a raw purple potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a sliced roasted red onion, a diced fried red hot pepper, a knife and a chopped roasted yellow onion.
+  Capacity: 4 of 5 items
+  Score: 9 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: I still need the purple potato and yellow potato from the counter, so I should take the purple potato next and process it fully.
+Action: take purple potato from counter
+
+--- user ---
+Step: 14 of 61
+Environment:
+  Feedback: You take the purple potato from the counter. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You have come into a kitchen. Not the kitchen you'd expect. No, this is a kitchen. You see an opened fridge in the room. The fridge contains a yellow apple and a white onion. You can make out a closed oven, which looks conventional, right there by you. You can make out a table. The table is massive. But oh no! there's nothing on this piece of junk. You see a counter. You see a raw yellow potato, a green hot pepper and a cookbook on the counter. There's something strange about this being here, but you can't put your finger on it. You bend down to tie your shoe. When you stand up, you notice a stove. Looks like someone's already been here and taken everything off it, though. There is a closed frosted-glass door leading south. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a raw purple potato, a sliced roasted red onion, a diced fried red hot pepper, a knife and a chopped roasted yellow onion.
+  Capacity: 5 of 5 items
+  Score: 10 of 17
+  Done: False
+
+
+
+--- assistant ---
+Thought: Inventory is full, but I can still continue preparing the purple potato by chopping it with the knife.
+Action: chop purple potato with knife
+

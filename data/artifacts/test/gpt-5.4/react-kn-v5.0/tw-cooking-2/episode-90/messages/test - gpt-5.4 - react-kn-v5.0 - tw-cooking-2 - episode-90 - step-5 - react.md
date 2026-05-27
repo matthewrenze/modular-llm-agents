@@ -1,0 +1,85 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 61
+Environment:
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical kind of place. You make out a closed fridge. You can make out an oven. As if things weren't amazing enough already, you can even see a table. On the table you can make out a cookbook. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw purple potato and a knife. You smell an interesting smell, and follow it to a stove. You wonder idly who left that here. The stove is conventional. But the thing is empty, unfortunately.
+  Inventory: You are carrying: a red onion and a white onion.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the correct meal, I should first read the cookbook on the table to learn the recipe and required preparation steps.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 61
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: white tuna red hot pepper block of cheese red onion green hot pepper Directions: chop the white tuna fry the white tuna dice the red hot pepper fry the red hot pepper slice the block of cheese fry the block of cheese slice the red onion roast the red onion chop the green hot pepper roast the green hot pepper prepare meal
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical kind of place. You make out a closed fridge. You can make out an oven. As if things weren't amazing enough already, you can even see a table. On the table you can make out a cookbook. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw purple potato and a knife. You smell an interesting smell, and follow it to a stove. You wonder idly who left that here. The stove is conventional. But the thing is empty, unfortunately.
+  Inventory: You are carrying: a red onion and a white onion.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe needs white tuna and a block of cheese, which are likely in the fridge, so I should open the fridge first.
+Action: open fridge
+
+--- user ---
+Step: 3 of 61
+Environment:
+  Feedback: You open the fridge, revealing a block of cheese, a raw white tuna and a yellow onion.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical kind of place. You make out an opened fridge. The fridge contains a block of cheese, a raw white tuna and a yellow onion. Huh, weird. You can make out an oven. As if things weren't amazing enough already, you can even see a table. On the table you can make out a cookbook. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw purple potato and a knife. You smell an interesting smell, and follow it to a stove. You wonder idly who left that here. The stove is conventional. But the thing is empty, unfortunately.
+  Inventory: You are carrying: a red onion and a white onion.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need the white tuna for the recipe, and I have room, so I should take the raw white tuna from the fridge.
+Action: take raw white tuna from fridge
+
+--- user ---
+Step: 4 of 61
+Environment:
+  Feedback: You take the white tuna from the fridge. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical kind of place. You make out an opened fridge. The fridge contains a block of cheese and a yellow onion. Huh, weird. You can make out an oven. As if things weren't amazing enough already, you can even see a table. On the table you can make out a cookbook. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw purple potato and a knife. You smell an interesting smell, and follow it to a stove. You wonder idly who left that here. The stove is conventional. But the thing is empty, unfortunately.
+  Inventory: You are carrying: a raw white tuna, a red onion and a white onion.
+  Capacity: 3 of 5 items
+  Score: 1 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I also need the block of cheese for the recipe, so I should take it from the fridge while I still have space.
+Action: take block of cheese from fridge
+
+--- user ---
+Step: 5 of 61
+Environment:
+  Feedback: You take the block of cheese from the fridge. Your score has just gone up by one point.
+  Location: Kitchen
+  Description: You arrive in a kitchen. A typical kind of place. You make out an opened fridge. The fridge contains a yellow onion. Huh, weird. You can make out an oven. As if things weren't amazing enough already, you can even see a table. On the table you can make out a cookbook. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You rest your hand against a wall, but you miss the wall and fall onto a counter. The counter is vast. On the counter you make out a red hot pepper, a green hot pepper, a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw purple potato and a knife. You smell an interesting smell, and follow it to a stove. You wonder idly who left that here. The stove is conventional. But the thing is empty, unfortunately.
+  Inventory: You are carrying: a block of cheese, a raw white tuna, a red onion and a white onion.
+  Capacity: 4 of 5 items
+  Score: 2 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe also needs the red hot pepper, and I have one inventory slot left, so I should take it now.
+Action: take red hot pepper from counter
+

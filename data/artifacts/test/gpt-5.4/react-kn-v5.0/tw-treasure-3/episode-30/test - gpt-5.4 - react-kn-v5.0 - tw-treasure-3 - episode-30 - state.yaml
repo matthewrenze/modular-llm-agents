@@ -1,0 +1,193 @@
+task_state:
+  task: It's time to explore the amazing world of TextWorld! First stop, make an attempt
+    to head north. And then, travel north. After that, head east. Then, travel east.
+    Following that, attempt to travel south. If you can finish that, try to move west.
+    Then, pick up the peanut from the floor of the laundromat. Got that? Good!
+  step_id: 8
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Shower
+    description: You've entered a shower. You make out a trunk. There is an unguarded
+      exit to the east. There is an exit to the north. Don't worry, it is unguarded.
+      You don't like doors? Why not try going south, that entranceway is unguarded.
+      You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task explicitly begins by making an attempt to head north from the
+      shower, so I should do that first.
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: This might come as a shock to you, but you've just moved into a workshop.
+      You decide to start listing off everything you see in the room, as if you were
+      in a text adventure. There is an unguarded exit to the east. You don't like
+      doors? Why not try going north, that entranceway is unblocked. You don't like
+      doors? Why not try going south, that entranceway is unguarded. There is an unguarded
+      exit to the west.
+    location: Workshop
+    description: This might come as a shock to you, but you've just moved into a workshop.
+      You decide to start listing off everything you see in the room, as if you were
+      in a text adventure. There is an unguarded exit to the east. You don't like
+      doors? Why not try going north, that entranceway is unblocked. You don't like
+      doors? Why not try going south, that entranceway is unguarded. There is an unguarded
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next instructed move is to travel north from the workshop.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You have come into a washroom. Not the washroom you'd expect. No, this
+      is a washroom. The room is well lit. You need an unblocked exit? You should
+      try going east. There is an unguarded exit to the south.
+    location: Washroom
+    description: You have come into a washroom. Not the washroom you'd expect. No,
+      this is a washroom. The room is well lit. You need an unblocked exit? You should
+      try going east. There is an unguarded exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The sequence now says to head east from the washroom.
+    action: go east
+- step_id: 4
+  env_state:
+    feedback: You are in a bedchamber. A standard kind of place. I guess you better
+      just go and list everything you see here. There is an unguarded exit to the
+      east. There is an exit to the south. Don't worry, it is unguarded. There is
+      an exit to the west. Don't worry, it is unguarded.
+    location: Bedchamber
+    description: You are in a bedchamber. A standard kind of place. I guess you better
+      just go and list everything you see here. There is an unguarded exit to the
+      east. There is an exit to the south. Don't worry, it is unguarded. There is
+      an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next required move is to travel east from the bedchamber.
+    action: go east
+- step_id: 5
+  env_state:
+    feedback: You've just walked into a cubicle. Let's see what's in here. Oh, great.
+      Here's a bureau. You idly wonder how they came up with the name TextWorld for
+      this place. It's pretty fitting. The bureau is empty, what a horrible day! There
+      is an open door leading north. There is an unguarded exit to the south. You
+      need an unblocked exit? You should try going west.
+    location: Cubicle
+    description: You've just walked into a cubicle. Let's see what's in here. Oh,
+      great. Here's a bureau. You idly wonder how they came up with the name TextWorld
+      for this place. It's pretty fitting. The bureau is empty, what a horrible day!
+      There is an open door leading north. There is an unguarded exit to the south.
+      You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The instructed sequence now says to attempt travelling south from the
+      cubicle.
+    action: go south
+- step_id: 6
+  env_state:
+    feedback: Of every bedroom you could have walked into, you had to saunter into
+      a normal one. You see a locker. You need an unguarded exit? You should try going
+      north. You need an unblocked exit? You should try going west.
+    location: Bedroom
+    description: Of every bedroom you could have walked into, you had to saunter into
+      a normal one. You see a locker. You need an unguarded exit? You should try going
+      north. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next I should try to move west from the bedroom as instructed.
+    action: go west
+- step_id: 7
+  env_state:
+    feedback: You've just walked into a laundromat. There is an unguarded exit to
+      the east. There is an exit to the north. Don't worry, it is unguarded. There
+      is an unguarded exit to the south. You need an unblocked exit? You should try
+      going west. There is a peanut on the floor.
+    location: Laundromat
+    description: You've just walked into a laundromat. There is an unguarded exit
+      to the east. There is an exit to the north. Don't worry, it is unguarded. There
+      is an unguarded exit to the south. You need an unblocked exit? You should try
+      going west. There is a peanut on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have reached the laundromat and the final task is to pick up the peanut
+      from the floor.
+    action: take peanut
+- step_id: 8
+  env_state:
+    feedback: You pick up the peanut from the ground. Your score has just gone up
+      by one point. *** The End *** You scored 1 out of a possible 1, in 8 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Laundromat
+    description: You've just walked into a laundromat. There is an unguarded exit
+      to the east. There is an exit to the north. Don't worry, it is unguarded. There
+      is an unguarded exit to the south. You need an unblocked exit? You should try
+      going west.
+    inventory: 'You are carrying: a peanut.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete and the game is asking for the next meta action,
+      so I should quit.
+    action: quit

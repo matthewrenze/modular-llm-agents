@@ -1,0 +1,43 @@
+--- user ---
+Task: I hope you're ready to go into rooms and interact with objects, because you've just entered TextWorld! Here is how to play! First off, head north. Then, go west. Following that, go south. Okay, and then, try to go to the west. After that, try to take a trip north. With that over with, try to move north. After that, go east. After that, go east. And then, try to go north. After that, head east. If you can succeed at that, take a trip south. And then, take a trip west. And then, make an attempt to go south. After that, attempt to travel south. With that accomplished, venture south. Once you get around to doing that, travel east. That done, travel east. If you can succeed at that, attempt to go to the east. And then, make an attempt to head north. And then, try to move north. Following that, attempt to venture east. Next, make an effort to take a trip south. Then, take a trip south. Okay, and then, try to head south. And then, travel east. And then, move north. With that accomplished, attempt to take a trip north. Okay, and then, take a trip west. After that, go to the north. After that, try to venture east. Then, make an effort to go south. After that, go east. If you can manage that, go north. And then, make an attempt to head north. And then, try to travel east. Okay, and then, attempt to go to the east. Next, take a trip south. If you can do that, go west. Once you get around to doing that, go to the west. With that over with, try to take a trip west. And then, make an effort to move west. And then, take a trip north. With that accomplished, make an attempt to venture west. After that, travel north. Once you finish that, head north. With that done, venture north. With that done, head west. Following that, make an effort to go to the south. After that, make an attempt to go west. Then, pick-up the coin from the floor of the silent workshop. That's it!
+
+History:
+  Step 1: start → location = absurdly hot cookhouse
+  Step 2: go north → location = basement
+  Step 3: go west → location = chamber
+  Step 4: go south → location = steam room
+  Step 5: go west → location = restroom
+  Step 6: go north → location = serious workshop
+  Step 7: go north → location = serious cubicle
+  Step 8: go east → location = clean bathroom
+  Step 9: go east → location = pleasant bedroom
+  Step 10: go north → location = cellar
+  Step 11: go east → location = laundry place
+  Step 12: go south → location = garage
+  Step 13: go west → location = attic
+  Step 14: go south → location = dish-pit
+  Step 15: go south → location = vault
+  Step 16: go south → location = pantry
+  Step 17: go east → location = cookery
+  Step 18: go east → location = scullery
+
+Step: 18 of 75
+Agent:
+  Thought: We are following the fixed route exactly; at step 18 in the scullery, the next scripted move is the third consecutive east after pantry→cookery→scullery, and the room description confirms an east exit is available, so continue east.
+  Action: go east
+
+Step: 19 of 75
+Environment:
+  Feedback: Okay, so you're in a canteen, cool, but is it ordinary? You better believe it is. You don't like doors? Why not try going east, that entranceway is unblocked. There is an unblocked exit to the north. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Canteen
+  Description: Okay, so you're in a canteen, cool, but is it ordinary? You better believe it is. You don't like doors? Why not try going east, that entranceway is unblocked. There is an unblocked exit to the north. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go east → location = canteen
+

@@ -1,0 +1,85 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, ensure that the chest drawer in the bedroom is open. Then, take the old key from the chest drawer in the bedroom. Once you have picked up the old key, unlock the wooden door in the bedroom. After that, doublecheck that the wooden door within the bedroom is open. Then, make an attempt to travel east. With that over with, open the screen door. And then, head east. With that accomplished, move south. With that over with, lift the bell pepper from the floor of the garden. Then, attempt to travel north. Then, move west. And then, rest the bell pepper on the stove. And once you've done that, you win!
+Step: 1 of 20
+Environment:
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You make out a chest drawer. You can make out an antique trunk. You see a king-size bed. The king-size bed is normal. Looks like someone's already been here and taken everything off it, though. There is a closed wooden door leading east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to start by opening the chest drawer in the bedroom so I can take the old key from it.
+Action: open chest drawer
+
+--- user ---
+Step: 2 of 20
+Environment:
+  Feedback: You open the chest drawer, revealing an old key. Your score has just gone up by one point.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You make out a chest drawer. The chest drawer contains an old key. You can make out an antique trunk. You see a king-size bed. The king-size bed is normal. Looks like someone's already been here and taken everything off it, though. There is a closed wooden door leading east.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 1 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: The chest drawer is open and the old key is inside, so I should take the old key next.
+Action: take old key from chest drawer
+
+--- user ---
+Step: 3 of 20
+Environment:
+  Feedback: You take the old key from the chest drawer. Your score has just gone up by one point.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You make out a chest drawer. What a letdown! The chest drawer is empty! You can make out an antique trunk. You see a king-size bed. The king-size bed is normal. Looks like someone's already been here and taken everything off it, though. There is a closed wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 2 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now that I have the old key, I should unlock the closed wooden door in the bedroom.
+Action: unlock wooden door with old key
+
+--- user ---
+Step: 4 of 20
+Environment:
+  Feedback: You unlock wooden door. Your score has just gone up by one point.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You make out a chest drawer. What a letdown! The chest drawer is empty! You can make out an antique trunk. You see a king-size bed. The king-size bed is normal. Looks like someone's already been here and taken everything off it, though. There is a closed wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 3 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: The wooden door is unlocked but still closed, so I need to open it next.
+Action: open wooden door
+
+--- user ---
+Step: 5 of 20
+Environment:
+  Feedback: You open wooden door. Your score has just gone up by one point.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal one. You make out a chest drawer. What a letdown! The chest drawer is empty! You can make out an antique trunk. You see a king-size bed. The king-size bed is normal. Looks like someone's already been here and taken everything off it, though. There is an open wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 4 of 10
+  Done: False
+
+
+
+--- assistant ---
+Thought: The wooden door is now open, so I should travel east as instructed.
+Action: go east
+

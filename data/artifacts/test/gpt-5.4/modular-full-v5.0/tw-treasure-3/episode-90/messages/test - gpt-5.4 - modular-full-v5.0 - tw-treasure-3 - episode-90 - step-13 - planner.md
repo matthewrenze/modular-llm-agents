@@ -1,0 +1,93 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First thing I need you to do is to lift the type M key from the floor of the spare room. Then, doublecheck that the type M locker within the spare room is unlocked. And then, ensure that the type M locker within the spare room is open. Then, retrieve the keycard from the type M locker within the spare room. And then, make an attempt to go east. Then, make it so that the portal is unlocked. After that, open the portal. After that, make an effort to go to the north. Then, attempt to move west. After that, try to travel north. And then, head east. Then, make an effort to take a trip north. Next, retrieve the formless passkey from the floor of the salon. And then, travel west. After that, head south. And then, check that the formless box is unlocked with the formless passkey. And then, ensure that the formless box within the canteen is open. After pulling open the formless box, take the key from the formless box. That's it!
+
+History:
+  Step 1: start → location = spare room
+  Step 2: take type M key → inventory += type M key
+  Step 3: unlock type M locker with type M key → type M locker = unlocked
+  Step 4: open type M locker → type M locker = open
+  Step 5: take keycard from type M locker → inventory += keycard
+  Step 6: go east → location = garage
+  Step 7: unlock portal with keycard → portal = unlocked
+  Step 8: open portal → portal = open
+  Step 9: go north → location = restroom
+  Step 10: go west → location = lounge
+  Step 11: go north → location = canteen
+  Step 12: go east → location = cookhouse
+
+Memories:
+  spare room: rooms = {east = garage}
+  type M locker: location = spare room, state = open
+  type M key: location = inventory
+  keycard: location = inventory
+  garage: rooms = {west = spare room, north = restroom}, doors = {north = portal}
+  portal: location = garage, direction = north, state = open
+  restroom: rooms = {south = garage, north = ?, west = lounge}
+  lounge: rooms = {east = canteen, north = ?, south = ?, west = restroom}
+  canteen: rooms = {east = ?, north = cookhouse, south = ?, west = lounge}
+  formless box: location = canteen, state = {closed, locked}
+  cookhouse: rooms = {north = salon, south = canteen, west = ?}
+  salon: rooms = {south = cookhouse, west = ?}
+  formless passkey: location = {room = salon, on = floor}
+
+Plan:
+  - [ ] Collect items and access the portal route
+    - [x] Take the type M key
+    - [x] Unlock the type M locker with the type M key
+    - [x] Open the type M locker
+    - [x] Take the keycard from the type M locker
+    - [x] Go east
+    - [x] Unlock the portal with the keycard
+    - [x] Open the portal
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go east
+    - [ ] Go north
+  - [ ] Retrieve the final key from the canteen
+    - [ ] Take the formless passkey
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Unlock the formless box with the formless passkey
+    - [ ] Open the formless box
+    - [ ] Take the key from the formless box
+
+Step: 12 of 27
+Agent:
+  Thought: From the cookhouse, the planned route says the next required move is to go north, which should advance us toward the salon where the formless passkey is expected.
+  Action: go north
+
+Step: 13 of 27
+Environment:
+  Feedback: You make another one of your grand eccentric entrances into a salon. You start to take note of what's in the room. There is an unblocked exit to the south. You don't like doors? Why not try going west, that entranceway is unguarded. There is a formless passkey on the floor.
+  Location: Salon
+  Description: You make another one of your grand eccentric entrances into a salon. You start to take note of what's in the room. There is an unblocked exit to the south. You don't like doors? Why not try going west, that entranceway is unguarded. There is a formless passkey on the floor.
+  Inventory: You are carrying: a keycard and a type M key.
+  Capacity: 2 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+- [x] Collect items and access the portal route
+  - [x] Take the type M key
+  - [x] Unlock the type M locker with the type M key
+  - [x] Open the type M locker
+  - [x] Take the keycard from the type M locker
+  - [x] Go east
+  - [x] Unlock the portal with the keycard
+  - [x] Open the portal
+  - [x] Go north
+  - [x] Go west
+  - [x] Go north
+  - [x] Go east
+  - [x] Go north
+- [ ] Retrieve the final key from the canteen
+  - [ ] Take the formless passkey
+  - [ ] Go west
+  - [ ] Go south
+  - [ ] Unlock the formless box with the formless passkey
+  - [ ] Open the formless box
+  - [ ] Take the key from the formless box
+

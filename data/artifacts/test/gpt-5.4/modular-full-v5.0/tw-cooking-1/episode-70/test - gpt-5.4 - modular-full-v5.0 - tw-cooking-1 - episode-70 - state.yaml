@@ -1,0 +1,316 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 7
+  max_steps: 20
+  max_items: 10
+  max_score: 4
+  max_reward: 1.0
+  success: true
+plan: "- [x] Read the recipe\n  - [x] Examine the cookbook\n- [x] Gather the required\
+  \ ingredients and tools\n  - [x] Open the fridge\n  - [x] Take the chicken wing\
+  \ from the fridge\n  - [x] Take the required tool from the kitchen\n- [x] Prepare\
+  \ and cook the meal\n  - [x] Cook the chicken wing with the stove\n  - [x] Prepare\
+  \ meal\n- [x] Eat the meal\n  - [x] Eat the meal"
+memories:
+  kitchen: rooms = {}
+  fridge: location = {room = kitchen}, state = open
+  oven: location = {room = kitchen}
+  table: location = {room = kitchen}
+  cookbook: location = {room = kitchen, on = table}
+  counter: location = {room = kitchen}
+  stove: location = {room = kitchen}
+  recipe 1: ingredients = {chicken wing}, steps = {1. fry the chicken wing, 2. prepare
+    meal}
+  chicken wing: location = {room = kitchen, in = fridge}, state = raw
+  meal: location = eaten
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: I am sorry to announce that you are now in the kitchen. The room
+      is well lit. You make out a closed fridge, which looks conventional, nearby.
+      You hear a noise behind you and spin around, but you can't see anything other
+      than an oven. You scan the room for a table, and you find a table. Make a note
+      of this, you might have to put stuff on or in it later on. On the table you
+      can make out a cookbook. You make out a counter. But the thing hasn't got anything
+      on it. Hm. Oh well What's that over there? It looks like it's a stove. The stove
+      is conventional. Looks like someone's already been here and taken everything
+      off it, though. Hm. Oh well
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = kitchen
+    plan: |-
+      - [ ] Read the recipe
+        - [ ] Examine the cookbook
+      - [ ] Gather the required ingredients and tools
+        - [ ] Open the fridge
+        - [ ] Take the required ingredient from the fridge
+        - [ ] Take the required tool from the kitchen
+      - [ ] Prepare and cook the meal
+        - [ ] Prepare the required ingredient
+        - [ ] Cook the prepared ingredient with the required tool
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: |-
+      kitchen: rooms = {}
+      fridge: location = {room = kitchen}, state = closed
+      oven: location = {room = kitchen}
+      table: location = {room = kitchen}
+      cookbook: location = {room = kitchen, on = table}
+      counter: location = {room = kitchen}
+      stove: location = {room = kitchen}
+    thought: To know exactly what meal to make, I should read the recipe first by
+      examining the cookbook on the table.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: chicken wing Directions:
+      fry the chicken wing prepare meal'
+    location: Kitchen
+    description: I am sorry to announce that you are now in the kitchen. The room
+      is well lit. You make out a closed fridge, which looks conventional, nearby.
+      You hear a noise behind you and spin around, but you can't see anything other
+      than an oven. You scan the room for a table, and you find a table. Make a note
+      of this, you might have to put stuff on or in it later on. On the table you
+      can make out a cookbook. You make out a counter. But the thing hasn't got anything
+      on it. Hm. Oh well What's that over there? It looks like it's a stove. The stove
+      is conventional. Looks like someone's already been here and taken everything
+      off it, though. Hm. Oh well
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: 'examine cookbook → failure = recipe revealed: chicken wing must be fried
+      then meal prepared'
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [ ] Gather the required ingredients and tools
+        - [ ] Open the fridge
+        - [ ] Take the chicken wing from the fridge
+        - [ ] Take the required tool from the kitchen
+      - [ ] Prepare and cook the meal
+        - [ ] Cook the chicken wing with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: 'recipe 1: ingredients = {chicken wing}, steps = {1. fry the chicken wing,
+      2. prepare meal}'
+    thought: The recipe requires only a chicken wing, likely in the closed fridge,
+      and frying should use the stove; the best next step is to open the fridge so
+      we can retrieve the chicken wing and continue toward cooking and preparing the
+      meal.
+    action: open fridge
+- step_id: 3
+  env_state:
+    feedback: You open the fridge, revealing a raw chicken wing and a raw chicken
+      leg.
+    location: Kitchen
+    description: I am sorry to announce that you are now in the kitchen. The room
+      is well lit. You make out an opened fridge, which looks conventional, nearby.
+      The fridge contains a raw chicken wing and a raw chicken leg. You shudder, but
+      continue examining the room. You hear a noise behind you and spin around, but
+      you can't see anything other than an oven. You scan the room for a table, and
+      you find a table. Make a note of this, you might have to put stuff on or in
+      it later on. On the table you can make out a cookbook. You make out a counter.
+      But the thing hasn't got anything on it. Hm. Oh well What's that over there?
+      It looks like it's a stove. The stove is conventional. Looks like someone's
+      already been here and taken everything off it, though. Hm. Oh well
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open fridge → fridge = open
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [ ] Gather the required ingredients and tools
+        - [x] Open the fridge
+        - [ ] Take the chicken wing from the fridge
+        - [ ] Take the required tool from the kitchen
+      - [ ] Prepare and cook the meal
+        - [ ] Cook the chicken wing with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: |-
+      fridge: location = {room = kitchen}, state = open
+      chicken wing: location = {room = kitchen, in = fridge}, state = raw
+    thought: The chicken wing is now accessible in the open fridge, and it's the only
+      required ingredient; take it from the fridge next so we can fry it on the stove,
+      then prepare and eat the meal.
+    action: take raw chicken wing from fridge
+- step_id: 4
+  env_state:
+    feedback: You take the chicken wing from the fridge. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: I am sorry to announce that you are now in the kitchen. The room
+      is well lit. You make out an opened fridge, which looks conventional, nearby.
+      The fridge contains a raw chicken leg. You shudder, but continue examining the
+      room. You hear a noise behind you and spin around, but you can't see anything
+      other than an oven. You scan the room for a table, and you find a table. Make
+      a note of this, you might have to put stuff on or in it later on. On the table
+      you can make out a cookbook. You make out a counter. But the thing hasn't got
+      anything on it. Hm. Oh well What's that over there? It looks like it's a stove.
+      The stove is conventional. Looks like someone's already been here and taken
+      everything off it, though. Hm. Oh well
+    inventory: 'You are carrying: a raw chicken wing.'
+    items: 1
+    score: 1
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: take raw chicken wing from fridge → inventory += raw chicken wing; score
+      += 1
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [ ] Gather the required ingredients and tools
+        - [x] Open the fridge
+        - [x] Take the chicken wing from the fridge
+        - [ ] Take the required tool from the kitchen
+      - [ ] Prepare and cook the meal
+        - [ ] Cook the chicken wing with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: 'chicken wing: location = inventory, state = raw'
+    thought: To complete the recipe, the next required step is frying the raw chicken
+      wing. We already have the ingredient, and the stove is present in the kitchen,
+      so the best next move is to cook the chicken wing with the stove before preparing
+      and eating the meal.
+    action: cook chicken wing with stove
+- step_id: 5
+  env_state:
+    feedback: You fried the chicken wing. Your score has just gone up by one point.
+    location: Kitchen
+    description: I am sorry to announce that you are now in the kitchen. The room
+      is well lit. You make out an opened fridge, which looks conventional, nearby.
+      The fridge contains a raw chicken leg. You shudder, but continue examining the
+      room. You hear a noise behind you and spin around, but you can't see anything
+      other than an oven. You scan the room for a table, and you find a table. Make
+      a note of this, you might have to put stuff on or in it later on. On the table
+      you can make out a cookbook. You make out a counter. But the thing hasn't got
+      anything on it. Hm. Oh well What's that over there? It looks like it's a stove.
+      The stove is conventional. Looks like someone's already been here and taken
+      everything off it, though. Hm. Oh well
+    inventory: 'You are carrying: a fried chicken wing.'
+    items: 1
+    score: 2
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: cook chicken wing with stove → chicken wing = fried; score += 1
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [x] Gather the required ingredients and tools
+        - [x] Open the fridge
+        - [x] Take the chicken wing from the fridge
+        - [x] Take the required tool from the kitchen
+      - [ ] Prepare and cook the meal
+        - [x] Cook the chicken wing with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: 'chicken wing: location = inventory, state = fried'
+    thought: The chicken wing is already fried and in my inventory, and the recipe
+      says the next step is to prepare the meal, so I should do that now before eating
+      it.
+    action: prepare meal
+- step_id: 6
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: I am sorry to announce that you are now in the kitchen. The room
+      is well lit. You make out an opened fridge, which looks conventional, nearby.
+      The fridge contains a raw chicken leg. You shudder, but continue examining the
+      room. You hear a noise behind you and spin around, but you can't see anything
+      other than an oven. You scan the room for a table, and you find a table. Make
+      a note of this, you might have to put stuff on or in it later on. On the table
+      you can make out a cookbook. You make out a counter. But the thing hasn't got
+      anything on it. Hm. Oh well What's that over there? It looks like it's a stove.
+      The stove is conventional. Looks like someone's already been here and taken
+      everything off it, though. Hm. Oh well
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 3
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: prepare meal → inventory += meal; score += 1
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [x] Gather the required ingredients and tools
+        - [x] Open the fridge
+        - [x] Take the chicken wing from the fridge
+        - [x] Take the required tool from the kitchen
+      - [x] Prepare and cook the meal
+        - [x] Cook the chicken wing with the stove
+        - [x] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: |-
+      chicken wing: location = inventory, state = in meal
+      meal: location = inventory
+    thought: The meal is prepared and already in my inventory; the only remaining
+      goal step is to eat it, which should complete the task and raise the final score.
+    action: eat meal
+- step_id: 7
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 4 out of a possible 4, in 7 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: I am sorry to announce that you are now in the kitchen. The room
+      is well lit. You make out an opened fridge, which looks conventional, nearby.
+      The fridge contains a raw chicken leg. You shudder, but continue examining the
+      room. You hear a noise behind you and spin around, but you can't see anything
+      other than an oven. You scan the room for a table, and you find a table. Make
+      a note of this, you might have to put stuff on or in it later on. On the table
+      you can make out a cookbook. You make out a counter. But the thing hasn't got
+      anything on it. Hm. Oh well What's that over there? It looks like it's a stove.
+      The stove is conventional. Looks like someone's already been here and taken
+      everything off it, though. Hm. Oh well
+    inventory: You are carrying nothing.
+    items: 0
+    score: 4
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: eat meal → inventory -= meal; score += 1
+    plan: |-
+      - [x] Read the recipe
+        - [x] Examine the cookbook
+      - [x] Gather the required ingredients and tools
+        - [x] Open the fridge
+        - [x] Take the chicken wing from the fridge
+        - [x] Take the required tool from the kitchen
+      - [x] Prepare and cook the meal
+        - [x] Cook the chicken wing with the stove
+        - [x] Prepare meal
+      - [x] Eat the meal
+        - [x] Eat the meal
+    memory: |-
+      chicken wing: location = {room = kitchen, in = fridge}, state = raw
+      meal: location = eaten
+    thought: 'The task is complete: score is 4/4, Done is true, and the game is prompting
+      for QUIT/RESTART/UNDO, so the best next action is to quit to end the episode
+      cleanly.'
+    action: quit

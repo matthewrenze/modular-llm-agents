@@ -1,0 +1,51 @@
+--- user ---
+Task: I hope you're ready to go into rooms and interact with objects, because you've just entered TextWorld! Here is how to play! First off, head north. Then, go west. Following that, go south. Okay, and then, try to go to the west. After that, try to take a trip north. With that over with, try to move north. After that, go east. After that, go east. And then, try to go north. After that, head east. If you can succeed at that, take a trip south. And then, take a trip west. And then, make an attempt to go south. After that, attempt to travel south. With that accomplished, venture south. Once you get around to doing that, travel east. That done, travel east. If you can succeed at that, attempt to go to the east. And then, make an attempt to head north. And then, try to move north. Following that, attempt to venture east. Next, make an effort to take a trip south. Then, take a trip south. Okay, and then, try to head south. And then, travel east. And then, move north. With that accomplished, attempt to take a trip north. Okay, and then, take a trip west. After that, go to the north. After that, try to venture east. Then, make an effort to go south. After that, go east. If you can manage that, go north. And then, make an attempt to head north. And then, try to travel east. Okay, and then, attempt to go to the east. Next, take a trip south. If you can do that, go west. Once you get around to doing that, go to the west. With that over with, try to take a trip west. And then, make an effort to move west. And then, take a trip north. With that accomplished, make an attempt to venture west. After that, travel north. Once you finish that, head north. With that done, venture north. With that done, head west. Following that, make an effort to go to the south. After that, make an attempt to go west. Then, pick-up the coin from the floor of the forgotten closet. That's it!
+
+History:
+  Step 1: start → location = sweaty scullery
+  Step 2: go north → location = basement
+  Step 3: go west → location = chamber
+  Step 4: go south → location = sauna
+  Step 5: go west → location = kitchenette
+  Step 6: go north → location = playroom
+  Step 7: go north → location = washroom
+  Step 8: go east → location = forgotten basement
+  Step 9: go east → location = cramped spare room
+  Step 10: go north → location = cellar
+  Step 11: go east → location = laundry place
+  Step 12: go south → location = garage
+  Step 13: go west → location = attic
+  Step 14: go south → location = launderette
+  Step 15: go south → location = laundromat
+  Step 16: go south → location = dish-pit
+  Step 17: go north → location = laundromat
+  Step 18: go south → location = dish-pit
+  Step 19: go east → location = cookhouse
+  Step 20: go east → location = bedroom
+  Step 21: go east → location = vault
+  Step 22: go north → location = gloomy attic
+  Step 23: go north → location = cookery
+  Step 24: go east → location = workshop
+  Step 25: go south → location = bathroom
+  Step 26: go south → location = bar
+
+Step: 26 of 75
+Agent:
+  Thought: We are still following the exact scripted route; at step 24 the instruction was to go south, step 25 executed that to reach the bathroom, and the next listed move is another go south. The bathroom connected north to the bar and south to the workshop, and now from the bar the description confirms a south exit, so continuing south is the correct recovery onto the route.
+  Action: go south
+
+Step: 27 of 75
+Environment:
+  Feedback: I am stoked to announce that you are now in the scullery. You start to take note of what's in the room. There is an exit to the east. Don't worry, it is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked.
+  Location: Scullery
+  Description: I am stoked to announce that you are now in the scullery. You start to take note of what's in the room. There is an exit to the east. Don't worry, it is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go south → location = scullery
+

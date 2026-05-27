@@ -1,0 +1,558 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 21
+  max_steps: 40
+  max_items: 3
+  max_score: 10
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a raw yellow potato, a tomato, a red hot pepper, a red onion,
+      a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like
+      in the movies! You make out a stove. But the thing is empty. Hopefully, this
+      discovery doesn't ruin your TextWorld experience!
+    inventory: 'You are carrying: a yellow onion, a yellow apple and a white onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the meal, I first need to read the cookbook for the recipe. My
+      inventory is full, but examining the cookbook doesn't require carrying it.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: white tuna yellow onion
+      yellow potato Directions: chop the white tuna roast the white tuna slice the
+      yellow onion fry the yellow onion slice the yellow potato roast the yellow potato
+      prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a raw yellow potato, a tomato, a red hot pepper, a red onion,
+      a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like
+      in the movies! You make out a stove. But the thing is empty. Hopefully, this
+      discovery doesn't ruin your TextWorld experience!
+    inventory: 'You are carrying: a yellow onion, a yellow apple and a white onion.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I know the recipe now. I already have the yellow onion, but I need white
+      tuna and yellow potato, and my inventory is full, so I should free space by
+      dropping an unneeded item first.
+    action: drop yellow apple
+- step_id: 3
+  env_state:
+    feedback: You drop the yellow apple on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a raw yellow potato, a tomato, a red hot pepper, a red onion,
+      a green hot pepper, a raw purple potato, a cookbook and a knife. Wow! Just like
+      in the movies! You make out a stove. But the thing is empty. Hopefully, this
+      discovery doesn't ruin your TextWorld experience! There is a yellow apple on
+      the floor.
+    inventory: 'You are carrying: a yellow onion and a white onion.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need white tuna and yellow potato. The yellow potato is here
+      in the kitchen, so I should pick it up while I have space.
+    action: take raw yellow potato from counter
+- step_id: 4
+  env_state:
+    feedback: You take the yellow potato from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper,
+      a raw purple potato, a cookbook and a knife. Wow! Just like in the movies! You
+      make out a stove. But the thing is empty. Hopefully, this discovery doesn't
+      ruin your TextWorld experience! There is a yellow apple on the floor.
+    inventory: 'You are carrying: a raw yellow potato, a yellow onion and a white
+      onion.'
+    items: 3
+    score: 1
+    reward: 0.1
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: My inventory is full again, and the white onion is not needed for the
+      recipe. I should drop it to make room for the white tuna.
+    action: drop white onion
+- step_id: 5
+  env_state:
+    feedback: You drop the white onion on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper,
+      a raw purple potato, a cookbook and a knife. Wow! Just like in the movies! You
+      make out a stove. But the thing is empty. Hopefully, this discovery doesn't
+      ruin your TextWorld experience! There is a white onion and a yellow apple on
+      the floor.
+    inventory: 'You are carrying: a raw yellow potato and a yellow onion.'
+    items: 2
+    score: 1
+    reward: 0.1
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife to slice and chop ingredients, and I currently have
+      one free slot, so I should take the knife now.
+    action: take knife from counter
+- step_id: 6
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper,
+      a raw purple potato and a cookbook. Wow! Just like in the movies! You make out
+      a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your
+      TextWorld experience! There is a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a raw yellow potato and a yellow onion.'
+    items: 3
+    score: 1
+    reward: 0.1
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the white tuna, which is likely in the fridge. To make room
+      for it while keeping needed ingredients and the knife, I should temporarily
+      drop the yellow onion and pick it back up later.
+    action: drop yellow onion
+- step_id: 7
+  env_state:
+    feedback: You drop the yellow onion on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper,
+      a raw purple potato and a cookbook. Wow! Just like in the movies! You make out
+      a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your
+      TextWorld experience! There is a yellow onion, a white onion and a yellow apple
+      on the floor.
+    inventory: 'You are carrying: a knife and a raw yellow potato.'
+    items: 2
+    score: 1
+    reward: 0.1
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I have room for one more item, so I should open the fridge to look
+      for the white tuna.
+    action: open fridge
+- step_id: 8
+  env_state:
+    feedback: You open the fridge, revealing a raw white tuna, a carrot and an orange
+      bell pepper.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a raw white tuna, a carrot and
+      an orange bell pepper. You can see an oven. You make out a table. Wow, isn't
+      TextWorld just the best? The table is massive. But the thing is empty. This
+      always happens, here in TextWorld! You see a counter. The counter is vast. On
+      the counter you see a tomato, a red hot pepper, a red onion, a green hot pepper,
+      a raw purple potato and a cookbook. Wow! Just like in the movies! You make out
+      a stove. But the thing is empty. Hopefully, this discovery doesn't ruin your
+      TextWorld experience! There is a yellow onion, a white onion and a yellow apple
+      on the floor.
+    inventory: 'You are carrying: a knife and a raw yellow potato.'
+    items: 2
+    score: 1
+    reward: 0.1
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The needed white tuna is in the fridge and I have space for it, so I
+      should take it now.
+    action: take raw white tuna from fridge
+- step_id: 9
+  env_state:
+    feedback: You take the white tuna from the fridge. Your score has just gone up
+      by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      yellow onion, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a raw white tuna, a knife and a raw yellow potato.'
+    items: 3
+    score: 2
+    reward: 0.2
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the yellow onion again for the recipe, but my inventory is full.
+      Since I can process the tuna now with the knife, I should chop it first.
+    action: chop white tuna with knife
+- step_id: 10
+  env_state:
+    feedback: You chop the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      yellow onion, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a chopped raw white tuna, a knife and a raw yellow
+      potato.'
+    items: 3
+    score: 3
+    reward: 0.3
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe next requires roasting the white tuna, and I can use the oven
+      while still carrying it.
+    action: cook white tuna with oven
+- step_id: 11
+  env_state:
+    feedback: You roasted the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      yellow onion, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a chopped roasted white tuna, a knife and a raw
+      yellow potato.'
+    items: 3
+    score: 4
+    reward: 0.4
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now need to process the yellow onion, so I should free one inventory
+      slot by dropping the cooked tuna temporarily and then pick up the onion.
+    action: drop white tuna
+- step_id: 12
+  env_state:
+    feedback: You drop the white tuna on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      chopped roasted white tuna, a yellow onion, a white onion and a yellow apple
+      on the floor.
+    inventory: 'You are carrying: a knife and a raw yellow potato.'
+    items: 2
+    score: 4
+    reward: 0.4
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With space available, I should pick up the yellow onion so I can slice
+      and fry it per the recipe.
+    action: take yellow onion
+- step_id: 13
+  env_state:
+    feedback: You pick up the yellow onion from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      chopped roasted white tuna, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a yellow onion, a knife and a raw yellow potato.'
+    items: 3
+    score: 4
+    reward: 0.4
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe says to slice the yellow onion before frying it, and I have
+      both the onion and knife.
+    action: slice yellow onion with knife
+- step_id: 14
+  env_state:
+    feedback: You slice the yellow onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      chopped roasted white tuna, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a sliced yellow onion, a knife and a raw yellow
+      potato.'
+    items: 3
+    score: 5
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next I must fry the sliced yellow onion, and the stove is available for
+      cooking.
+    action: cook yellow onion with stove
+- step_id: 15
+  env_state:
+    feedback: You fried the yellow onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      chopped roasted white tuna, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a sliced fried yellow onion, a knife and a raw yellow
+      potato.'
+    items: 3
+    score: 6
+    reward: 0.6
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The remaining preparation step is to slice the yellow potato, and I still
+      have the knife and potato.
+    action: slice yellow potato with knife
+- step_id: 16
+  env_state:
+    feedback: You slice the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      chopped roasted white tuna, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a sliced fried yellow onion, a knife and a sliced
+      raw yellow potato.'
+    items: 3
+    score: 7
+    reward: 0.7
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next I need to roast the sliced yellow potato, and the oven is right
+      here.
+    action: cook yellow potato with oven
+- step_id: 17
+  env_state:
+    feedback: You roasted the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      chopped roasted white tuna, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a sliced fried yellow onion, a knife and a sliced
+      roasted yellow potato.'
+    items: 3
+    score: 8
+    reward: 0.8
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: All ingredients are prepared, but I need the tuna in my inventory to
+      prepare the meal. The knife is no longer needed, so I should drop it.
+    action: drop knife
+- step_id: 18
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      knife, a chopped roasted white tuna, a white onion and a yellow apple on the
+      floor.
+    inventory: 'You are carrying: a sliced fried yellow onion and a sliced roasted
+      yellow potato.'
+    items: 2
+    score: 8
+    reward: 0.8
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I have room to collect the final prepared ingredient needed for the
+      meal, the chopped roasted white tuna.
+    action: take chopped roasted white tuna
+- step_id: 19
+  env_state:
+    feedback: You pick up the white tuna from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      knife, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a chopped roasted white tuna, a sliced fried yellow
+      onion and a sliced roasted yellow potato.'
+    items: 3
+    score: 8
+    reward: 0.8
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have all three correctly prepared ingredients in my inventory, so I
+      can now combine them into the meal.
+    action: prepare meal
+- step_id: 20
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      knife, a white onion and a yellow apple on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 9
+    reward: 0.9
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared, and the goal says to enjoy it once done, so I should
+      eat the meal.
+    action: eat meal
+- step_id: 21
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 10 out of a possible 10, in 21 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. A standard one. Look out! It's a- oh, never
+      mind, it's just a fridge. The fridge contains a carrot and an orange bell pepper.
+      You can see an oven. You make out a table. Wow, isn't TextWorld just the best?
+      The table is massive. But the thing is empty. This always happens, here in TextWorld!
+      You see a counter. The counter is vast. On the counter you see a tomato, a red
+      hot pepper, a red onion, a green hot pepper, a raw purple potato and a cookbook.
+      Wow! Just like in the movies! You make out a stove. But the thing is empty.
+      Hopefully, this discovery doesn't ruin your TextWorld experience! There is a
+      knife, a white onion and a yellow apple on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 10
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task and achieved the maximum score, so I should quit
+      the game.
+    action: quit

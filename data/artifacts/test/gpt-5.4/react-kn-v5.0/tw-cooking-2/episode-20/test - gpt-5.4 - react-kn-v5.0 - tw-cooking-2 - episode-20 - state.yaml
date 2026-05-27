@@ -1,0 +1,466 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 18
+  max_steps: 33
+  max_items: 3
+  max_score: 8
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper,
+      a raw purple potato and a knife. You see a stove. The stove is conventional.
+      But there isn't a thing on it.
+    inventory: 'You are carrying: a white onion, a yellow apple and a raw yellow potato.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the meal, I should first learn the recipe from the cookbook in
+      the kitchen, and since it is on the table I can examine it directly without
+      moving.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: white onion yellow apple
+      yellow potato Directions: slice the white onion fry the white onion chop the
+      yellow apple roast the yellow apple slice the yellow potato roast the yellow
+      potato prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper,
+      a raw purple potato and a knife. You see a stove. The stove is conventional.
+      But there isn't a thing on it.
+    inventory: 'You are carrying: a white onion, a yellow apple and a raw yellow potato.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe needs the white onion sliced and fried first; I already carry
+      the onion, and the knife is on the counter, so I should free up space by dropping
+      an ingredient I won't process immediately, starting with the yellow apple.
+    action: drop yellow apple
+- step_id: 3
+  env_state:
+    feedback: You drop the yellow apple on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper,
+      a raw purple potato and a knife. You see a stove. The stove is conventional.
+      But there isn't a thing on it. There is a yellow apple on the floor.
+    inventory: 'You are carrying: a white onion and a raw yellow potato.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have room to pick up the knife, which I need to slice and chop
+      the ingredients according to the recipe.
+    action: take knife from counter
+- step_id: 4
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a white onion and a raw yellow potato.'
+    items: 3
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the knife in hand and the onion already in my inventory, I should
+      slice the white onion as required by the recipe.
+    action: slice white onion with knife
+- step_id: 5
+  env_state:
+    feedback: You slice the white onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a sliced white onion and a raw yellow potato.'
+    items: 3
+    score: 1
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next recipe step is to fry the sliced white onion, and the stove
+      is the appropriate tool for frying.
+    action: cook sliced white onion with stove
+- step_id: 6
+  env_state:
+    feedback: You fried the white onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a sliced fried white onion and a raw yellow
+      potato.'
+    items: 3
+    score: 2
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the yellow apple next, but inventory is full; the cooked onion
+      is finished for now, so I should drop it to make room.
+    action: drop sliced fried white onion
+- step_id: 7
+  env_state:
+    feedback: You drop the white onion on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a sliced fried white onion and a yellow apple
+      on the floor.
+    inventory: 'You are carrying: a knife and a raw yellow potato.'
+    items: 2
+    score: 2
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With space available, I should pick up the yellow apple so I can complete
+      its chop and roast steps.
+    action: take yellow apple
+- step_id: 8
+  env_state:
+    feedback: You pick up the yellow apple from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a sliced fried white onion on the floor.
+    inventory: 'You are carrying: a yellow apple, a knife and a raw yellow potato.'
+    items: 3
+    score: 2
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe says to chop the yellow apple before roasting it, and I already
+      have the knife and apple in inventory.
+    action: chop yellow apple with knife
+- step_id: 9
+  env_state:
+    feedback: You chop the yellow apple. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a sliced fried white onion on the floor.
+    inventory: 'You are carrying: a chopped yellow apple, a knife and a raw yellow
+      potato.'
+    items: 3
+    score: 3
+    reward: 0.375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next required step for the apple is roasting, which should be done
+      with the oven.
+    action: cook chopped yellow apple with oven
+- step_id: 10
+  env_state:
+    feedback: You roasted the yellow apple. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a sliced fried white onion on the floor.
+    inventory: 'You are carrying: a chopped roasted yellow apple, a knife and a raw
+      yellow potato.'
+    items: 3
+    score: 4
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need to process the yellow potato, and the roasted apple is finished
+      for now, so I should drop the apple to free a slot while keeping the knife and
+      potato.
+    action: drop chopped roasted yellow apple
+- step_id: 11
+  env_state:
+    feedback: You drop the yellow apple on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a chopped roasted yellow apple and a sliced fried
+      white onion on the floor.
+    inventory: 'You are carrying: a knife and a raw yellow potato.'
+    items: 2
+    score: 4
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires the yellow potato to be sliced before roasting, and
+      I already have both the potato and knife.
+    action: slice raw yellow potato with knife
+- step_id: 12
+  env_state:
+    feedback: You slice the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a chopped roasted yellow apple and a sliced fried
+      white onion on the floor.
+    inventory: 'You are carrying: a knife and a sliced raw yellow potato.'
+    items: 2
+    score: 5
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next recipe step is to roast the sliced yellow potato using the oven.
+    action: cook sliced raw yellow potato with oven
+- step_id: 13
+  env_state:
+    feedback: You roasted the yellow potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a chopped roasted yellow apple and a sliced fried
+      white onion on the floor.
+    inventory: 'You are carrying: a knife and a sliced roasted yellow potato.'
+    items: 2
+    score: 6
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: All ingredients are now prepared, so I need to gather the finished onion
+      and apple back into my inventory before preparing the meal; with one free slot,
+      I should pick up one of them first, starting with the onion.
+    action: take sliced fried white onion
+- step_id: 14
+  env_state:
+    feedback: You pick up the white onion from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a chopped roasted yellow apple on the floor.
+    inventory: 'You are carrying: a sliced fried white onion, a knife and a sliced
+      roasted yellow potato.'
+    items: 3
+    score: 6
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the prepared apple for meal assembly, so I should free a
+      slot by dropping the knife, which is no longer needed.
+    action: drop knife
+- step_id: 15
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a knife and a chopped roasted yellow apple on
+      the floor.
+    inventory: 'You are carrying: a sliced fried white onion and a sliced roasted
+      yellow potato.'
+    items: 2
+    score: 6
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now there is room to pick up the final prepared ingredient, the chopped
+      roasted yellow apple.
+    action: take chopped roasted yellow apple
+- step_id: 16
+  env_state:
+    feedback: You pick up the yellow apple from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a knife on the floor.
+    inventory: 'You are carrying: a chopped roasted yellow apple, a sliced fried white
+      onion and a sliced roasted yellow potato.'
+    items: 3
+    score: 6
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have all three prepared ingredients required by the recipe in my inventory,
+      so I should now prepare the meal.
+    action: prepare meal
+- step_id: 17
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a knife on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 7
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared and the task says to enjoy it, so I should eat the
+      meal now.
+    action: eat meal
+- step_id: 18
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 8 out of a possible 8, in 18 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. A typical one. I guess you better just go
+      and list everything you see here. You can see a fridge. Classic TextWorld. You
+      see an oven. You bend down to tie your shoe. When you stand up, you notice a
+      table! The table is massive. On the table you make out a cookbook. Classic TextWorld.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      The counter is vast. On the counter you can see a tomato, a green hot pepper
+      and a raw purple potato. You see a stove. The stove is conventional. But there
+      isn't a thing on it. There is a knife on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 8
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete with full score, so the correct final action is
+      to quit.
+    action: quit

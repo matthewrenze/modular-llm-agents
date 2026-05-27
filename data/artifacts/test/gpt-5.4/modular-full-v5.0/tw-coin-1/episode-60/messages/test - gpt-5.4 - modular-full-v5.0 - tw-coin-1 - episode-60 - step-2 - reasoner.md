@@ -1,0 +1,99 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First thing I need you to do is to go to the north. Then, take a trip west. After that, venture south. Once you finish that, go east. With that done, make an effort to move north. And then, head west. Then, head north. And then, go to the west. Then, venture south. Then, travel south. And then, head south. And then, go south. Next, head west. With that done, try to venture west. After that, venture north. And then, travel north. And then, venture north. With that accomplished, attempt to go east. With that done, travel north. If you can get around to doing that, go to the east. And then, head north. After that, try to venture north. After that, make an attempt to move east. Then, make an attempt to head north. After that, go to the west. After that, make an effort to go to the west. With that over with, make an attempt to head south. Then, make an effort to travel south. With that over with, go to the west. After that, take a trip south. Then, make an attempt to go to the south. Then, make an effort to head west. Then, travel west. Then, move south. Next, move west. That done, make an attempt to move west. With that done, take a trip west. After that, make an effort to go south. And then, venture east. Okay, and then, make an attempt to go to the north. And then, make an attempt to venture north. With that done, make an effort to go north. If you can get through with that, make an attempt to go north. Then, make an effort to move west. That done, venture south. Following that, venture east. That done, take a trip east. And then, make an attempt to go south. With that done, try to head east. After that, take a trip north. Next, go to the north. Okay, and then, make an effort to go to the west. After that, go west. Then, make an effort to take a trip west. Then, attempt to take a trip north. After that, make an attempt to head east. And then, travel south. Then, move west. With that accomplished, try to move west. And then, retrieve the coin from the floor of the silent office. And if you do that, you're the winner!
+
+History: N/A
+
+Step: 1 of 90
+Environment:
+  Location: Still Workshop
+  Description: You arrive in a still kind of place. That is to say, you're in a workshop. There is an exit to the north. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: The task is a fixed navigation sequence ending in taking the coin, and at step 1 the first required move is north; the workshop description confirms north is available, so the best next action is to go north.
+  Action: go north
+
+Step: 2 of 90
+Environment:
+  Feedback: You find yourself in a vault. A normal one. You begin to take stock of what's in the room. There is an exit to the south. Don't worry, it is unblocked. You need an unblocked exit? You should try going west.
+  Location: Vault
+  Description: You find yourself in a vault. A normal one. You begin to take stock of what's in the room. There is an exit to the south. Don't worry, it is unblocked. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  still workshop: rooms = {north = vault}
+  vault: rooms = {south = still workshop, west = ?}
+
+Plan:
+  - [ ] Follow the route to the silent office
+    - [x] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+  - [ ] Take the coin
+    - [ ] Take the coin
+
+
+
+--- assistant ---
+The route is predetermined and after the initial north move, the next required step is west; the vault description confirms west is available, so continue by going west.
+

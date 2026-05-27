@@ -1,0 +1,32 @@
+--- user ---
+Task: Welcome to another exciting session of TextWorld! Here is your task for today. First of all, make it so that the chest drawer is open. After that, recover the old key from the chest drawer. After that, unlock the wooden door. And then, doublecheck that the wooden door is ajar. And then, attempt to venture east. After that, ensure that the screen door within the kitchen is open. Then, try to venture east. That done, go south. With that accomplished, recover the tomato plant from the floor of the garden. And then, make an attempt to move north. And then, go west. Then, put the tomato plant on the stove in the kitchen. Once that's all handled, you can stop!
+
+History:
+  Step 1: start → location = bedroom
+  Step 2: open chest drawer → chest drawer = open
+  Step 3: take old key from chest drawer → inventory += old key
+  Step 4: unlock wooden door with old key → wooden door = unlocked
+  Step 5: open wooden door → wooden door = open
+  Step 6: go east → location = kitchen
+  Step 7: open screen door → screen door = open
+
+Step: 7 of 20
+Agent:
+  Thought: The screen door is already open and going east is the next required step to continue toward the garden and the tomato plant.
+  Action: go east
+
+Step: 8 of 20
+Environment:
+  Feedback: Well how about that, you are in a place we're calling a backyard. You can make out a set of chairs. However, the set of chairs, like an empty set of chairs, has nothing on it. Silly set of chairs, silly, empty, good for nothing set of chairs. You scan the room for a bbq, and you find a bbq. The bbq is ordinary. The bbq appears to be empty. Hm. Oh well You scan the room for a patio table, and you find a patio table. The patio table is usual. But oh no! there's nothing on this piece of garbage. It would have been so cool if there was stuff on the patio table. There is an open screen door leading west. There is an unguarded exit to the south.
+  Location: Backyard
+  Description: Well how about that, you are in a place we're calling a backyard. You can make out a set of chairs. However, the set of chairs, like an empty set of chairs, has nothing on it. Silly set of chairs, silly, empty, good for nothing set of chairs. You scan the room for a bbq, and you find a bbq. The bbq is ordinary. The bbq appears to be empty. Hm. Oh well You scan the room for a patio table, and you find a patio table. The patio table is usual. But oh no! there's nothing on this piece of garbage. It would have been so cool if there was stuff on the patio table. There is an open screen door leading west. There is an unguarded exit to the south.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go east → location = backyard
+

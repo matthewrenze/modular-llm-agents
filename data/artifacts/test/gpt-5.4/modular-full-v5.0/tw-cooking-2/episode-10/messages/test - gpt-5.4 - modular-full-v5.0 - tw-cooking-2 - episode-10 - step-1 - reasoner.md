@@ -1,0 +1,46 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History: N/A
+
+Step: 1 of 27
+Environment:
+  Location: Kitchen
+  Description: You arrive in a kitchen. A normal kind of place. You bend down to tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh, great. Here's a table. But there isn't a thing on it. You make out a counter. The counter is vast. On the counter you can make out a raw yellow potato, a yellow apple, a cookbook and a knife. You make out a stove. The stove is conventional. But there isn't a thing on it.
+  Inventory: You are carrying: a white onion and a red onion.
+  Capacity: 2 of 2 items
+  Score: 0 of 7
+  Done: False
+Memories:
+  kitchen: rooms = {}
+  raw yellow potato: location = {room = kitchen, on = counter}
+  yellow apple: location = {room = kitchen, on = counter}
+  cookbook: location = {room = kitchen, on = counter}
+  knife: location = {room = kitchen, on = counter}
+  white onion: location = inventory
+  red onion: location = inventory
+
+Plan:
+  - [ ] Read the recipe
+    - [ ] Take the cookbook
+    - [ ] Examine the cookbook
+  - [ ] Free inventory space
+    - [ ] Drop the white onion
+    - [ ] Drop the red onion
+  - [ ] Gather required ingredients and tools
+    - [ ] Take the knife
+    - [ ] Take the raw yellow potato
+    - [ ] Take the yellow apple
+  - [ ] Prepare ingredients as directed
+    - [ ] Follow the cookbook preparation step
+  - [ ] Cook ingredients as directed
+    - [ ] Follow the cookbook cooking step
+  - [ ] Prepare and eat the meal
+    - [ ] Prepare meal
+    - [ ] Eat meal
+
+
+
+--- assistant ---
+We need the recipe before deciding what to keep, and inventory is full, so first free one slot with the least risky move by dropping one onion, then we can take and examine the cookbook.
+

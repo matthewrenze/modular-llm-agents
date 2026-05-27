@@ -1,0 +1,33 @@
+--- user ---
+Task: Welcome to TextWorld! Here is your task for today. First, it would be a great idea if you could ensure that the chest drawer in the bedroom is open. After that, pick up the old key from the chest drawer. And then, insert the old key into the wooden door in the bedroom's lock to unlock it. Then, open the wooden door. And then, venture east. Then, open the screen door inside the kitchen. Then, make an effort to take a trip east. And then, make an effort to move south. Okay, and then, retrieve the apple from the floor of the garden. And then, venture north. After that, go to the west. Then, put the apple on the stove within the kitchen. Got that? Good!
+
+History:
+  Step 1: start → location = bedroom
+  Step 2: open chest drawer → chest drawer = open
+  Step 3: take old key from chest drawer → inventory += old key
+  Step 4: unlock wooden door with old key → wooden door = unlocked
+  Step 5: open wooden door → wooden door = open
+  Step 6: go east → location = kitchen
+  Step 7: open screen door → screen door = open
+  Step 8: go east → location = backyard
+
+Step: 8 of 20
+Agent:
+  Thought: The task says after going east from the kitchen, I should go south to reach the garden where the apple is, and from the backyard the available unguarded exit is south, so that is the best next move.
+  Action: go south
+
+Step: 9 of 20
+Environment:
+  Feedback: You arrive in a garden. An usual one. Let's see what's in here. There is an unblocked exit to the north. There is a tomato plant, an apple, a lettuce and a shovel on the floor.
+  Location: Garden
+  Description: You arrive in a garden. An usual one. Let's see what's in here. There is an unblocked exit to the north. There is a tomato plant, an apple, a lettuce and a shovel on the floor.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go south → location = garden
+

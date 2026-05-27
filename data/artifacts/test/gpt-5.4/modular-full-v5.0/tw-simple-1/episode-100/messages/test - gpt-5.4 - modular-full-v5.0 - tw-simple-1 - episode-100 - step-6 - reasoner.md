@@ -1,0 +1,62 @@
+--- user ---
+Task: Welcome to TextWorld! Here is your task for today. First, it would be a great idea if you could ensure that the chest drawer in the bedroom is open. After that, pick up the old key from the chest drawer. And then, insert the old key into the wooden door in the bedroom's lock to unlock it. Then, open the wooden door. And then, venture east. Then, open the screen door inside the kitchen. Then, make an effort to take a trip east. And then, make an effort to move south. Okay, and then, retrieve the apple from the floor of the garden. And then, venture north. After that, go to the west. Then, put the apple on the stove within the kitchen. Got that? Good!
+
+History:
+  Step 1: start → location = bedroom
+  Step 2: open chest drawer → chest drawer = open
+  Step 3: take old key from chest drawer → inventory += old key
+  Step 4: unlock wooden door with old key → wooden door = unlocked
+
+Step: 5 of 20
+Environment:
+  Feedback: You open wooden door.
+  Location: Bedroom
+  Description: You are in a bedroom. A standard kind of place. You begin looking for stuff. You see an opened chest drawer, which looks usual, close by. The chest drawer is empty! What a waste of a day! You can see an antique trunk. You shudder, but continue examining the room. You scan the room for a king-size bed, and you find a king-size bed. But the thing is empty. It would have been so cool if there was stuff on the king-size bed. There is an open wooden door leading east.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: The wooden door is open and the task’s next required step is to venture east, so I should go east now to reach the next room and continue toward the kitchen and garden.
+  Action: go east
+
+Step: 6 of 20
+Environment:
+  Feedback: You've just sauntered into a kitchen. Hey, want to see a refrigerator? Look over there, a refrigerator. You see a counter. The counter is usual. But there isn't a thing on it. You rest your hand against a wall, but you miss the wall and fall onto a stove. You shudder, but continue examining the stove. The stove is usual. However, the stove, like an empty stove, has nothing on it. You can see a kitchen island. The kitchen island is usual. On the kitchen island you make out a note. There is a closed screen door leading east. There is an open wooden door leading west. There is an unblocked exit to the north. There is an unguarded exit to the south.
+  Location: Kitchen
+  Description: You've just sauntered into a kitchen. Hey, want to see a refrigerator? Look over there, a refrigerator. You see a counter. The counter is usual. But there isn't a thing on it. You rest your hand against a wall, but you miss the wall and fall onto a stove. You shudder, but continue examining the stove. The stove is usual. However, the stove, like an empty stove, has nothing on it. You can see a kitchen island. The kitchen island is usual. On the kitchen island you make out a note. There is a closed screen door leading east. There is an open wooden door leading west. There is an unblocked exit to the north. There is an unguarded exit to the south.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+  wooden door: location = bedroom, direction = east, state = open
+  chest drawer: location = {room = bedroom}, state = {open}
+  old key: location = inventory
+  kitchen: rooms = {west = bedroom, east = ?, north = ?, south = ?}, doors = {west = wooden door, east = screen door}
+  screen door: location = kitchen, direction = east, state = {closed}
+
+Plan:
+  - [x] Unlock and open the way out of the bedroom
+    - [x] Open the chest drawer
+    - [x] Take the old key from the chest drawer
+    - [x] Unlock the wooden door with the old key
+    - [x] Open the wooden door
+    - [x] Go east
+  - [ ] Reach the garden
+    - [ ] Open the screen door
+    - [ ] Go east
+    - [ ] Go south
+  - [ ] Retrieve the apple and return to the kitchen
+    - [ ] Take the apple
+    - [ ] Go north
+    - [ ] Go west
+  - [ ] Put the apple on the stove
+    - [ ] Put the apple on the stove
+
+
+
+--- assistant ---
+We are in the kitchen and the task explicitly says to open the screen door here before going east and then south to the garden, so the best next step is to open the closed screen door.
+

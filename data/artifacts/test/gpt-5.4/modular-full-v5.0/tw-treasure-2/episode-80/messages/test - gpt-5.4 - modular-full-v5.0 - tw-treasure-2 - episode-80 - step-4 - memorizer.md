@@ -1,0 +1,29 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First of all, make an attempt to venture east. Once you accomplish that, doublecheck that the door is wide open. After you have pulled open the door, head south. With that accomplished, move west. And then, head west. And then, make an effort to go to the west. After that, venture south. Once you finish that, take the pear from the cabinet. And once you've done that, you win!
+
+History:
+  Step 1: start → location = bar
+  Step 2: go east → location = vault
+  Step 3: open door → door = open
+
+Memories:
+  bar: rooms = {east = vault}
+  vault: rooms = {west = bar, south = ?}, doors = {south = door}
+  door: location = vault, direction = south, state = open
+
+Step: 4 of 20
+Environment:
+  Feedback: Look at you, bigshot, walking into a scullery like it isn't some huge deal. Let's see what's in here. You see a gleam over in a corner, where you can see a saucepan. But the thing is empty, unfortunately. There is an open door leading north. There is an open portal leading west.
+  Location: Scullery
+  Description: Look at you, bigshot, walking into a scullery like it isn't some huge deal. Let's see what's in here. You see a gleam over in a corner, where you can see a saucepan. But the thing is empty, unfortunately. There is an open door leading north. There is an open portal leading west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+vault: rooms = {west = bar, south = scullery}, doors = {south = door}
+scullery: rooms = {north = vault, west = ?}
+

@@ -1,0 +1,79 @@
+--- user ---
+Task: Welcome to TextWorld! Here is your task for today. First, it would be a great idea if you could ensure that the chest drawer in the bedroom is open. After that, pick up the old key from the chest drawer. And then, insert the old key into the wooden door in the bedroom's lock to unlock it. Then, open the wooden door. And then, venture east. Then, open the screen door inside the kitchen. Then, make an effort to take a trip east. And then, make an effort to move south. Okay, and then, retrieve the apple from the floor of the garden. And then, venture north. After that, go to the west. Then, put the apple on the stove within the kitchen. Got that? Good!
+
+History:
+  Step 1: start → location = bedroom
+  Step 2: open chest drawer → chest drawer = open
+  Step 3: take old key from chest drawer → inventory += old key
+  Step 4: unlock wooden door with old key → wooden door = unlocked
+  Step 5: open wooden door → wooden door = open
+  Step 6: go east → location = kitchen
+  Step 7: open screen door → screen door = open
+  Step 8: go east → location = backyard
+  Step 9: go south → location = garden
+  Step 10: take apple → inventory += apple
+
+Memories:
+  bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+  wooden door: location = bedroom, direction = east, state = open
+  chest drawer: location = {room = bedroom}, state = {open}
+  old key: location = inventory
+  kitchen: rooms = {west = bedroom, east = backyard, north = ?, south = ?}, doors = {west = wooden door, east = screen door}
+  screen door: location = kitchen, direction = east, state = open
+  backyard: rooms = {west = kitchen, south = garden}, doors = {west = screen door}
+  garden: rooms = {north = backyard, west = backyard}
+  apple: location = inventory
+
+Plan:
+  - [x] Unlock and open the way out of the bedroom
+    - [x] Open the chest drawer
+    - [x] Take the old key from the chest drawer
+    - [x] Unlock the wooden door with the old key
+    - [x] Open the wooden door
+    - [x] Go east
+  - [x] Reach the garden
+    - [x] Open the screen door
+    - [x] Go east
+    - [x] Go south
+  - [ ] Retrieve the apple and return to the kitchen
+    - [x] Take the apple
+    - [ ] Go north
+    - [ ] Go west
+  - [ ] Put the apple on the stove
+    - [ ] Put the apple on the stove
+
+Step: 10 of 20
+Agent:
+  Thought: I have the apple now, and the plan requires returning from the garden to the backyard before heading west to the kitchen, so the next step is to go north.
+  Action: go north
+
+Step: 11 of 20
+Environment:
+  Feedback: You arrive in a backyard. A normal kind of place. You can make out a set of chairs. Unfortunately, there isn't a thing on it. You hear a noise behind you and spin around, but you can't see anything other than a bbq. The bbq appears to be empty. Oh! Why couldn't there just be stuff on it? You can see a patio table. I guess it's true what they say, if you're looking for a patio table, go to TextWorld. The patio table is usual. Looks like someone's already been here and taken everything off it, though. There is an open screen door leading west. You don't like doors? Why not try going south, that entranceway is unguarded.
+  Location: Backyard
+  Description: You arrive in a backyard. A normal kind of place. You can make out a set of chairs. Unfortunately, there isn't a thing on it. You hear a noise behind you and spin around, but you can't see anything other than a bbq. The bbq appears to be empty. Oh! Why couldn't there just be stuff on it? You can see a patio table. I guess it's true what they say, if you're looking for a patio table, go to TextWorld. The patio table is usual. Looks like someone's already been here and taken everything off it, though. There is an open screen door leading west. You don't like doors? Why not try going south, that entranceway is unguarded.
+  Inventory: You are carrying: an apple and an old key.
+  Capacity: 2 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+- [x] Unlock and open the way out of the bedroom
+  - [x] Open the chest drawer
+  - [x] Take the old key from the chest drawer
+  - [x] Unlock the wooden door with the old key
+  - [x] Open the wooden door
+  - [x] Go east
+- [x] Reach the garden
+  - [x] Open the screen door
+  - [x] Go east
+  - [x] Go south
+- [ ] Retrieve the apple and return to the kitchen
+  - [x] Take the apple
+  - [x] Go north
+  - [ ] Go west
+- [ ] Put the apple on the stove
+  - [ ] Put the apple on the stove
+

@@ -1,0 +1,162 @@
+task_state:
+  task: Hey, thanks for coming over to the TextWorld today, there is something I need
+    you to do for me. First step, attempt to travel west. Then, venture south. Then,
+    venture west. Okay, and then, retrieve the grape from the floor of the laundry
+    place. Alright, thanks!
+  step_id: 5
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Reach the laundry place\n  - [x] Go west\n  - [x] Go south\n  - [x] Go\
+  \ west\n- [x] Retrieve the grape from the floor of the laundry place\n  - [x] Take\
+  \ the grape"
+memories:
+  cookery: rooms = {north = ?, west = pantry}
+  pantry: rooms = {east = cookery, south = cubicle}
+  cubicle: rooms = {north = pantry, west = laundry place}
+  laundry place: rooms = {east = cubicle}
+  grape: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Cookery
+    description: You find yourself in a cookery. A normal one. Let's see what's in
+      here. There is an exit to the north. Don't worry, it is unblocked. There is
+      an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = cookery
+    plan: |-
+      - [ ] Reach the laundry place
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Retrieve the grape from the floor of the laundry place
+        - [ ] Take the grape
+    memory: 'cookery: rooms = {north = ?, west = ?}'
+    thought: 'The task explicitly gives the route: west, then south, then west, and
+      only after that take the grape in the laundry. From the cookery, west is available
+      now, so the best next step is to start following that path by going west.'
+    action: go west
+- step_id: 2
+  env_state:
+    feedback: Well, here we are in a pantry. You don't like doors? Why not try going
+      east, that entranceway is unguarded. There is an exit to the south. Don't worry,
+      it is unblocked.
+    location: Pantry
+    description: Well, here we are in a pantry. You don't like doors? Why not try
+      going east, that entranceway is unguarded. There is an exit to the south. Don't
+      worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = pantry
+    plan: |-
+      - [ ] Reach the laundry place
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Retrieve the grape from the floor of the laundry place
+        - [ ] Take the grape
+    memory: |-
+      cookery: rooms = {north = ?, west = pantry}
+      pantry: rooms = {east = cookery, south = ?}
+    thought: The next required move in the given route is south from the pantry, so
+      continue following the task sequence by going south.
+    action: go south
+- step_id: 3
+  env_state:
+    feedback: You arrive in a cubicle. An usual one. There is an exit to the north.
+      Don't worry, it is unguarded. You need an unguarded exit? You should try going
+      west.
+    location: Cubicle
+    description: You arrive in a cubicle. An usual one. There is an exit to the north.
+      Don't worry, it is unguarded. You need an unguarded exit? You should try going
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = cubicle
+    plan: |-
+      - [ ] Reach the laundry place
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+      - [ ] Retrieve the grape from the floor of the laundry place
+        - [ ] Take the grape
+    memory: |-
+      pantry: rooms = {east = cookery, south = cubicle}
+      cubicle: rooms = {north = pantry, west = ?}
+    thought: The route so far matches the task, and from the cubicle the required
+      next step is to go west to reach the laundry place before taking the grape.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: You've just shown up in a laundry place. You begin to take stock of
+      what's in the room. There is an unguarded exit to the east. There is a grape
+      and a fondue on the floor.
+    location: Laundry Place
+    description: You've just shown up in a laundry place. You begin to take stock
+      of what's in the room. There is an unguarded exit to the east. There is a grape
+      and a fondue on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = laundry place
+    plan: |-
+      - [x] Reach the laundry place
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+      - [ ] Retrieve the grape from the floor of the laundry place
+        - [ ] Take the grape
+    memory: |-
+      cubicle: rooms = {north = pantry, west = laundry place}
+      laundry place: rooms = {east = cubicle}
+      grape: location = {room = laundry place, on = floor}
+    thought: We are at the laundry place as required, and the grape is on the floor
+      here, so the next step is to take the grape to complete the task.
+    action: take grape
+- step_id: 5
+  env_state:
+    feedback: You pick up the grape from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 5 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Laundry Place
+    description: You've just shown up in a laundry place. You begin to take stock
+      of what's in the room. There is an unguarded exit to the east. There is a fondue
+      on the floor.
+    inventory: 'You are carrying: a grape.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take grape → inventory += grape; score += 1
+    plan: |-
+      - [x] Reach the laundry place
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+      - [x] Retrieve the grape from the floor of the laundry place
+        - [x] Take the grape
+    memory: 'grape: location = inventory'
+    thought: The task is complete and the game is done with full score, so the best
+      next action is to quit.
+    action: quit

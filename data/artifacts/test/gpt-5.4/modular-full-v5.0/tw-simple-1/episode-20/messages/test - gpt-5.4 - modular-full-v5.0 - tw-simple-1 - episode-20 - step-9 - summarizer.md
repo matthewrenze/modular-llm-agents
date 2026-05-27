@@ -1,0 +1,33 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, ensure that the chest drawer in the bedroom is open. Then, take the old key from the chest drawer in the bedroom. Once you have picked up the old key, unlock the wooden door in the bedroom. After that, doublecheck that the wooden door within the bedroom is open. Then, make an attempt to travel east. With that over with, open the screen door. And then, head east. With that accomplished, move south. With that over with, lift the bell pepper from the floor of the garden. Then, attempt to travel north. Then, move west. And then, rest the bell pepper on the stove. And once you've done that, you win!
+
+History:
+  Step 1: start → location = bedroom
+  Step 2: open chest drawer → chest drawer = open; score += 1
+  Step 3: take old key from chest drawer → inventory += old key; score += 1
+  Step 4: unlock wooden door with old key → wooden door = unlocked; score += 1
+  Step 5: open wooden door → wooden door = open; score += 1
+  Step 6: go east → location = kitchen; score += 1
+  Step 7: open screen door → screen door = open; score += 1
+  Step 8: go east → location = backyard; score += 1
+
+Step: 8 of 20
+Agent:
+  Thought: We are in the backyard after successfully going east through the open screen door, and the task sequence says the next move is south to reach the garden where the bell pepper should be, so the best next action is to go south.
+  Action: go south
+
+Step: 9 of 20
+Environment:
+  Feedback: You have come into a garden. Not the garden you'd expect. No, this is a garden. The room is well lit. There is an exit to the north. Don't worry, it is unblocked. There is an apple, a bell pepper, a milk and a shovel on the floor. Your score has just gone up by one point.
+  Location: Garden
+  Description: You have come into a garden. Not the garden you'd expect. No, this is a garden. The room is well lit. There is an exit to the north. Don't worry, it is unblocked. There is an apple, a bell pepper, a milk and a shovel on the floor.
+  Inventory: You are carrying: an old key.
+  Capacity: 1 of 10 items
+  Score: 8 of 10
+  Done: False
+
+
+
+--- assistant ---
+go south → location = garden; score += 1
+

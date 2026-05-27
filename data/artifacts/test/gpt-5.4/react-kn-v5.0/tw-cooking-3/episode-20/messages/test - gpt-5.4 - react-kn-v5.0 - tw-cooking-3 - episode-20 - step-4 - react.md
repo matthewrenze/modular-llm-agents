@@ -1,0 +1,68 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 67
+Environment:
+  Location: Bathroom
+  Description: You've entered a bathroom. You can see a toilet. The toilet is white. The toilet appears to be empty. You don't like doors? Why not try going east, that entranceway is not blocked by one.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to get to the kitchen and read the cookbook for the recipe. From the bathroom, the only available exit is east, so I should go east first to explore toward the kitchen.
+Action: go east
+
+--- user ---
+Step: 2 of 67
+Environment:
+  Feedback: Well how about that, you are in the place we're calling the corridor. You can barely contain your excitement. You need an exit without a door? You should try going south. You need an exit without a door? You should try going west.
+  Location: Corridor
+  Description: Well how about that, you are in the place we're calling the corridor. You can barely contain your excitement. You need an exit without a door? You should try going south. You need an exit without a door? You should try going west.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to find the kitchen to check the cookbook. From the corridor I can go south or west; west only returns to the bathroom, so I should explore south.
+Action: go south
+
+--- user ---
+Step: 3 of 67
+Environment:
+  Feedback: You find yourself in a bedroom. A normal kind of place. Oh wow! Is that what I think it is? It is! It's a bed. The bed is large. However, the bed, like an empty bed, has nothing on it. There is an exit to the north. Don't worry, there is no door. There is an exit to the west. Don't worry, there is no door.
+  Location: Bedroom
+  Description: You find yourself in a bedroom. A normal kind of place. Oh wow! Is that what I think it is? It is! It's a bed. The bed is large. However, the bed, like an empty bed, has nothing on it. There is an exit to the north. Don't worry, there is no door. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The bedroom is not useful for cooking. I should continue exploring, and the new direction here is west.
+Action: go west
+
+--- user ---
+Step: 4 of 67
+Environment:
+  Feedback: You've just shown up in a livingroom. You make out a sofa. The sofa is comfy. But the thing hasn't got anything on it. What, you think everything in TextWorld should have stuff on it? You need an exit without a door? You should try going east. You don't like doors? Why not try going west, that entranceway is not blocked by one.
+  Location: Livingroom
+  Description: You've just shown up in a livingroom. You make out a sofa. The sofa is comfy. But the thing hasn't got anything on it. What, you think everything in TextWorld should have stuff on it? You need an exit without a door? You should try going east. You don't like doors? Why not try going west, that entranceway is not blocked by one.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I still need the kitchen and cookbook. The unexplored direction from the livingroom is west, so I should go there.
+Action: go west
+

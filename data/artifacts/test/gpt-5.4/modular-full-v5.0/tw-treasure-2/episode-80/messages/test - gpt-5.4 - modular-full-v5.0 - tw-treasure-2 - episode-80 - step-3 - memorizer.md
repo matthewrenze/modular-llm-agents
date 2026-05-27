@@ -1,0 +1,27 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First of all, make an attempt to venture east. Once you accomplish that, doublecheck that the door is wide open. After you have pulled open the door, head south. With that accomplished, move west. And then, head west. And then, make an effort to go to the west. After that, venture south. Once you finish that, take the pear from the cabinet. And once you've done that, you win!
+
+History:
+  Step 1: start → location = bar
+  Step 2: go east → location = vault
+
+Memories:
+  bar: rooms = {east = vault}
+  vault: rooms = {west = bar, south = ?}, doors = {south = door}
+  door: location = vault, direction = south, state = {closed}
+
+Step: 3 of 20
+Environment:
+  Feedback: You open door.
+  Location: Vault
+  Description: You arrive in a vault. A typical kind of place. You see a locker. Something scurries by right in the corner of your eye. Probably nothing. You can see a toolbox. You can make out an opened trunk. Empty! What kind of nightmare TextWorld is this? You see a workbench. Unfortunately, there isn't a thing on it. There is an open door leading south. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+door: location = vault, direction = south, state = open
+

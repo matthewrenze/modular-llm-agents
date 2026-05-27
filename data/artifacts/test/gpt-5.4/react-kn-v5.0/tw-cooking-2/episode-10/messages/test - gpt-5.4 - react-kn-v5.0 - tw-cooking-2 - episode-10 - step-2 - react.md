@@ -1,0 +1,34 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 27
+Environment:
+  Location: Kitchen
+  Description: You arrive in a kitchen. A normal kind of place. You bend down to tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh, great. Here's a table. But there isn't a thing on it. You make out a counter. The counter is vast. On the counter you can make out a raw yellow potato, a yellow apple, a cookbook and a knife. You make out a stove. The stove is conventional. But there isn't a thing on it.
+  Inventory: You are carrying: a white onion and a red onion.
+  Capacity: 2 of 2 items
+  Score: 0 of 7
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the required meal, I first need to learn the recipe from the cookbook in the kitchen, so I should examine it now.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 27
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: yellow potato white onion Directions: slice the yellow potato roast the yellow potato slice the white onion fry the white onion prepare meal
+  Location: Kitchen
+  Description: You arrive in a kitchen. A normal kind of place. You bend down to tie your shoe. When you stand up, you notice a fridge. You see an oven. Oh, great. Here's a table. But there isn't a thing on it. You make out a counter. The counter is vast. On the counter you can make out a raw yellow potato, a yellow apple, a cookbook and a knife. You make out a stove. The stove is conventional. But there isn't a thing on it.
+  Inventory: You are carrying: a white onion and a red onion.
+  Capacity: 2 of 2 items
+  Score: 0 of 7
+  Done: False
+
+
+
+--- assistant ---
+Thought: I know the recipe now: I need the yellow potato and must process both it and the white onion. Since my inventory is full, I should free space by dropping the unnecessary red onion.
+Action: drop red onion
+

@@ -1,0 +1,155 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 100
+Environment:
+  Location: Shed
+  Description: You find yourself in a shed. A typical kind of place. You see a toolbox. You rest your hand against a wall, but you miss the wall and fall onto a workbench. But oh no! there's nothing on this piece of garbage. Aw, here you were, all excited for there to be things on it! There is a closed barn door leading east.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the meal, I should first reach the kitchen and read the cookbook for the recipe. The shed has a closed barn door to the east, so I need to open it.
+Action: open barn door
+Thought: To cook the meal, I should first reach the kitchen and read the cookbook for the recipe. The shed has a closed barn door to the east, so I need to open it.
+Action: open barn door
+
+--- user ---
+Step: 2 of 100
+Environment:
+  Feedback: I only understood you as far as wanting to open barn door.
+  Location: Shed
+  Description: You find yourself in a shed. A typical kind of place. You see a toolbox. You rest your hand against a wall, but you miss the wall and fall onto a workbench. But oh no! there's nothing on this piece of garbage. Aw, here you were, all excited for there to be things on it! There is a closed barn door leading east.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The parser likely wants the exact object name without an article or extra wording; I should try opening the barn door again using its full name plainly.
+Action: open barn door
+
+--- user ---
+Step: 3 of 100
+Environment:
+  Feedback: You open barn door.
+  Location: Shed
+  Description: You find yourself in a shed. A typical kind of place. You see a toolbox. You rest your hand against a wall, but you miss the wall and fall onto a workbench. But oh no! there's nothing on this piece of garbage. Aw, here you were, all excited for there to be things on it! There is an open barn door leading east.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now that the barn door is open, I should go east to continue toward the kitchen and find the cookbook.
+Action: go east
+
+--- user ---
+Step: 4 of 100
+Environment:
+  Feedback: You're now in a backyard. You begin to take stock of what's in the room. You make out a patio table. The patio table is stylish. But oh no! there's nothing on this piece of trash. It would have been so cool if there was stuff on the patio table. You make out a patio chair. But the thing hasn't got anything on it. You make out a closed BBQ, which looks recent, in the room. There is a closed patio door leading east. There is an open barn door leading west. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Location: Backyard
+  Description: You're now in a backyard. You begin to take stock of what's in the room. You make out a patio table. The patio table is stylish. But oh no! there's nothing on this piece of trash. It would have been so cool if there was stuff on the patio table. You make out a patio chair. But the thing hasn't got anything on it. You make out a closed BBQ, which looks recent, in the room. There is a closed patio door leading east. There is an open barn door leading west. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The kitchen may be through the patio door to the east, so I should open that door next.
+Action: open patio door
+
+--- user ---
+Step: 5 of 100
+Environment:
+  Feedback: You open patio door.
+  Location: Backyard
+  Description: You're now in a backyard. You begin to take stock of what's in the room. You make out a patio table. The patio table is stylish. But oh no! there's nothing on this piece of trash. It would have been so cool if there was stuff on the patio table. You make out a patio chair. But the thing hasn't got anything on it. You make out a closed BBQ, which looks recent, in the room. There is an open patio door leading east. There is an open barn door leading west. You don't like doors? Why not try going south, that entranceway is not blocked by one.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: With the patio door open, I should go east to try to reach the kitchen and read the cookbook.
+Action: go east
+
+--- user ---
+Step: 6 of 100
+Environment:
+  Feedback: You find yourself in a typical kind of place. That is to say, you're in a corridor. There is an open patio door leading west. You need an exit without a door? You should try going east. You need an exit without a door? You should try going north. There is an exit to the south.
+  Location: Corridor
+  Description: You find yourself in a typical kind of place. That is to say, you're in a corridor. There is an open patio door leading west. You need an exit without a door? You should try going east. You need an exit without a door? You should try going north. There is an exit to the south.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I still need the kitchen and cookbook, and the corridor offers several directions; north is a common route deeper into the house, so I'll explore there first.
+Action: go north
+
+--- user ---
+Step: 7 of 100
+Environment:
+  Feedback: You arrive in a bathroom. A typical one. You make out a toilet. But oh no! there's nothing on this piece of junk. You need an exit without a door? You should try going south.
+  Location: Bathroom
+  Description: You arrive in a bathroom. A typical one. You make out a toilet. But oh no! there's nothing on this piece of junk. You need an exit without a door? You should try going south.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: The bathroom is a dead end and has no cookbook, so I should return to the corridor and try another direction.
+Action: go south
+
+--- user ---
+Step: 8 of 100
+Environment:
+  Feedback: You find yourself in a typical kind of place. That is to say, you're in a corridor. There is an open patio door leading west. You need an exit without a door? You should try going east. You need an exit without a door? You should try going north. There is an exit to the south.
+  Location: Corridor
+  Description: You find yourself in a typical kind of place. That is to say, you're in a corridor. There is an open patio door leading west. You need an exit without a door? You should try going east. You need an exit without a door? You should try going north. There is an exit to the south.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: North was wrong, so I should explore east from the corridor to look for the kitchen.
+Action: go east
+
+--- user ---
+Step: 9 of 100
+Environment:
+  Feedback: You are in a kitchen. A standard one. You see a fridge. You make out a closed oven. You can make out a table. What a coincidence, weren't you just thinking about a table? You see a cookbook and a knife on the table. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You can make out a counter. You see a green hot pepper on the counter. You make out a stove. The stove is conventional. Unfortunately, there isn't a thing on it. You move on, clearly done caring about your TextWorld experience. There is a closed frosted-glass door leading east. There is an exit to the south. There is an exit to the west. Don't worry, there is no door.
+  Location: Kitchen
+  Description: You are in a kitchen. A standard one. You see a fridge. You make out a closed oven. You can make out a table. What a coincidence, weren't you just thinking about a table? You see a cookbook and a knife on the table. Suddenly, you bump your head on the ceiling, but it's not such a bad bump that it's going to prevent you from looking at objects and even things. You can make out a counter. You see a green hot pepper on the counter. You make out a stove. The stove is conventional. Unfortunately, there isn't a thing on it. You move on, clearly done caring about your TextWorld experience. There is a closed frosted-glass door leading east. There is an exit to the south. There is an exit to the west. Don't worry, there is no door.
+  Inventory: You are carrying: a yellow onion, a tomato, a white onion, a raw white tuna, a red onion and a raw yellow potato.
+  Capacity: 6 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+Thought: I found the kitchen, and the task says to check the cookbook for the recipe, so I should examine the cookbook.
+Action: examine cookbook
+

@@ -1,0 +1,85 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 81
+Environment:
+  Location: Driveway
+  Description: Well, here we are in the driveway. I guess you better just go and list everything you see here. There is a closed fiberglass door leading north. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to reach the kitchen and read the cookbook for the recipe. From the driveway, the description suggests going east as the way forward.
+Action: go east
+
+--- user ---
+Step: 2 of 81
+Environment:
+  Feedback: You arrive in a street. An ordinary one. There is a closed sliding door leading east. There is an exit to the west.
+  Location: Street
+  Description: You arrive in a street. An ordinary one. There is a closed sliding door leading east. There is an exit to the west.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: The kitchen is likely inside the house, and the only forward path here is through the sliding door to the east, so I should open it.
+Action: open sliding door
+
+--- user ---
+Step: 3 of 81
+Environment:
+  Feedback: You open sliding door.
+  Location: Street
+  Description: You arrive in a street. An ordinary one. There is an open sliding door leading east. There is an exit to the west.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now that the sliding door is open, I should go east to get inside and continue toward the kitchen.
+Action: go east
+
+--- user ---
+Step: 4 of 81
+Environment:
+  Feedback: You arrive in a supermarket. A typical kind of place. You can make out a showcase. You wonder idly who left that here. But there isn't a thing on it. You move on, clearly upset by your TextWorld experience. There is an open sliding door leading west.
+  Location: Supermarket
+  Description: You arrive in a supermarket. A typical kind of place. You can make out a showcase. You wonder idly who left that here. But there isn't a thing on it. You move on, clearly upset by your TextWorld experience. There is an open sliding door leading west.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: I should explore from here to find the kitchen, and using look may reveal additional exits or details not in the brief description.
+Action: look
+
+--- user ---
+Step: 5 of 81
+Environment:
+  Feedback: You arrive in a supermarket. A typical kind of place. You can make out a showcase. You wonder idly who left that here. But there isn't a thing on it. You move on, clearly upset by your TextWorld experience. There is an open sliding door leading west.
+  Location: Supermarket
+  Description: You arrive in a supermarket. A typical kind of place. You can make out a showcase. You wonder idly who left that here. But there isn't a thing on it. You move on, clearly upset by your TextWorld experience. There is an open sliding door leading west.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: The supermarket shows no other exits, so this was a dead end. I should go back west and try the other route from the driveway through the fiberglass door.
+Action: go west
+

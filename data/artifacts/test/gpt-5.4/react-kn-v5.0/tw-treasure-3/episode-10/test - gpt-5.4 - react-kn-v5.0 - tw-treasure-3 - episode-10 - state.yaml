@@ -1,0 +1,112 @@
+task_state:
+  task: Who's got a virtual machine and is about to play through an exciting round
+    of TextWorld? You do! First off, take a trip east. And then, attempt to take a
+    trip east. With that over with, lift the pillow from the floor of the lounge.
+    And if you do that, you're the winner!
+  step_id: 4
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchenette
+    description: Well how about that, you are in the place we're calling the kitchenette.
+      I guess you better just go and list everything you see here. You see a saucepan.
+      Make a note of this, you might have to put stuff on or in it later on. But the
+      thing is empty. You make out a platter. But oh no! there's nothing on this piece
+      of junk. There is an open gateway leading north. There is an exit to the east.
+      Don't worry, it is unguarded. You don't like doors? Why not try going south,
+      that entranceway is unguarded. There is an exit to the west. Don't worry, it
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task says to first go east from the kitchenette, so I should do that
+      before anything else.
+    action: go east
+- step_id: 2
+  env_state:
+    feedback: Welcome to the parlor. You begin to take stock of what's here. You can
+      make out an opened safe close by. The safe is empty, what a horrible day! You
+      hear a noise behind you and spin around, but you can't see anything other than
+      a mantle. The mantle is normal. However, the mantle, like an empty mantle, has
+      nothing on it. There is an unblocked exit to the east. You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an exit to
+      the west. Don't worry, it is unblocked.
+    location: Parlor
+    description: Welcome to the parlor. You begin to take stock of what's here. You
+      can make out an opened safe close by. The safe is empty, what a horrible day!
+      You hear a noise behind you and spin around, but you can't see anything other
+      than a mantle. The mantle is normal. However, the mantle, like an empty mantle,
+      has nothing on it. There is an unblocked exit to the east. You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an exit to
+      the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next required step is to attempt to go east from the parlor, so I
+      should do that now.
+    action: go east
+- step_id: 3
+  env_state:
+    feedback: You've entered a lounge. You start to take note of what's in the room.
+      You make out a coffer. You don't like doors? Why not try going north, that entranceway
+      is unguarded. You need an unguarded exit? You should try going west. There is
+      a pillow on the floor.
+    location: Lounge
+    description: You've entered a lounge. You start to take note of what's in the
+      room. You make out a coffer. You don't like doors? Why not try going north,
+      that entranceway is unguarded. You need an unguarded exit? You should try going
+      west. There is a pillow on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have gone east twice as instructed and am now in the lounge, where
+      the pillow is on the floor; taking it should complete the task.
+    action: take pillow from floor
+- step_id: 4
+  env_state:
+    feedback: You pick up the pillow from the ground. Your score has just gone up
+      by one point. *** The End *** You scored 1 out of a possible 1, in 4 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Lounge
+    description: You've entered a lounge. You start to take note of what's in the
+      room. You make out a coffer. You don't like doors? Why not try going north,
+      that entranceway is unguarded. You need an unguarded exit? You should try going
+      west.
+    inventory: 'You are carrying: a pillow.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete, so I should quit the game.
+    action: quit

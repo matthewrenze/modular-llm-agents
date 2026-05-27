@@ -1,0 +1,68 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First of all, you could, like, venture south. That done, move west. Then, go to the west. After that, venture north. Then, make an attempt to travel west. And then, go north. After that, go north. Then, go east. After that, try to go north. Next, venture north. With that done, venture west. Following that, make an effort to move west. Once you finish that, make an effort to move west. Then, go to the north. With that over with, take a trip north. Following that, head north. Next, attempt to venture north. And then, make an effort to head north. And then, take a trip east. With that done, try to venture east. With that accomplished, move north. And then, try to take a trip west. After that, make an effort to venture south. Then, attempt to travel east. With that done, travel east. Then, make an attempt to venture north. Then, attempt to head north. After that, travel north. Next, attempt to go north. Then, move west. After that, try to head west. After that, attempt to travel north. And then, venture west. After that, go south. Next, go to the south. And then, go south. And then, go south. Then, make an attempt to go to the east. And then, attempt to go north. With that accomplished, try to venture east. Once you accomplish that, go to the east. And then, try to go south. And then, head south. Then, attempt to go south. With that over with, attempt to venture west. Following that, venture west. Then, take a trip south. Then, head west. Following that, attempt to go to the west. Then, move west. And then, attempt to move south. With that over with, make an effort to move south. After that, try to head east. With that over with, attempt to move east. After that, travel east. That done, make an effort to go to the east. That done, try to move east. With that done, move south. Following that, make an effort to head east. After that, travel north. With that done, make an effort to take a trip west. Once you succeed at that, travel west. Then, travel south. Then, attempt to go west. With that done, make an effort to take a trip north. Then, make an attempt to go east. Then, go to the south. Then, head south. After that, travel south. After that, make an effort to take a trip east. With that over with, head south. Following that, make an effort to move south. Next, head south. After that, travel west. Okay, and then, travel north. Then, travel north. After that, head east. Then, go to the east. And then, make an attempt to go to the north. Okay, and then, pick up the coin from the floor of the austere studio. And if you do that, you're the winner!
+Step: 1 of 100
+Environment:
+  Location: Still Studio
+  Description: You are in a studio. A still one. There is an exit to the south. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: I should follow the provided route exactly; the first move is south from the Still Studio.
+Action: go south
+
+--- user ---
+Step: 2 of 100
+Environment:
+  Feedback: You've just walked into a bedroom. I guess you better just go and list everything you see here. There is an unblocked exit to the north. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Bedroom
+  Description: You've just walked into a bedroom. I guess you better just go and list everything you see here. There is an unblocked exit to the north. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Continuing the given route, from the bedroom I need to move west next.
+Action: go west
+
+--- user ---
+Step: 3 of 100
+Environment:
+  Feedback: You've entered a garage. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Garage
+  Description: You've entered a garage. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instructed move is to go west again from the garage.
+Action: go west
+
+--- user ---
+Step: 4 of 100
+Environment:
+  Feedback: You find yourself in a vault. A normal one. You don't like doors? Why not try going east, that entranceway is unguarded. You need an unblocked exit? You should try going north.
+  Location: Vault
+  Description: You find yourself in a vault. A normal one. You don't like doors? Why not try going east, that entranceway is unguarded. You need an unblocked exit? You should try going north.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the route, the next move from the vault is north.
+Action: go north
+

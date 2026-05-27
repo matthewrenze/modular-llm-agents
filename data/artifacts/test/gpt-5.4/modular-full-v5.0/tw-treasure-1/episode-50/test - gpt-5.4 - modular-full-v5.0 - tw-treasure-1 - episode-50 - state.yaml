@@ -1,0 +1,134 @@
+task_state:
+  task: It's time to explore the amazing world of TextWorld! Here is how to play!
+    First, it would be a great idea if you could move west. With that accomplished,
+    attempt to take a trip north. Okay, and then, recover the frisbee from the floor
+    of the cellar. And once you've done that, you win!
+  step_id: 4
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Reach the cellar\n  - [x] Go west\n  - [x] Go north\n- [x] Take the frisbee\n\
+  \  - [x] Take the frisbee"
+memories:
+  basement: rooms = {east = chamber, west = ?}
+  chamber: rooms = {east = ?, north = cellar, west = basement}
+  key: location = {room = chamber, on = floor}
+  cellar: rooms = {north = ?, south = chamber}
+  frisbee: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Basement
+    description: You've just sauntered into a basement. You begin to take stock of
+      what's in the room. You need an unblocked exit? You should try going east. You
+      don't like doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = basement
+    plan: |-
+      - [ ] Reach the cellar
+        - [ ] Go west
+        - [ ] Go north
+      - [ ] Take the frisbee
+        - [ ] Take the frisbee
+    memory: 'basement: rooms = {east = ?, west = ?}'
+    thought: The task explicitly says to move west first; from the basement, west
+      is available and unguarded, so the best next step is to go west toward the path
+      to the cellar.
+    action: go west
+- step_id: 2
+  env_state:
+    feedback: You're now in the chamber. You decide to start listing off everything
+      you see in the room, as if you were in a text adventure. You don't like doors?
+      Why not try going east, that entranceway is unguarded. There is an unguarded
+      exit to the north. There is a key on the floor.
+    location: Chamber
+    description: You're now in the chamber. You decide to start listing off everything
+      you see in the room, as if you were in a text adventure. You don't like doors?
+      Why not try going east, that entranceway is unguarded. There is an unguarded
+      exit to the north. There is a key on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = chamber
+    plan: |-
+      - [ ] Reach the cellar
+        - [x] Go west
+        - [ ] Go north
+      - [ ] Take the frisbee
+        - [ ] Take the frisbee
+    memory: |-
+      basement: rooms = {east = chamber, west = ?}
+      chamber: rooms = {east = ?, north = ?, west = basement}
+      key: location = {room = chamber, on = floor}
+    thought: The task says next to go north, and from the chamber there is an unguarded
+      exit north; the key is irrelevant unless needed later, so the best next step
+      is to go north toward the cellar.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You find yourself in a cellar. A typical one. There is an exit to the
+      north. Don't worry, it is unguarded. There is an exit to the south. Don't worry,
+      it is unblocked. There is a frisbee on the floor.
+    location: Cellar
+    description: You find yourself in a cellar. A typical one. There is an exit to
+      the north. Don't worry, it is unguarded. There is an exit to the south. Don't
+      worry, it is unblocked. There is a frisbee on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cellar
+    plan: |-
+      - [x] Reach the cellar
+        - [x] Go west
+        - [x] Go north
+      - [ ] Take the frisbee
+        - [ ] Take the frisbee
+    memory: |-
+      cellar: rooms = {north = ?, south = chamber}
+      chamber: rooms = {east = ?, north = cellar, west = basement}
+      frisbee: location = {room = cellar, on = floor}
+    thought: The goal is now just to recover the frisbee from the cellar floor, and
+      I’m already in the cellar with the frisbee visible on the floor, so the best
+      next step is to take the frisbee from the floor.
+    action: take frisbee from floor
+- step_id: 4
+  env_state:
+    feedback: You pick up the frisbee from the ground. Your score has just gone up
+      by one point. *** The End *** You scored 1 out of a possible 1, in 4 turns.
+      Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?
+      >
+    location: Cellar
+    description: You find yourself in a cellar. A typical one. There is an exit to
+      the north. Don't worry, it is unguarded. There is an exit to the south. Don't
+      worry, it is unblocked.
+    inventory: 'You are carrying: a frisbee.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take frisbee from floor → inventory += frisbee; score += 1
+    plan: |-
+      - [x] Reach the cellar
+        - [x] Go west
+        - [x] Go north
+      - [x] Take the frisbee
+        - [x] Take the frisbee
+    memory: 'frisbee: location = inventory'
+    thought: The task is complete and Done is true with full score, so the correct
+      next step is to quit rather than do anything else.
+    action: quit

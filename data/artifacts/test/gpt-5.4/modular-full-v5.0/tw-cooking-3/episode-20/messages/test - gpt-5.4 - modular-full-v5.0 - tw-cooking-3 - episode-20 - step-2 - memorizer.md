@@ -1,0 +1,25 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = bathroom
+
+Memories:
+  bathroom: rooms = {east = ?}
+
+Step: 2 of 67
+Environment:
+  Feedback: Well how about that, you are in the place we're calling the corridor. You can barely contain your excitement. You need an exit without a door? You should try going south. You need an exit without a door? You should try going west.
+  Location: Corridor
+  Description: Well how about that, you are in the place we're calling the corridor. You can barely contain your excitement. You need an exit without a door? You should try going south. You need an exit without a door? You should try going west.
+  Inventory: You are carrying: a carrot and a yellow apple.
+  Capacity: 2 of 5 items
+  Score: 0 of 16
+  Done: False
+
+
+
+--- assistant ---
+bathroom: rooms = {east = corridor}
+corridor: rooms = {south = ?, west = ?, east = bathroom}
+

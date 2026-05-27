@@ -1,0 +1,27 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First off, if it's not too much trouble, I need you to attempt to travel west. After that, move north. Then, take a trip west. And then, go north. After that, recover the burger from the rack inside the laundry place. That's it!
+
+History:
+  Step 1: start → location = spare room
+  Step 2: go west → location = scullery
+
+Memories:
+  spare room: rooms = {north = ?, south = ?, west = scullery}
+  scullery: rooms = {east = spare room, north = ?, south = ?, west = ?}
+
+Step: 3 of 20
+Environment:
+  Feedback: You're now in an office. Look out! It's a- oh, never mind, it's just a safe. Classic TextWorld. You scan the room, seeing a chair. But oh no! there's nothing on this piece of garbage. You see a stand. The stand is usual. But the thing hasn't got anything on it. There is an unguarded exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Office
+  Description: You're now in an office. Look out! It's a- oh, never mind, it's just a safe. Classic TextWorld. You scan the room, seeing a chair. But oh no! there's nothing on this piece of garbage. You see a stand. The stand is usual. But the thing hasn't got anything on it. There is an unguarded exit to the south. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+office: rooms = {south = scullery, west = ?}
+scullery: rooms = {east = spare room, north = office, south = ?, west = ?}
+

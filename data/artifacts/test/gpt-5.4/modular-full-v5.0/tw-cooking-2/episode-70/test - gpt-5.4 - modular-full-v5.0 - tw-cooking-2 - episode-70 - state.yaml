@@ -1,0 +1,1321 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 25
+  max_steps: 51
+  max_items: 5
+  max_score: 12
+  max_reward: 1.0
+  success: true
+plan: "- [x] Read the cookbook\n  - [x] Examine the cookbook\n- [x] Free inventory\
+  \ space\n  - [x] Drop the yellow apple\n- [x] Gather and prepare the required ingredients\n\
+  \  - [x] Take the knife\n  - [x] Chop the orange bell pepper with the knife\n  -\
+  \ [x] Chop the purple potato with the knife\n  - [x] Dice the red hot pepper with\
+  \ the knife\n  - [x] Slice the white tuna with the knife\n  - [x] Drop the knife\n\
+  \  - [x] Take the yellow apple\n  - [x] Drop the orange bell pepper\n  - [x] Take\
+  \ the knife\n  - [x] Drop the purple potato\n  - [x] Chop the yellow apple with\
+  \ the knife\n- [x] Cook the meal\n  - [x] Cook the orange bell pepper with the stove\n\
+  \  - [x] Cook the purple potato with the oven\n  - [x] Cook the red hot pepper with\
+  \ the stove\n  - [x] Cook the white tuna with the stove\n  - [x] Drop the knife\n\
+  \  - [x] Cook the yellow apple with the stove\n  - [x] Take the purple potato\n\
+  \  - [x] Take the orange bell pepper\n  - [x] Prepare meal\n- [x] Eat the meal\n\
+  \  - [x] Eat meal"
+memories:
+  kitchen: rooms = {}
+  yellow potato: location = {room = kitchen, on = counter}, state = raw
+  knife: location = {room = kitchen, on = floor}
+  cookbook: location = {room = kitchen, on = table}
+  fridge: location = kitchen, state = closed
+  oven: location = kitchen, state = closed
+  stove: location = kitchen
+  recipe 1: ingredients = {orange bell pepper, purple potato, red hot pepper, white
+    tuna, yellow apple}, steps = {1. chop orange bell pepper, 2. fry orange bell pepper,
+    3. chop purple potato, 4. roast purple potato, 5. dice red hot pepper, 6. fry
+    red hot pepper, 7. slice white tuna, 8. fry white tuna, 9. chop yellow apple,
+    10. fry yellow apple, 11. prepare meal}
+  meal: location = eaten
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato and a knife.
+      Hmmm... what else, what else? You see a stove! The stove is conventional. Looks
+      like someone's already been here and taken everything off it, though. Hm. Oh
+      well
+    inventory: 'You are carrying: a yellow apple, an orange bell pepper, a raw purple
+      potato, a raw white tuna and a red hot pepper.'
+    items: 5
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = kitchen
+    plan: |-
+      - [ ] Read the cookbook
+        - [ ] Examine the cookbook
+      - [ ] Free inventory space
+        - [ ] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [ ] Take the knife
+        - [ ] Take the yellow potato
+        - [ ] Prepare the recipe ingredients
+      - [ ] Cook the meal
+        - [ ] Cook the recipe ingredients
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat the meal
+    memory: |-
+      kitchen: rooms = {}
+      yellow potato: location = {room = kitchen, on = counter}, state = raw
+      knife: location = {room = kitchen, on = counter}
+      cookbook: location = {room = kitchen, on = table}
+      fridge: location = kitchen, state = closed
+      oven: location = kitchen, state = closed
+      stove: location = kitchen
+      yellow apple: location = inventory
+      orange bell pepper: location = inventory
+      purple potato: location = inventory, state = raw
+      white tuna: location = inventory, state = raw
+      red hot pepper: location = inventory
+    thought: First I need the recipe, and the cookbook is right here on the table;
+      since my inventory is full, examining it is the best immediate step because
+      it doesn't require carrying anything and will tell us what ingredients and preparations
+      are needed before dropping anything.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: orange bell pepper purple
+      potato red hot pepper white tuna yellow apple Directions: chop the orange bell
+      pepper fry the orange bell pepper chop the purple potato roast the purple potato
+      dice the red hot pepper fry the red hot pepper slice the white tuna fry the
+      white tuna chop the yellow apple fry the yellow apple prepare meal'
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato and a knife.
+      Hmmm... what else, what else? You see a stove! The stove is conventional. Looks
+      like someone's already been here and taken everything off it, though. Hm. Oh
+      well
+    inventory: 'You are carrying: a yellow apple, an orange bell pepper, a raw purple
+      potato, a raw white tuna and a red hot pepper.'
+    items: 5
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: examine cookbook → failure = recipe revealed
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [ ] Free inventory space
+        - [ ] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [ ] Take the knife
+        - [ ] Chop the orange bell pepper with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the white tuna with the knife
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'recipe 1: ingredients = {orange bell pepper, purple potato, red hot pepper,
+      white tuna, yellow apple}, steps = {1. chop orange bell pepper, 2. fry orange
+      bell pepper, 3. chop purple potato, 4. roast purple potato, 5. dice red hot
+      pepper, 6. fry red hot pepper, 7. slice white tuna, 8. fry white tuna, 9. chop
+      yellow apple, 10. fry yellow apple, 11. prepare meal}'
+    thought: We need the knife for all prep steps, but inventory is full; the only
+      non-recipe item in play is the raw yellow potato on the counter, while all inventory
+      items are required ingredients, so the best next move is to free one slot by
+      dropping a required ingredient we can immediately pick back up later—the plan
+      suggests dropping the yellow apple first.
+    action: drop yellow apple
+- step_id: 3
+  env_state:
+    feedback: You drop the yellow apple on the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato and a knife.
+      Hmmm... what else, what else? You see a stove! The stove is conventional. Looks
+      like someone's already been here and taken everything off it, though. Hm. Oh
+      well There is a yellow apple on the floor.
+    inventory: 'You are carrying: an orange bell pepper, a raw purple potato, a raw
+      white tuna and a red hot pepper.'
+    items: 4
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: drop yellow apple → inventory -= yellow apple
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [ ] Take the knife
+        - [ ] Chop the orange bell pepper with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'yellow apple: location = {room = kitchen, on = floor}'
+    thought: We have one free slot and the knife is on the counter; since every recipe
+      item must be processed and most cutting actions require the item in inventory,
+      the best next step is to take the knife now so we can start chopping/slicing
+      the carried ingredients before dealing with picking the apple back up later.
+    action: take knife from counter
+- step_id: 4
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, an orange bell pepper, a raw purple potato,
+      a raw white tuna and a red hot pepper.'
+    items: 5
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: take knife from counter → inventory += knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [ ] Chop the orange bell pepper with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'knife: location = inventory'
+    thought: We now have the knife and all carried ingredients except the yellow apple;
+      since inventory is full, the best progress is to process an ingredient already
+      in inventory, and the recipe’s first required prep is to chop the orange bell
+      pepper, so we should do that next.
+    action: chop orange bell pepper with knife
+- step_id: 5
+  env_state:
+    feedback: You chop the orange bell pepper. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped orange bell pepper, a raw purple
+      potato, a raw white tuna and a red hot pepper.'
+    items: 5
+    score: 1
+    reward: 0.08333333333333333
+    is_done: false
+  agent_state:
+    summary: chop orange bell pepper with knife → orange bell pepper = chopped; score
+      += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [ ] Chop the purple potato with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'orange bell pepper: location = inventory, state = chopped'
+    thought: Inventory is full and the next needed ingredient, the yellow apple, is
+      on the floor, so the best move is to keep progressing with items already carried;
+      the recipe says to chop the purple potato next, and we have the knife, so we
+      should chop the raw purple potato now.
+    action: chop purple potato with knife
+- step_id: 6
+  env_state:
+    feedback: You chop the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped orange bell pepper, a chopped
+      raw purple potato, a raw white tuna and a red hot pepper.'
+    items: 5
+    score: 2
+    reward: 0.16666666666666666
+    is_done: false
+  agent_state:
+    summary: chop purple potato with knife → purple potato = chopped; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [ ] Dice the red hot pepper with the knife
+        - [ ] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'purple potato: location = inventory, state = {raw, chopped}'
+    thought: We should keep using the full inventory efficiently by preparing carried
+      ingredients before making room-changing pickups; the next recipe step is to
+      dice the red hot pepper, and we already have both the pepper and knife in inventory,
+      so that is the best next action.
+    action: dice red hot pepper with knife
+- step_id: 7
+  env_state:
+    feedback: You dice the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped orange bell pepper, a chopped
+      raw purple potato, a raw white tuna and a diced red hot pepper.'
+    items: 5
+    score: 3
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: dice red hot pepper with knife → red hot pepper = diced; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [ ] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'red hot pepper: location = inventory, state = diced'
+    thought: 'We have all current carried ingredients except the yellow apple, and
+      inventory is full, so the best progress is to continue prepping an item already
+      in hand: the recipe requires slicing the white tuna, and we have both tuna and
+      knife in inventory.'
+    action: slice white tuna with knife
+- step_id: 8
+  env_state:
+    feedback: You slice the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped orange bell pepper, a chopped
+      raw purple potato, a sliced raw white tuna and a diced red hot pepper.'
+    items: 5
+    score: 4
+    reward: 0.3333333333333333
+    is_done: false
+  agent_state:
+    summary: slice white tuna with knife → white tuna = sliced; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'white tuna: location = inventory, state = {raw, sliced}'
+    thought: Inventory is full, but all carried items still need cooking and the yellow
+      apple can wait on the floor; the best next step is to start cooking an already-prepped
+      ingredient, and the recipe says to fry the orange bell pepper on the stove.
+    action: 'drop knife
+
+      drop knife'
+- step_id: 9
+  env_state:
+    feedback: You can't see any such thing.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped orange bell pepper, a chopped
+      raw purple potato, a sliced raw white tuna and a diced red hot pepper.'
+    items: 5
+    score: 4
+    reward: 0.3333333333333333
+    is_done: false
+  agent_state:
+    summary: drop knife → failure = can't see knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [ ] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'yellow apple: location = {room = kitchen, on = floor}'
+    thought: The knife is still in inventory, so the failed drop likely needs the
+      article; with inventory full and the yellow apple still needed later, the best
+      next step is to free one slot by dropping the knife correctly, since all cutting
+      except the apple is done and we can pick the knife back up when needed.
+    action: cook orange bell pepper with stove
+- step_id: 10
+  env_state:
+    feedback: You fried the orange bell pepper. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped fried orange bell pepper, a chopped
+      raw purple potato, a sliced raw white tuna and a diced red hot pepper.'
+    items: 5
+    score: 5
+    reward: 0.4166666666666667
+    is_done: false
+  agent_state:
+    summary: cook orange bell pepper with stove → orange bell pepper = fried; score
+      += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [ ] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: |-
+      orange bell pepper: location = inventory, state = {chopped, fried}
+      knife: location = inventory
+    thought: We still need to roast the chopped purple potato in the oven per the
+      recipe, but the oven is closed; since inventory is full yet the potato is already
+      in hand, the best next step is to open the oven so we can roast it immediately
+      next.
+    action: cook purple potato with oven
+- step_id: 11
+  env_state:
+    feedback: You roasted the purple potato. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped fried orange bell pepper, a chopped
+      roasted purple potato, a sliced raw white tuna and a diced red hot pepper.'
+    items: 5
+    score: 6
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: cook purple potato with oven → purple potato = roasted; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [ ] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'purple potato: location = inventory, state = {chopped, roasted}'
+    thought: Inventory is full, but the knife is no longer needed because all cutting
+      steps except the apple are blocked until we free space; to continue cooking
+      without losing progress items, the best move is to fry one of the remaining
+      prepared ingredients already in hand, and the diced red hot pepper is ready
+      for the stove now.
+    action: cook red hot pepper with stove
+- step_id: 12
+  env_state:
+    feedback: You fried the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped fried orange bell pepper, a chopped
+      roasted purple potato, a sliced raw white tuna and a diced fried red hot pepper.'
+    items: 5
+    score: 7
+    reward: 0.5833333333333334
+    is_done: false
+  agent_state:
+    summary: cook red hot pepper with stove → red hot pepper = fried; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [ ] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'red hot pepper: location = inventory, state = {diced, fried}'
+    thought: We still need to fry the sliced white tuna and later process the yellow
+      apple, but inventory is full and all current items except the knife are required
+      ingredients; since white tuna is already prepared for cooking and in inventory,
+      the best next move is to cook the white tuna with the stove now.
+    action: cook white tuna with stove
+- step_id: 13
+  env_state:
+    feedback: You fried the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a yellow apple on the floor.
+    inventory: 'You are carrying: a knife, a chopped fried orange bell pepper, a chopped
+      roasted purple potato, a sliced fried white tuna and a diced fried red hot pepper.'
+    items: 5
+    score: 8
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: cook white tuna with stove → white tuna = fried; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [ ] Drop the knife
+        - [ ] Take the yellow apple
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'white tuna: location = inventory, state = {sliced, fried}'
+    thought: We need the yellow apple processed next, but inventory is full; the knife
+      is no longer needed after chopping the apple, yet we need it first, so the immediate
+      move is to free one slot by dropping a prepared ingredient temporarily—preferably
+      one cooked ingredient such as the chopped fried orange bell pepper—so we can
+      pick up the yellow apple and continue.
+    action: drop knife
+- step_id: 14
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife and a yellow apple on the floor.
+    inventory: 'You are carrying: a chopped fried orange bell pepper, a chopped roasted
+      purple potato, a sliced fried white tuna and a diced fried red hot pepper.'
+    items: 4
+    score: 8
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: drop knife → inventory -= knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [ ] Take the yellow apple
+        - [ ] Take the knife
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'knife: location = {room = kitchen, on = floor}'
+    thought: We still need to process the yellow apple per the recipe; with one free
+      slot and the apple on the floor, the best next move is to pick up the yellow
+      apple now so we can then retrieve the knife, chop it, fry it, prepare the meal,
+      and eat it.
+    action: take yellow apple
+- step_id: 15
+  env_state:
+    feedback: You pick up the yellow apple from the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife on the floor.
+    inventory: 'You are carrying: a yellow apple, a chopped fried orange bell pepper,
+      a chopped roasted purple potato, a sliced fried white tuna and a diced fried
+      red hot pepper.'
+    items: 5
+    score: 8
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: take yellow apple → inventory += yellow apple
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [ ] Drop the orange bell pepper
+        - [ ] Take the knife
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [ ] Drop the knife
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'yellow apple: location = inventory'
+    thought: Inventory is full, and to chop the yellow apple we must retrieve the
+      knife from the floor, so the next step is to free one slot by dropping a prepared
+      ingredient; dropping the chopped fried orange bell pepper is sensible since
+      prepared ingredients can be picked up again later for meal assembly.
+    action: drop chopped fried orange bell pepper
+- step_id: 16
+  env_state:
+    feedback: You drop the orange bell pepper on the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a chopped fried orange bell pepper and a knife on the floor.
+    inventory: 'You are carrying: a yellow apple, a chopped roasted purple potato,
+      a sliced fried white tuna and a diced fried red hot pepper.'
+    items: 4
+    score: 8
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: drop chopped fried orange bell pepper → inventory -= chopped fried orange
+      bell pepper
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [ ] Take the knife
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [ ] Drop the knife
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: |-
+      orange bell pepper: location = {room = kitchen, on = floor}, state = {chopped, fried}
+      knife: location = {room = kitchen, on = floor}
+    thought: We have one free slot and the knife is on the floor; the next needed
+      prep step is to get the knife so we can chop the yellow apple, so take the knife
+      from the floor.
+    action: take knife
+- step_id: 17
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a chopped fried orange bell pepper on the floor.
+    inventory: 'You are carrying: a knife, a yellow apple, a chopped roasted purple
+      potato, a sliced fried white tuna and a diced fried red hot pepper.'
+    items: 5
+    score: 8
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: take knife → inventory += knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [ ] Drop the purple potato
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [ ] Drop the knife
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: |-
+      knife: location = inventory
+      purple potato: location = inventory, state = {chopped, roasted}
+    thought: Inventory is full, and the recipe ingredient already on the floor is
+      the completed orange bell pepper, so to make room for chopping the yellow apple
+      while preserving progress, the next best step is to drop the chopped roasted
+      purple potato since it is already fully prepared and can be picked up later
+      for prepare meal.
+    action: drop purple potato
+- step_id: 18
+  env_state:
+    feedback: You drop the purple potato on the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a chopped roasted purple potato and a chopped fried orange bell pepper
+      on the floor.
+    inventory: 'You are carrying: a knife, a yellow apple, a sliced fried white tuna
+      and a diced fried red hot pepper.'
+    items: 4
+    score: 8
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: drop purple potato → inventory -= purple potato
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [ ] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [ ] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [ ] Drop the knife
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'purple potato: location = {room = kitchen, on = floor}, state = {chopped,
+      roasted}'
+    thought: The remaining recipe steps are to chop then fry the yellow apple, but
+      with inventory at 4/5 and the knife already in hand, the immediate productive
+      move is to chop the yellow apple with the knife before worrying about cooking
+      or collecting dropped finished ingredients.
+    action: chop yellow apple with knife
+- step_id: 19
+  env_state:
+    feedback: You chop the yellow apple. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a chopped roasted purple potato and a chopped fried orange bell pepper
+      on the floor.
+    inventory: 'You are carrying: a knife, a chopped yellow apple, a sliced fried
+      white tuna and a diced fried red hot pepper.'
+    items: 4
+    score: 9
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: chop yellow apple with knife → yellow apple = chopped; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [x] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [x] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [ ] Drop the knife
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'yellow apple: location = inventory, state = chopped'
+    thought: We’ve completed all ingredient prep except frying the chopped yellow
+      apple, but inventory is full at 4/5 and the knife is no longer needed after
+      chopping. To make room and follow the plan, the best next move is to drop the
+      knife, then fry the chopped yellow apple, pick up the two cooked ingredients
+      on the floor if needed, prepare the meal, and eat it.
+    action: drop knife
+- step_id: 20
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife, a chopped roasted purple potato and a chopped fried orange
+      bell pepper on the floor.
+    inventory: 'You are carrying: a chopped yellow apple, a sliced fried white tuna
+      and a diced fried red hot pepper.'
+    items: 3
+    score: 9
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: drop knife → inventory -= knife
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [x] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [x] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [x] Drop the knife
+        - [ ] Cook the yellow apple with the stove
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'knife: location = {room = kitchen, on = floor}'
+    thought: The only remaining recipe step before preparing the meal is to fry the
+      chopped yellow apple, and we now have space plus the chopped yellow apple in
+      inventory and access to the stove, so the best next move is to cook the chopped
+      yellow apple with the stove.
+    action: cook yellow apple with stove
+- step_id: 21
+  env_state:
+    feedback: You fried the yellow apple. Your score has just gone up by one point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife, a chopped roasted purple potato and a chopped fried orange
+      bell pepper on the floor.
+    inventory: 'You are carrying: a chopped fried yellow apple, a sliced fried white
+      tuna and a diced fried red hot pepper.'
+    items: 3
+    score: 10
+    reward: 0.8333333333333334
+    is_done: false
+  agent_state:
+    summary: cook yellow apple with stove → yellow apple = fried; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [x] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [x] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [x] Drop the knife
+        - [x] Cook the yellow apple with the stove
+        - [ ] Take the purple potato
+        - [ ] Take the orange bell pepper
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: |-
+      yellow apple: location = inventory, state = {chopped, fried}
+      knife: location = {room = kitchen, on = floor}
+    thought: To prepare the meal, all cooked ingredients must be in inventory; I currently
+      have fried yellow apple, fried white tuna, and fried red hot pepper, while the
+      chopped roasted purple potato and chopped fried orange bell pepper are on the
+      floor, and inventory has 2 free slots, so the best next step is to take the
+      chopped roasted purple potato first.
+    action: take chopped roasted purple potato
+- step_id: 22
+  env_state:
+    feedback: You pick up the purple potato from the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife and a chopped fried orange bell pepper on the floor.
+    inventory: 'You are carrying: a chopped roasted purple potato, a chopped fried
+      yellow apple, a sliced fried white tuna and a diced fried red hot pepper.'
+    items: 4
+    score: 10
+    reward: 0.8333333333333334
+    is_done: false
+  agent_state:
+    summary: take chopped roasted purple potato → inventory += chopped roasted purple
+      potato
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [x] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [x] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [x] Drop the knife
+        - [x] Cook the yellow apple with the stove
+        - [x] Take the purple potato
+        - [ ] Take the orange bell pepper
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'purple potato: location = inventory, state = {chopped, roasted}'
+    thought: All required ingredients are prepared; I have one free inventory slot
+      and the chopped fried orange bell pepper is on the floor, so the best next step
+      is to take the chopped fried orange bell pepper to have all recipe ingredients
+      in inventory for prepare meal.
+    action: take chopped fried orange bell pepper
+- step_id: 23
+  env_state:
+    feedback: You pick up the orange bell pepper from the ground.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife on the floor.
+    inventory: 'You are carrying: a chopped fried orange bell pepper, a chopped roasted
+      purple potato, a chopped fried yellow apple, a sliced fried white tuna and a
+      diced fried red hot pepper.'
+    items: 5
+    score: 10
+    reward: 0.8333333333333334
+    is_done: false
+  agent_state:
+    summary: take chopped fried orange bell pepper → inventory += chopped fried orange
+      bell pepper
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [x] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [x] Chop the yellow apple with the knife
+      - [ ] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [x] Drop the knife
+        - [x] Cook the yellow apple with the stove
+        - [x] Take the purple potato
+        - [x] Take the orange bell pepper
+        - [ ] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: 'orange bell pepper: location = inventory, state = {chopped, fried}'
+    thought: All recipe ingredients are now correctly prepared and in inventory, and
+      the next recipe step is to combine them; with full inventory and no further
+      prep needed, the best move is to prepare the meal now.
+    action: prepare meal
+- step_id: 24
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 11
+    reward: 0.9166666666666666
+    is_done: false
+  agent_state:
+    summary: prepare meal → inventory += meal; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [x] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [x] Chop the yellow apple with the knife
+      - [x] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [x] Drop the knife
+        - [x] Cook the yellow apple with the stove
+        - [x] Take the purple potato
+        - [x] Take the orange bell pepper
+        - [x] Prepare meal
+      - [ ] Eat the meal
+        - [ ] Eat meal
+    memory: |-
+      yellow apple:
+      orange bell pepper:
+      purple potato:
+      white tuna:
+      red hot pepper:
+      meal: location = inventory
+    thought: The meal is prepared and in inventory, and the only remaining task is
+      to eat it to finish the objective.
+    action: eat meal
+- step_id: 25
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 12 out of a possible 12, in 24 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You find yourself in a kitchen. A standard kind of place. You begin
+      to take stock of what's in the room. You make out a closed fridge. You can see
+      a closed oven. You make out a table. You see a cookbook on the table. You can
+      make out a counter. On the counter you can see a raw yellow potato. Hmmm...
+      what else, what else? You see a stove! The stove is conventional. Looks like
+      someone's already been here and taken everything off it, though. Hm. Oh well
+      There is a knife on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 12
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: eat meal → inventory -= meal; score += 1
+    plan: |-
+      - [x] Read the cookbook
+        - [x] Examine the cookbook
+      - [x] Free inventory space
+        - [x] Drop the yellow apple
+      - [x] Gather and prepare the required ingredients
+        - [x] Take the knife
+        - [x] Chop the orange bell pepper with the knife
+        - [x] Chop the purple potato with the knife
+        - [x] Dice the red hot pepper with the knife
+        - [x] Slice the white tuna with the knife
+        - [x] Drop the knife
+        - [x] Take the yellow apple
+        - [x] Drop the orange bell pepper
+        - [x] Take the knife
+        - [x] Drop the purple potato
+        - [x] Chop the yellow apple with the knife
+      - [x] Cook the meal
+        - [x] Cook the orange bell pepper with the stove
+        - [x] Cook the purple potato with the oven
+        - [x] Cook the red hot pepper with the stove
+        - [x] Cook the white tuna with the stove
+        - [x] Drop the knife
+        - [x] Cook the yellow apple with the stove
+        - [x] Take the purple potato
+        - [x] Take the orange bell pepper
+        - [x] Prepare meal
+      - [x] Eat the meal
+        - [x] Eat meal
+    memory: 'meal: location = eaten'
+    thought: The task is complete, score is maxed, and the game is prompting for QUIT/RESTART
+      options after the ending, so the correct next action is to quit.
+    action: quit

@@ -1,0 +1,34 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 81
+Environment:
+  Location: Driveway
+  Description: Well, here we are in the driveway. I guess you better just go and list everything you see here. There is a closed fiberglass door leading north. You need an exit without a door? You should try going east.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: I need to reach the kitchen and read the cookbook for the recipe. From the driveway, the description suggests going east as the way forward.
+Action: go east
+
+--- user ---
+Step: 2 of 81
+Environment:
+  Feedback: You arrive in a street. An ordinary one. There is a closed sliding door leading east. There is an exit to the west.
+  Location: Street
+  Description: You arrive in a street. An ordinary one. There is a closed sliding door leading east. There is an exit to the west.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+Thought: The kitchen is likely inside the house, and the only forward path here is through the sliding door to the east, so I should open it.
+Action: open sliding door
+

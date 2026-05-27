@@ -1,0 +1,27 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = kitchen
+  Step 2: examine cookbook → failure = recipe revealed
+
+Step: 2 of 20
+Agent:
+  Thought: The recipe only needs the red hot pepper, but to dice it I first need the knife; with capacity 1 I should pick up the knife now, expecting to swap items as needed later for dicing and frying.
+  Action: take knife from counter
+
+Step: 3 of 20
+Environment:
+  Feedback: You take the knife from the counter.
+  Location: Kitchen
+  Description: You make another one of your grand eccentric entrances into a kitchen. What's that over there? It looks like it's a fridge, so there's that. You see an oven. You see a table. I guess it's true what they say, if you're looking for a table, go to TextWorld. You see a cookbook on the table. You can make out a counter. The counter is vast. On the counter you can make out a red hot pepper, a red onion and an orange bell pepper. You make out a stove. Make a note of this, you might have to put stuff on or in it later on. Unfortunately, there isn't a thing on it. It would have been so cool if there was stuff on the stove.
+  Inventory: You are carrying: a knife.
+  Capacity: 1 of 1 items
+  Score: 0 of 5
+  Done: False
+
+
+
+--- assistant ---
+take knife from counter → inventory += knife
+

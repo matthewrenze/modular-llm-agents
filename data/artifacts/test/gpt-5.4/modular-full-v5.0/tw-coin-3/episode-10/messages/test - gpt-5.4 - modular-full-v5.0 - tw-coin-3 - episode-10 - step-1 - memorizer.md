@@ -1,0 +1,21 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First of all, venture north. Once you manage that, make an attempt to move north. And then, make an attempt to go west. Following that, make an attempt to head west. After that, make an effort to go to the south. With that done, make an attempt to go to the west. With that accomplished, attempt to go west. And then, move west. If you can succeed at that, make an attempt to venture north. After that, retrieve the coin from the floor of the studio. And once you've done that, you win!
+
+History: N/A
+
+Memories: N/A
+
+Step: 1 of 20
+Environment:
+  Location: Closet
+  Description: Look around you. Take it all in. It's not every day someone gets to be in a closet. You start to take note of what's in the room. There is an exit to the east. Don't worry, it is unblocked. There is an unguarded exit to the north. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+closet: rooms = {north = ?, east = ?, west = ?}
+

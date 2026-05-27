@@ -1,0 +1,133 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 5
+  max_steps: 20
+  max_items: 10
+  max_score: 3
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You have moved into the most ordinary of all possible kitchens. You
+      can make out a fridge. If you haven't noticed it already, there seems to be
+      something there by the wall, it's an oven. You see a table. The table is massive.
+      But the thing is empty. You can make out a counter. What a coincidence, weren't
+      you just thinking about a counter? You see a roasted red potato, a red onion,
+      a raw yellow potato and a cookbook on the counter. Look over there! a stove.
+      Wow, isn't TextWorld just the best? But the thing is empty, unfortunately.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the required meal, I should first read the cookbook on the counter
+      to learn the recipe and required preparation steps.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: red potato Directions: roast
+      the red potato prepare meal'
+    location: Kitchen
+    description: You have moved into the most ordinary of all possible kitchens. You
+      can make out a fridge. If you haven't noticed it already, there seems to be
+      something there by the wall, it's an oven. You see a table. The table is massive.
+      But the thing is empty. You can make out a counter. What a coincidence, weren't
+      you just thinking about a counter? You see a roasted red potato, a red onion,
+      a raw yellow potato and a cookbook on the counter. Look over there! a stove.
+      Wow, isn't TextWorld just the best? But the thing is empty, unfortunately.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe needs a red potato roasted, and there is already a roasted
+      red potato on the counter, so I should take it.
+    action: take roasted red potato from counter
+- step_id: 3
+  env_state:
+    feedback: You take the red potato from the counter. Your score has just gone up
+      by one point.
+    location: Kitchen
+    description: You have moved into the most ordinary of all possible kitchens. You
+      can make out a fridge. If you haven't noticed it already, there seems to be
+      something there by the wall, it's an oven. You see a table. The table is massive.
+      But the thing is empty. You can make out a counter. What a coincidence, weren't
+      you just thinking about a counter? You see a red onion, a raw yellow potato
+      and a cookbook on the counter. Look over there! a stove. Wow, isn't TextWorld
+      just the best? But the thing is empty, unfortunately.
+    inventory: 'You are carrying: a roasted red potato.'
+    items: 1
+    score: 1
+    reward: 0.3333333333333333
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I have the required prepared ingredient, so the next step is to combine
+      it into the dish by preparing the meal.
+    action: prepare meal
+- step_id: 4
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You have moved into the most ordinary of all possible kitchens. You
+      can make out a fridge. If you haven't noticed it already, there seems to be
+      something there by the wall, it's an oven. You see a table. The table is massive.
+      But the thing is empty. You can make out a counter. What a coincidence, weren't
+      you just thinking about a counter? You see a red onion, a raw yellow potato
+      and a cookbook on the counter. Look over there! a stove. Wow, isn't TextWorld
+      just the best? But the thing is empty, unfortunately.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 2
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared and the goal says to enjoy it, so I should eat the
+      meal now.
+    action: eat meal
+- step_id: 5
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 3 out of a possible 3, in 5 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You have moved into the most ordinary of all possible kitchens. You
+      can make out a fridge. If you haven't noticed it already, there seems to be
+      something there by the wall, it's an oven. You see a table. The table is massive.
+      But the thing is empty. You can make out a counter. What a coincidence, weren't
+      you just thinking about a counter? You see a red onion, a raw yellow potato
+      and a cookbook on the counter. Look over there! a stove. Wow, isn't TextWorld
+      just the best? But the thing is empty, unfortunately.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 3
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task with full score, so I should quit the game.
+    action: quit

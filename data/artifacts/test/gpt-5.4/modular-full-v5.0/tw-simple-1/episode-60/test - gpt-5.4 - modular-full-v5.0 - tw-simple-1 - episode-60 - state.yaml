@@ -1,0 +1,416 @@
+task_state:
+  task: Welcome to TextWorld! First of all, you could, like, look and see that the
+    chest drawer in the bedroom is open. After that, take the old key from the chest
+    drawer. And then, assure that the wooden door is unlocked. Then, ensure that the
+    wooden door is open. After that, head east. And then, assure that the refrigerator
+    is wide open. Once you have opened the refrigerator, retrieve the milk from the
+    refrigerator. After you have picked up the milk, place the milk on the stove.
+    That's it!
+  step_id: 10
+  max_steps: 20
+  max_items: 10
+  max_score: 3
+  max_reward: 1.0
+  success: true
+plan: "- [x] Prepare access to the kitchen\n  - [x] Open the chest drawer\n  - [x]\
+  \ Take the old key from the chest drawer\n  - [x] Unlock the wooden door with the\
+  \ old key\n  - [x] Open the wooden door\n  - [x] Go east\n- [x] Retrieve the milk\n\
+  \  - [x] Open the refrigerator\n  - [x] Take the milk from the refrigerator\n- [x]\
+  \ Place the milk on the stove\n  - [x] Put the milk on the stove"
+memories:
+  bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+  wooden door: location = bedroom, direction = east, state = open
+  chest drawer: location = bedroom, state = open
+  old key: location = inventory
+  kitchen: rooms = {west = bedroom, north = ?, south = ?, east = ?}, doors = {west
+    = wooden door, east = screen door}
+  screen door: location = kitchen, direction = east, state = closed
+  refrigerator: location = kitchen, state = open
+  stove: location = kitchen
+  milk: location = {room = kitchen, on = stove}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Bedroom
+    description: You arrive in a bedroom. A typical one. You see a chest drawer. You
+      smell a great smell, and follow it to an antique trunk. There's something strange
+      about this thing being here, but you don't have time to worry about that now.
+      Oh, great. Here's a king-size bed. Looks like someone's already been here and
+      taken everything off it, though. There is a closed wooden door leading east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = bedroom
+    plan: |-
+      - [ ] Prepare access to the kitchen
+        - [ ] Take the old key from the chest drawer
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+      - [ ] Retrieve the milk
+        - [ ] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: |-
+      bedroom: rooms = {east = ?}, doors = {east = wooden door}
+      wooden door: location = bedroom, direction = east, state = {closed}
+      chest drawer: location = bedroom, state = open
+    thought: The chest drawer is already open, and the next required item is the old
+      key from it; taking the old key now advances the door-unlocking sequence needed
+      to reach the kitchen.
+    action: take old key from chest drawer
+- step_id: 2
+  env_state:
+    feedback: You can't see any such thing.
+    location: Bedroom
+    description: You arrive in a bedroom. A typical one. You see a chest drawer. You
+      smell a great smell, and follow it to an antique trunk. There's something strange
+      about this thing being here, but you don't have time to worry about that now.
+      Oh, great. Here's a king-size bed. Looks like someone's already been here and
+      taken everything off it, though. There is a closed wooden door leading east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: take old key from chest drawer → failure = can't see old key
+    plan: |-
+      - [ ] Prepare access to the kitchen
+        - [ ] Open the chest drawer
+        - [ ] Take the old key from the chest drawer
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+      - [ ] Retrieve the milk
+        - [ ] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: |-
+      wooden door: location = bedroom, direction = east, state = {closed}
+      chest drawer: location = bedroom, state = closed
+    thought: The failed take indicates the chest drawer is not open despite the task
+      wording, and the current description just lists it without saying open; since
+      the key is presumably inside, the best next step is to open the chest drawer
+      so we can then take the old key and proceed with the door.
+    action: open chest drawer
+- step_id: 3
+  env_state:
+    feedback: You open the chest drawer, revealing an old key.
+    location: Bedroom
+    description: You arrive in a bedroom. A typical one. You see a chest drawer. The
+      chest drawer contains an old key. You smell a great smell, and follow it to
+      an antique trunk. There's something strange about this thing being here, but
+      you don't have time to worry about that now. Oh, great. Here's a king-size bed.
+      Looks like someone's already been here and taken everything off it, though.
+      There is a closed wooden door leading east.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open chest drawer → chest drawer = open
+    plan: |-
+      - [ ] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [ ] Take the old key from the chest drawer
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+      - [ ] Retrieve the milk
+        - [ ] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: |-
+      chest drawer: location = bedroom, state = open
+      old key: location = {room = bedroom, in = chest drawer}
+    thought: The chest drawer is open and the old key is visible inside it; to progress
+      toward unlocking and opening the wooden door east, the best next step is to
+      take the old key from the chest drawer.
+    action: take old key from chest drawer
+- step_id: 4
+  env_state:
+    feedback: You take the old key from the chest drawer.
+    location: Bedroom
+    description: You arrive in a bedroom. A typical one. You see a chest drawer. What
+      a letdown! The chest drawer is empty! You smell a great smell, and follow it
+      to an antique trunk. There's something strange about this thing being here,
+      but you don't have time to worry about that now. Oh, great. Here's a king-size
+      bed. Looks like someone's already been here and taken everything off it, though.
+      There is a closed wooden door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: take old key from chest drawer → inventory += old key
+    plan: |-
+      - [ ] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+        - [ ] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+      - [ ] Retrieve the milk
+        - [ ] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: 'old key: location = inventory'
+    thought: I have the old key and the next required subgoal is to assure the wooden
+      door is unlocked before opening it and going east; since the bedroom’s wooden
+      door is closed and likely the one the key is for, the best next step is to unlock
+      the wooden door with the old key.
+    action: unlock wooden door with old key
+- step_id: 5
+  env_state:
+    feedback: You unlock wooden door.
+    location: Bedroom
+    description: You arrive in a bedroom. A typical one. You see a chest drawer. What
+      a letdown! The chest drawer is empty! You smell a great smell, and follow it
+      to an antique trunk. There's something strange about this thing being here,
+      but you don't have time to worry about that now. Oh, great. Here's a king-size
+      bed. Looks like someone's already been here and taken everything off it, though.
+      There is a closed wooden door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: unlock wooden door with old key → wooden door = unlocked
+    plan: |-
+      - [ ] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+        - [x] Unlock the wooden door with the old key
+        - [ ] Open the wooden door
+        - [ ] Go east
+      - [ ] Retrieve the milk
+        - [ ] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: 'wooden door: location = bedroom, direction = east, state = {closed, unlocked}'
+    thought: The wooden door is now unlocked but still closed, and the task explicitly
+      requires it to be open before going east, so the best next step is to open the
+      wooden door.
+    action: open wooden door
+- step_id: 6
+  env_state:
+    feedback: You open wooden door.
+    location: Bedroom
+    description: You arrive in a bedroom. A typical one. You see a chest drawer. What
+      a letdown! The chest drawer is empty! You smell a great smell, and follow it
+      to an antique trunk. There's something strange about this thing being here,
+      but you don't have time to worry about that now. Oh, great. Here's a king-size
+      bed. Looks like someone's already been here and taken everything off it, though.
+      There is an open wooden door leading east.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: open wooden door → wooden door = open
+    plan: |-
+      - [ ] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [ ] Go east
+      - [ ] Retrieve the milk
+        - [ ] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: 'wooden door: location = bedroom, direction = east, state = open'
+    thought: The wooden door is already open and the next required subgoal is to head
+      east, so I should go east to reach the room with the refrigerator and stove.
+    action: go east
+- step_id: 7
+  env_state:
+    feedback: You are in a kitchen. A normal kind of place. You lean against the wall,
+      inadvertently pressing a secret button. The wall opens up to reveal a refrigerator.
+      You rest your hand against a wall, but you miss the wall and fall onto a counter.
+      But the thing is empty, unfortunately. You can see a stove. You wonder idly
+      who left that here. The stove is usual. But there isn't a thing on it. Oh wow!
+      Is that what I think it is? It is! It's a kitchen island. The kitchen island
+      is ordinary. On the kitchen island you see a note. It doesn't get more TextWorld
+      than this! There is a closed screen door leading east. There is an open wooden
+      door leading west. You need an unguarded exit? You should try going north. You
+      don't like doors? Why not try going south, that entranceway is unguarded. Your
+      score has just gone up by one point.
+    location: Kitchen
+    description: You are in a kitchen. A normal kind of place. You lean against the
+      wall, inadvertently pressing a secret button. The wall opens up to reveal a
+      refrigerator. You rest your hand against a wall, but you miss the wall and fall
+      onto a counter. But the thing is empty, unfortunately. You can see a stove.
+      You wonder idly who left that here. The stove is usual. But there isn't a thing
+      on it. Oh wow! Is that what I think it is? It is! It's a kitchen island. The
+      kitchen island is ordinary. On the kitchen island you see a note. It doesn't
+      get more TextWorld than this! There is a closed screen door leading east. There
+      is an open wooden door leading west. You need an unguarded exit? You should
+      try going north. You don't like doors? Why not try going south, that entranceway
+      is unguarded.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 1
+    reward: 0.3333333333333333
+    is_done: false
+  agent_state:
+    summary: go east → location = kitchen; score += 1
+    plan: |-
+      - [x] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+      - [ ] Retrieve the milk
+        - [ ] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: |-
+      bedroom: rooms = {east = kitchen}, doors = {east = wooden door}
+      kitchen: rooms = {west = bedroom, north = ?, south = ?, east = ?}, doors = {east = screen door}
+      screen door: location = kitchen, direction = east, state = closed
+      refrigerator: location = kitchen
+      stove: location = kitchen
+      milk: location = {room = kitchen, in = refrigerator}
+    thought: We’re now in the kitchen, and the next required objective is to ensure
+      the refrigerator is open before taking the milk. The refrigerator is present
+      here, and opening it is the most direct next step toward retrieving the milk
+      and placing it on the stove.
+    action: open refrigerator
+- step_id: 8
+  env_state:
+    feedback: You open the refrigerator, revealing a milk and a lettuce.
+    location: Kitchen
+    description: You are in a kitchen. A normal kind of place. You lean against the
+      wall, inadvertently pressing a secret button. The wall opens up to reveal a
+      refrigerator. The refrigerator contains a milk and a lettuce! You rest your
+      hand against a wall, but you miss the wall and fall onto a counter. But the
+      thing is empty, unfortunately. You can see a stove. You wonder idly who left
+      that here. The stove is usual. But there isn't a thing on it. Oh wow! Is that
+      what I think it is? It is! It's a kitchen island. The kitchen island is ordinary.
+      On the kitchen island you see a note. It doesn't get more TextWorld than this!
+      There is a closed screen door leading east. There is an open wooden door leading
+      west. You need an unguarded exit? You should try going north. You don't like
+      doors? Why not try going south, that entranceway is unguarded.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 1
+    reward: 0.3333333333333333
+    is_done: false
+  agent_state:
+    summary: open refrigerator → refrigerator = open
+    plan: |-
+      - [x] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+      - [ ] Retrieve the milk
+        - [x] Open the refrigerator
+        - [ ] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: |-
+      refrigerator: location = kitchen, state = open
+      kitchen: rooms = {west = bedroom, north = ?, south = ?, east = ?}, doors = {west = wooden door, east = screen door}
+    thought: The refrigerator is open and the milk is visible inside it, so the next
+      step is to take the milk from the refrigerator; after that, we can place it
+      on the stove to finish.
+    action: take milk from refrigerator
+- step_id: 9
+  env_state:
+    feedback: You take the milk from the refrigerator. Your score has just gone up
+      by one point.
+    location: Kitchen
+    description: You are in a kitchen. A normal kind of place. You lean against the
+      wall, inadvertently pressing a secret button. The wall opens up to reveal a
+      refrigerator. The refrigerator contains a lettuce! You rest your hand against
+      a wall, but you miss the wall and fall onto a counter. But the thing is empty,
+      unfortunately. You can see a stove. You wonder idly who left that here. The
+      stove is usual. But there isn't a thing on it. Oh wow! Is that what I think
+      it is? It is! It's a kitchen island. The kitchen island is ordinary. On the
+      kitchen island you see a note. It doesn't get more TextWorld than this! There
+      is a closed screen door leading east. There is an open wooden door leading west.
+      You need an unguarded exit? You should try going north. You don't like doors?
+      Why not try going south, that entranceway is unguarded.
+    inventory: 'You are carrying: a milk and an old key.'
+    items: 2
+    score: 2
+    reward: 0.6666666666666666
+    is_done: false
+  agent_state:
+    summary: take milk from refrigerator → inventory += milk; score += 1
+    plan: |-
+      - [x] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+      - [x] Retrieve the milk
+        - [x] Open the refrigerator
+        - [x] Take the milk from the refrigerator
+      - [ ] Place the milk on the stove
+        - [ ] Put the milk on the stove
+    memory: 'milk: location = inventory'
+    thought: The milk is already in inventory and the stove is present in the kitchen,
+      so the final required step is to place the milk on the stove now.
+    action: put milk on stove
+- step_id: 10
+  env_state:
+    feedback: You put the milk on the stove. Your score has just gone up by one point.
+      *** The End *** You scored 3 out of a possible 3, in 9 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You are in a kitchen. A normal kind of place. You lean against the
+      wall, inadvertently pressing a secret button. The wall opens up to reveal a
+      refrigerator. The refrigerator contains a lettuce! You rest your hand against
+      a wall, but you miss the wall and fall onto a counter. But the thing is empty,
+      unfortunately. You can see a stove. You wonder idly who left that here. The
+      stove is usual. On the stove you can see a milk. Oh wow! Is that what I think
+      it is? It is! It's a kitchen island. The kitchen island is ordinary. On the
+      kitchen island you see a note. It doesn't get more TextWorld than this! There
+      is a closed screen door leading east. There is an open wooden door leading west.
+      You need an unguarded exit? You should try going north. You don't like doors?
+      Why not try going south, that entranceway is unguarded.
+    inventory: 'You are carrying: an old key.'
+    items: 1
+    score: 3
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: put milk on stove → inventory -= milk; score += 1
+    plan: |-
+      - [x] Prepare access to the kitchen
+        - [x] Open the chest drawer
+        - [x] Take the old key from the chest drawer
+        - [x] Unlock the wooden door with the old key
+        - [x] Open the wooden door
+        - [x] Go east
+      - [x] Retrieve the milk
+        - [x] Open the refrigerator
+        - [x] Take the milk from the refrigerator
+      - [x] Place the milk on the stove
+        - [x] Put the milk on the stove
+    memory: 'milk: location = {room = kitchen, on = stove}'
+    thought: The task is complete with full score and the game is prompting for an
+      end-of-episode choice, so the best next action is to quit.
+    action: quit

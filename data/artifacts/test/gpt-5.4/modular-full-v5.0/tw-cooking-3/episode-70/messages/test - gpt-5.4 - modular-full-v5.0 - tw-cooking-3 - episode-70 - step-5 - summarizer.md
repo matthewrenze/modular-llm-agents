@@ -1,0 +1,29 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+
+History:
+  Step 1: start → location = driveway
+  Step 2: open fiberglass door → fiberglass door = open
+  Step 3: go east → location = street
+  Step 4: open sliding door → sliding door = open
+
+Step: 4 of 81
+Agent:
+  Thought: The sliding door is now open, so the next productive step is to go east through it to continue searching for the kitchen; reading the cookbook is essential before deciding which ingredients or tools to keep, especially since inventory is already overloaded.
+  Action: go east
+
+Step: 5 of 81
+Environment:
+  Feedback: You arrive in a supermarket. A typical kind of place. You can make out a showcase. You wonder idly who left that here. But there isn't a thing on it. You move on, clearly upset by your TextWorld experience. There is an open sliding door leading west.
+  Location: Supermarket
+  Description: You arrive in a supermarket. A typical kind of place. You can make out a showcase. You wonder idly who left that here. But there isn't a thing on it. You move on, clearly upset by your TextWorld experience. There is an open sliding door leading west.
+  Inventory: You are carrying: a yellow bell pepper, a raw purple potato, a raw white tuna, a yellow apple, a white onion, a yellow onion, a red apple and an orange bell pepper.
+  Capacity: 8 of 5 items
+  Score: 0 of 14
+  Done: False
+
+
+
+--- assistant ---
+go east → location = supermarket
+

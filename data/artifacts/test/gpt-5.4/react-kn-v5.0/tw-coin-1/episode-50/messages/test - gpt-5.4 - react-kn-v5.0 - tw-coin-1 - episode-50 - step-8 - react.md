@@ -1,0 +1,136 @@
+--- user ---
+Task: I hope you're ready to go into rooms and interact with objects, because you've just entered TextWorld! Here is how to play! First off, head north. Then, go west. Following that, go south. Okay, and then, try to go to the west. After that, try to take a trip north. With that over with, try to move north. After that, go east. After that, go east. And then, try to go north. After that, head east. If you can succeed at that, take a trip south. And then, take a trip west. And then, make an attempt to go south. After that, attempt to travel south. With that accomplished, venture south. Once you get around to doing that, travel east. That done, travel east. If you can succeed at that, attempt to go to the east. And then, make an attempt to head north. And then, try to move north. Following that, attempt to venture east. Next, make an effort to take a trip south. Then, take a trip south. Okay, and then, try to head south. And then, travel east. And then, move north. With that accomplished, attempt to take a trip north. Okay, and then, take a trip west. After that, go to the north. After that, try to venture east. Then, make an effort to go south. After that, go east. If you can manage that, go north. And then, make an attempt to head north. And then, try to travel east. Okay, and then, attempt to go to the east. Next, take a trip south. If you can do that, go west. Once you get around to doing that, go to the west. With that over with, try to take a trip west. And then, make an effort to move west. And then, take a trip north. With that accomplished, make an attempt to venture west. After that, travel north. Once you finish that, head north. With that done, venture north. With that done, head west. Following that, make an effort to go to the south. After that, make an attempt to go west. Then, pick-up the coin from the floor of the forgotten closet. That's it!
+Step: 1 of 75
+Environment:
+  Location: Sweaty Scullery
+  Description: You've just shown up in a sweaty scullery. You begin looking for stuff. You need an unguarded exit? You should try going north.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The task gives an exact navigation path and begins by going north from the Sweaty Scullery.
+Action: go north
+
+--- user ---
+Step: 2 of 75
+Environment:
+  Feedback: You've entered a basement. There is an unguarded exit to the south. You need an unguarded exit? You should try going west.
+  Location: Basement
+  Description: You've entered a basement. There is an unguarded exit to the south. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the given route, the next move from the basement is to go west.
+Action: go west
+
+--- user ---
+Step: 3 of 75
+Environment:
+  Feedback: Well, here we are in the chamber. You need an unblocked exit? You should try going east. There is an unguarded exit to the south.
+  Location: Chamber
+  Description: Well, here we are in the chamber. You need an unblocked exit? You should try going east. There is an unguarded exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The prescribed path now says to go south from the chamber.
+Action: go south
+
+--- user ---
+Step: 4 of 75
+Environment:
+  Feedback: You arrive in a sauna. An ordinary one. You decide to just list off a complete list of everything you see in the room, because hey, why not? You need an unblocked exit? You should try going north. There is an unblocked exit to the west.
+  Location: Sauna
+  Description: You arrive in a sauna. An ordinary one. You decide to just list off a complete list of everything you see in the room, because hey, why not? You need an unblocked exit? You should try going north. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instructed move is to go west from the sauna.
+Action: go west
+
+--- user ---
+Step: 5 of 75
+Environment:
+  Feedback: You've entered a kitchenette. Okay, just remember what you're here to do, and everything will go great. There is an unguarded exit to the east. There is an exit to the north. Don't worry, it is unblocked.
+  Location: Kitchenette
+  Description: You've entered a kitchenette. Okay, just remember what you're here to do, and everything will go great. There is an unguarded exit to the east. There is an exit to the north. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: According to the route, from the kitchenette I should go north next.
+Action: go north
+
+--- user ---
+Step: 6 of 75
+Environment:
+  Feedback: You arrive in a playroom. An usual kind of place. The room seems oddly familiar, as though it were only superficially different from the other rooms in the building. You need an unblocked exit? You should try going north. There is an unguarded exit to the south.
+  Location: Playroom
+  Description: You arrive in a playroom. An usual kind of place. The room seems oddly familiar, as though it were only superficially different from the other rooms in the building. You need an unblocked exit? You should try going north. There is an unguarded exit to the south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next step in the provided sequence is to go north from the playroom.
+Action: go north
+
+--- user ---
+Step: 7 of 75
+Environment:
+  Feedback: Well, here we are in the washroom. The room seems oddly familiar, as though it were only superficially different from the other rooms in the building. You don't like doors? Why not try going east, that entranceway is unguarded. You need an unblocked exit? You should try going south.
+  Location: Washroom
+  Description: Well, here we are in the washroom. The room seems oddly familiar, as though it were only superficially different from the other rooms in the building. You don't like doors? Why not try going east, that entranceway is unguarded. You need an unblocked exit? You should try going south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: Following the route exactly, the next move from the washroom is east.
+Action: go east
+
+--- user ---
+Step: 8 of 75
+Environment:
+  Feedback: Welcome to the forgotten basement. You need an unguarded exit? You should try going east. There is an unguarded exit to the west.
+  Location: Forgotten Basement
+  Description: Welcome to the forgotten basement. You need an unguarded exit? You should try going east. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The instructions say to go east again from the forgotten basement.
+Action: go east
+

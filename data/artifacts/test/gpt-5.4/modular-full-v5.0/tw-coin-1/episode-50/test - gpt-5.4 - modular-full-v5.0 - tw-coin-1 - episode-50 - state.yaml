@@ -1,0 +1,4124 @@
+task_state:
+  task: I hope you're ready to go into rooms and interact with objects, because you've
+    just entered TextWorld! Here is how to play! First off, head north. Then, go west.
+    Following that, go south. Okay, and then, try to go to the west. After that, try
+    to take a trip north. With that over with, try to move north. After that, go east.
+    After that, go east. And then, try to go north. After that, head east. If you
+    can succeed at that, take a trip south. And then, take a trip west. And then,
+    make an attempt to go south. After that, attempt to travel south. With that accomplished,
+    venture south. Once you get around to doing that, travel east. That done, travel
+    east. If you can succeed at that, attempt to go to the east. And then, make an
+    attempt to head north. And then, try to move north. Following that, attempt to
+    venture east. Next, make an effort to take a trip south. Then, take a trip south.
+    Okay, and then, try to head south. And then, travel east. And then, move north.
+    With that accomplished, attempt to take a trip north. Okay, and then, take a trip
+    west. After that, go to the north. After that, try to venture east. Then, make
+    an effort to go south. After that, go east. If you can manage that, go north.
+    And then, make an attempt to head north. And then, try to travel east. Okay, and
+    then, attempt to go to the east. Next, take a trip south. If you can do that,
+    go west. Once you get around to doing that, go to the west. With that over with,
+    try to take a trip west. And then, make an effort to move west. And then, take
+    a trip north. With that accomplished, make an attempt to venture west. After that,
+    travel north. Once you finish that, head north. With that done, venture north.
+    With that done, head west. Following that, make an effort to go to the south.
+    After that, make an attempt to go west. Then, pick-up the coin from the floor
+    of the forgotten closet. That's it!
+  step_id: 53
+  max_steps: 75
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Follow the route to the forgotten closet\n  - [x] Go north\n  - [x] Go\
+  \ west\n  - [x] Go south\n  - [x] Go west\n  - [x] Go north\n  - [x] Go north\n\
+  \  - [x] Go east\n  - [x] Go east\n  - [x] Go north\n  - [x] Go east\n  - [x] Go\
+  \ south\n  - [x] Go west\n  - [x] Go south\n  - [x] Go south\n  - [x] Go south\n\
+  \  - [x] Go east\n  - [x] Go east\n  - [x] Go east\n  - [x] Go north\n  - [x] Go\
+  \ north\n  - [x] Go east\n  - [x] Go south\n  - [x] Go south\n  - [x] Go south\n\
+  \  - [x] Go east\n  - [x] Go north\n  - [x] Go north\n  - [x] Go west\n  - [x] Go\
+  \ north\n  - [x] Go east\n  - [x] Go south\n  - [x] Go east\n  - [x] Go north\n\
+  \  - [x] Go north\n  - [x] Go east\n  - [x] Go east\n  - [x] Go south\n  - [x] Go\
+  \ west\n  - [x] Go west\n  - [x] Go west\n  - [x] Go west\n  - [x] Go north\n  -\
+  \ [x] Go west\n  - [x] Go north\n  - [x] Go north\n  - [x] Go north\n  - [x] Go\
+  \ west\n  - [x] Go south\n  - [x] Go west\n- [x] Take the coin in the forgotten\
+  \ closet\n  - [x] Take the coin from the floor"
+memories:
+  sweaty scullery: rooms = {north = basement}
+  basement: rooms = {south = sweaty scullery, west = chamber}
+  chamber: rooms = {east = basement, south = sauna, north = ?}
+  sauna: rooms = {north = chamber, west = kitchenette}
+  kitchenette: rooms = {east = ?, north = playroom, west = sauna}
+  playroom: rooms = {north = washroom, south = kitchenette}
+  washroom: rooms = {east = forgotten basement, south = ?, west = playroom}
+  forgotten basement: rooms = {east = washroom, west = cramped spare room}
+  cramped spare room: rooms = {north = cellar, west = ?, east = forgotten basement}
+  cellar: rooms = {east = cramped spare room, south = ?, north = laundry place}
+  laundry place: rooms = {south = cellar, east = garage, west = ?}
+  garage: rooms = {south = laundry place, north = attic, west = ?}
+  attic: rooms = {east = ?, south = garage, north = laundromat}
+  laundromat: rooms = {north = dish-pit, south = attic}
+  dish-pit: rooms = {north = ?, east = cookhouse, south = laundromat}
+  cookhouse: rooms = {east = bedroom, west = dish-pit}
+  bedroom: rooms = {east = vault, west = cookhouse}
+  vault: rooms = {north = gloomy attic, west = bedroom}
+  gloomy attic: rooms = {south = vault, east = cookery}
+  cookery: rooms = {west = gloomy attic, east = workshop, south = ?}
+  workshop: rooms = {west = ?, south = bar, north = bathroom}
+  bathroom: rooms = {north = bar, south = workshop}
+  bar: rooms = {north = scullery, south = bathroom}
+  scullery: rooms = {east = pantry, north = ?}
+  pantry: rooms = {north = steamy scullery, west = scullery}
+  steamy scullery: rooms = {north = canteen, south = pantry}
+  canteen: rooms = {south = steamy scullery, west = kitchen}
+  kitchen: rooms = {south = ?, north = ?, east = canteen}
+  closet: rooms = {east = ?, south = ?}
+  balmy cookhouse: rooms = {north = upsettingly hot canteen, east = office}
+  office: rooms = {north = bedchamber, west = balmy cookhouse}
+  stuffed cellar: rooms = {north = ?, south = ?}
+  bedchamber: rooms = {east = recreation zone, south = office}
+  recreation zone: rooms = {east = ?, west = bedchamber}
+  spare room: rooms = {south = pantry, west = recreation zone}
+  spacious cellar: rooms = {east = cubicle, west = ?}
+  cubicle: rooms = {east = study, west = spacious cellar}
+  study: rooms = {east = cubicle, west = lounge}
+  lounge: rooms = {east = study, north = ?, west = ?}
+  shower: rooms = {south = ?, west = ?}
+  forgotten spare room: rooms = {north = studio, east = ?}
+  studio: rooms = {north = ?, south = forgotten spare room}
+  spotless washroom: rooms = {north = steam room, south = ?}
+  steam room: rooms = {south = spotless washroom, west = restroom}
+  restroom: rooms = {east = steam room, south = ?}
+  steamy canteen: rooms = {north = forgotten closet, west = ?}
+  forgotten closet: rooms = {east = ?, south = steamy canteen}
+  coin: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Sweaty Scullery
+    description: You've just shown up in a sweaty scullery. You begin looking for
+      stuff. You need an unguarded exit? You should try going north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = sweaty scullery
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'sweaty scullery: rooms = {north = ?}'
+    thought: The task is purely to follow the given route step by step to reach the
+      forgotten closet, and at step 1 I'm in the sweaty scullery where the description
+      explicitly says the exit is north, matching the first planned move, so the best
+      next action is to go north.
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You've entered a basement. There is an unguarded exit to the south.
+      You need an unguarded exit? You should try going west.
+    location: Basement
+    description: You've entered a basement. There is an unguarded exit to the south.
+      You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = basement
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      sweaty scullery: rooms = {north = basement}
+      basement: rooms = {south = sweaty scullery, west = ?}
+    thought: The route is being followed correctly and the current room text explicitly
+      says west is the next unguarded exit, so continue with the prescribed path by
+      going west.
+    action: go west
+- step_id: 3
+  env_state:
+    feedback: Well, here we are in the chamber. You need an unblocked exit? You should
+      try going east. There is an unguarded exit to the south.
+    location: Chamber
+    description: Well, here we are in the chamber. You need an unblocked exit? You
+      should try going east. There is an unguarded exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = chamber
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      basement: rooms = {south = sweaty scullery, west = chamber}
+      chamber: rooms = {east = basement, south = ?, north = ?}
+    thought: The task is purely to follow the fixed navigation sequence, and after
+      completing north then west, the next required move from the chamber is south;
+      the room description also confirms there is an unguarded exit to the south,
+      so continue by going south.
+    action: go south
+- step_id: 4
+  env_state:
+    feedback: You arrive in a sauna. An ordinary one. You decide to just list off
+      a complete list of everything you see in the room, because hey, why not? You
+      need an unblocked exit? You should try going north. There is an unblocked exit
+      to the west.
+    location: Sauna
+    description: You arrive in a sauna. An ordinary one. You decide to just list off
+      a complete list of everything you see in the room, because hey, why not? You
+      need an unblocked exit? You should try going north. There is an unblocked exit
+      to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = sauna
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      sauna: rooms = {north = ?, west = ?, north = chamber}
+      chamber: rooms = {east = basement, south = sauna, north = ?}
+    thought: The fixed route says the move after south is west, and the sauna description
+      confirms there is an unblocked exit to the west, so continue the navigation
+      sequence by going west.
+    action: go west
+- step_id: 5
+  env_state:
+    feedback: You've entered a kitchenette. Okay, just remember what you're here to
+      do, and everything will go great. There is an unguarded exit to the east. There
+      is an exit to the north. Don't worry, it is unblocked.
+    location: Kitchenette
+    description: You've entered a kitchenette. Okay, just remember what you're here
+      to do, and everything will go great. There is an unguarded exit to the east.
+      There is an exit to the north. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = kitchenette
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      sauna: rooms = {north = chamber, west = kitchenette}
+      kitchenette: rooms = {east = ?, north = ?, west = sauna}
+    thought: The route is predetermined and we've completed the first four moves;
+      from the kitchenette the next instructed move is north, and the description
+      confirms north is unblocked, so continue by going north.
+    action: go north
+- step_id: 6
+  env_state:
+    feedback: You arrive in a playroom. An usual kind of place. The room seems oddly
+      familiar, as though it were only superficially different from the other rooms
+      in the building. You need an unblocked exit? You should try going north. There
+      is an unguarded exit to the south.
+    location: Playroom
+    description: You arrive in a playroom. An usual kind of place. The room seems
+      oddly familiar, as though it were only superficially different from the other
+      rooms in the building. You need an unblocked exit? You should try going north.
+      There is an unguarded exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = playroom
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      playroom: rooms = {north = ?, south = kitchenette}
+      kitchenette: rooms = {east = ?, north = playroom, west = sauna}
+    thought: We are following a fixed route, and from the playroom the next instructed
+      move is another north; the room description explicitly says north is available,
+      so the best next action is to continue north.
+    action: go north
+- step_id: 7
+  env_state:
+    feedback: Well, here we are in the washroom. The room seems oddly familiar, as
+      though it were only superficially different from the other rooms in the building.
+      You don't like doors? Why not try going east, that entranceway is unguarded.
+      You need an unblocked exit? You should try going south.
+    location: Washroom
+    description: Well, here we are in the washroom. The room seems oddly familiar,
+      as though it were only superficially different from the other rooms in the building.
+      You don't like doors? Why not try going east, that entranceway is unguarded.
+      You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = washroom
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      playroom: rooms = {north = washroom, south = kitchenette}
+      washroom: rooms = {east = ?, south = ?, south = ?, west = playroom}
+    thought: We are on the scripted path and have completed the two consecutive north
+      moves; in the washroom the next instructed move is east, and the description
+      confirms east is available, so the best next action is to go east.
+    action: go east
+- step_id: 8
+  env_state:
+    feedback: Welcome to the forgotten basement. You need an unguarded exit? You should
+      try going east. There is an unguarded exit to the west.
+    location: Forgotten Basement
+    description: Welcome to the forgotten basement. You need an unguarded exit? You
+      should try going east. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = forgotten basement
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      forgotten basement: rooms = {east = washroom, west = ?}
+      washroom: rooms = {east = forgotten basement, south = ?, west = playroom}
+    thought: We are still following the prescribed route; from the forgotten basement
+      the next listed move after the previous east is another east, and the room description
+      explicitly says east is available, so the best next action is to continue east.
+    action: go east
+- step_id: 9
+  env_state:
+    feedback: You find yourself in a spare room. A cramped one. You don't like doors?
+      Why not try going north, that entranceway is unblocked. There is an exit to
+      the west. Don't worry, it is unguarded.
+    location: Cramped Spare Room
+    description: You find yourself in a spare room. A cramped one. You don't like
+      doors? Why not try going north, that entranceway is unblocked. There is an exit
+      to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = cramped spare room
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      forgotten basement: rooms = {east = washroom, west = cramped spare room}
+      cramped spare room: rooms = {north = ?, west = ?, east = forgotten basement}
+    thought: We should keep following the exact scripted route; after the two east
+      moves, the next required move is north, and the current cramped spare room description
+      confirms a north exit is available, so proceeding north is the best next step.
+    action: go north
+- step_id: 10
+  env_state:
+    feedback: You are in a cellar. An usual kind of place. There is an unblocked exit
+      to the east. There is an unguarded exit to the south.
+    location: Cellar
+    description: You are in a cellar. An usual kind of place. There is an unblocked
+      exit to the east. There is an unguarded exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cellar
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      cellar: rooms = {east = cramped spare room, south = ?}
+      cramped spare room: rooms = {north = cellar, west = ?, east = forgotten basement}
+    thought: We are still following the prescribed path; after reaching the cellar
+      from the cramped spare room, the next scripted move is east, and the cellar
+      description explicitly says there is an unblocked exit to the east, so the best
+      next step is to go east.
+    action: go east
+- step_id: 11
+  env_state:
+    feedback: You've entered a laundry place. You try to gain information on your
+      surroundings by using a technique you call "looking." There is an unblocked
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    location: Laundry Place
+    description: You've entered a laundry place. You try to gain information on your
+      surroundings by using a technique you call "looking." There is an unblocked
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = laundry place
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      laundry place: rooms = {south = cellar, west = ?}
+      cellar: rooms = {east = cramped spare room, south = ?, north = laundry place}
+    thought: The next scripted move after reaching this room is south; the laundry
+      place description confirms there is an unblocked exit to the south, so we should
+      continue following the route by going south.
+    action: go south
+- step_id: 12
+  env_state:
+    feedback: You've moved into an ordinary room. Your mind races to think of what
+      kind of room would be ordinary. And then it hits you. Of course. You're in the
+      garage. There is an unblocked exit to the north. You don't like doors? Why not
+      try going west, that entranceway is unblocked.
+    location: Garage
+    description: You've moved into an ordinary room. Your mind races to think of what
+      kind of room would be ordinary. And then it hits you. Of course. You're in the
+      garage. There is an unblocked exit to the north. You don't like doors? Why not
+      try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = garage
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      garage: rooms = {south = laundry place, north = ?, west = ?}
+      laundry place: rooms = {south = cellar, east = garage, west = ?}
+    thought: We should keep following the scripted path. According to the original
+      route, after step 11's south move the next move is west, and the garage description
+      confirms there is an unblocked exit to the west.
+    action: go west
+- step_id: 13
+  env_state:
+    feedback: You are in an attic. A standard kind of place. You need an unguarded
+      exit? You should try going east. There is an unguarded exit to the south.
+    location: Attic
+    description: You are in an attic. A standard kind of place. You need an unguarded
+      exit? You should try going east. There is an unguarded exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = attic
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      attic: rooms = {east = ?, south = ?}
+      garage: rooms = {south = laundry place, north = attic, west = ?}
+    thought: 'We should continue the exact scripted route: after step 11 south to
+      garage, step 12 was west to attic, so the next required move is south; the attic
+      description confirms south is available, so going south stays on plan toward
+      the forgotten closet.'
+    action: go south
+- step_id: 14
+  env_state:
+    feedback: Okay, so you're in a launderette, cool, but is it usual? You better
+      believe it is. You don't like doors? Why not try going north, that entranceway
+      is unblocked. There is an unguarded exit to the south.
+    location: Launderette
+    description: Okay, so you're in a launderette, cool, but is it usual? You better
+      believe it is. You don't like doors? Why not try going north, that entranceway
+      is unblocked. There is an unguarded exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = launderette
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      launderette: rooms = {north = ?, south = attic}
+      attic: rooms = {east = ?, south = garage, north = launderette}
+    thought: We overshot the scripted path due to a mistaken south move from attic
+      leading here; per the original route after garage we needed west to attic, then
+      south, south, south, so from the current launderette the best recovery is to
+      go south back to attic and resume the planned sequence from there.
+    action: go south
+- step_id: 15
+  env_state:
+    feedback: A laminated notice tells you that you are now in the laundromat. There
+      is an exit to the north. Don't worry, it is unguarded. There is an exit to the
+      south. Don't worry, it is unguarded.
+    location: Laundromat
+    description: A laminated notice tells you that you are now in the laundromat.
+      There is an exit to the north. Don't worry, it is unguarded. There is an exit
+      to the south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = laundromat
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Recover from the navigation mistake
+        - [ ] Go south
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      laundromat: rooms = {north = ?, south = attic}
+      attic: rooms = {east = ?, south = garage, north = laundromat}
+      launderette:
+    thought: 'We need recovery first: from the current laundromat, the only useful
+      move is south back toward the known route, because the scripted path after attic
+      required continuing southward sequence; go south now to return and resume.'
+    action: go south
+- step_id: 16
+  env_state:
+    feedback: You are in a dish-pit. You begin looking for stuff. There is an unblocked
+      exit to the east. There is an exit to the north. Don't worry, it is unblocked.
+    location: Dish-Pit
+    description: You are in a dish-pit. You begin looking for stuff. There is an unblocked
+      exit to the east. There is an exit to the north. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = dish-pit
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      laundromat: rooms = {north = dish-pit, south = attic}
+      dish-pit: rooms = {north = ?, east = ?, south = laundromat}
+    thought: We are aligned with the scripted route and have already completed the
+      second required south from the attic path by reaching the dish-pit from the
+      laundromat. The next instructed move after that south-south-south sequence is
+      east, and the dish-pit has an east exit, so we should continue east to stay
+      on route.
+    action: go north
+- step_id: 17
+  env_state:
+    feedback: A laminated notice tells you that you are now in the laundromat. There
+      is an exit to the north. Don't worry, it is unguarded. There is an exit to the
+      south. Don't worry, it is unguarded.
+    location: Laundromat
+    description: A laminated notice tells you that you are now in the laundromat.
+      There is an exit to the north. Don't worry, it is unguarded. There is an exit
+      to the south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = laundromat
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      dish-pit: rooms = {north = ?, east = ?, south = laundromat}
+      laundromat: rooms = {north = dish-pit, south = attic}
+    thought: 'The previous action was off-route: from the dish-pit, going north returned
+      us to the laundromat, which means the intended third consecutive south from
+      attic/laudromat sequence should now be completed by going south from the laundromat
+      back to the attic to realign with the scripted path before continuing with the
+      subsequent east moves.'
+    action: go south
+- step_id: 18
+  env_state:
+    feedback: You are in a dish-pit. You begin looking for stuff. There is an unblocked
+      exit to the east. There is an exit to the north. Don't worry, it is unblocked.
+    location: Dish-Pit
+    description: You are in a dish-pit. You begin looking for stuff. There is an unblocked
+      exit to the east. There is an exit to the north. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = dish-pit
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'dish-pit: rooms = {north = ?, east = ?, south = laundromat}'
+    thought: We are now correctly at the dish-pit after completing the third consecutive
+      south in the scripted route, so the next planned move is to continue with the
+      sequence by going east.
+    action: go east
+- step_id: 19
+  env_state:
+    feedback: You make another one of your grand eccentric entrances into a cookhouse.
+      You don't like doors? Why not try going east, that entranceway is unblocked.
+      There is an unblocked exit to the west.
+    location: Cookhouse
+    description: You make another one of your grand eccentric entrances into a cookhouse.
+      You don't like doors? Why not try going east, that entranceway is unblocked.
+      There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = cookhouse
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      cookhouse: rooms = {east = ?, west = dish-pit}
+      dish-pit: rooms = {north = ?, east = cookhouse, south = laundromat}
+    thought: We are on the scripted path and have completed the first east from dish-pit
+      to cookhouse; the next required move in the route is another east, so we should
+      continue east from the cookhouse.
+    action: go east
+- step_id: 20
+  env_state:
+    feedback: You are in a bedroom. An ordinary one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You need an unblocked exit? You
+      should try going west.
+    location: Bedroom
+    description: You are in a bedroom. An ordinary one. You don't like doors? Why
+      not try going east, that entranceway is unblocked. You need an unblocked exit?
+      You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = bedroom
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      bedroom: rooms = {east = ?, west = cookhouse}
+      cookhouse: rooms = {east = bedroom, west = dish-pit}
+    thought: 'From the task sequence, after the three east moves the next required
+      move is north. We are now in the bedroom after completing the third east, so
+      the best next action is to continue following the scripted route by going north.
+
+      We have completed the third east in the prescribed route and are now in the
+      bedroom; the next required step in the task sequence is to go north, so we should
+      continue north rather than explore.'
+    action: go east
+- step_id: 21
+  env_state:
+    feedback: You find yourself in a vault. A standard one. You start to take note
+      of what's in the room. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+    location: Vault
+    description: You find yourself in a vault. A standard one. You start to take note
+      of what's in the room. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = vault
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      vault: rooms = {north = ?, west = bedroom}
+      bedroom: rooms = {east = vault, west = cookhouse}
+    thought: 'We made one wrong move last step: from the bedroom the script required
+      north, but the actor went east to the vault. Since the vault has a north exit
+      and the route needs two consecutive north moves at this point, the best recovery
+      is to go north now and continue the scripted path from here.'
+    action: go north
+- step_id: 22
+  env_state:
+    feedback: You find yourself in an attic. A gloomy kind of place. You decide to
+      just list off a complete list of everything you see in the room, because hey,
+      why not? There is an unblocked exit to the north. There is an exit to the south.
+      Don't worry, it is unblocked.
+    location: Gloomy Attic
+    description: You find yourself in an attic. A gloomy kind of place. You decide
+      to just list off a complete list of everything you see in the room, because
+      hey, why not? There is an unblocked exit to the north. There is an exit to the
+      south. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = gloomy attic
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'attic: rooms = {east = ?, south = garage, north = laundromat}'
+    thought: We deviated one step earlier but recovered by going north from the vault;
+      the scripted route at this point still calls for a second consecutive north
+      move, and the current room has a north exit, so the best next action is to go
+      north again.
+    action: go north
+- step_id: 23
+  env_state:
+    feedback: Well, here we are in the cookery. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the south. Don't worry, it is unguarded.
+    location: Cookery
+    description: Well, here we are in the cookery. There is an exit to the east. Don't
+      worry, it is unblocked. There is an exit to the south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cookery
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      gloomy attic: rooms = {south = vault, east = cookery}
+      vault: rooms = {north = gloomy attic, west = bedroom}
+      cookery: rooms = {west = gloomy attic, east = ?, south = ?}
+    thought: The route says the next move after the second north is east. We are now
+      in the cookery, which has an east exit, so we should continue by going east.
+    action: go east
+- step_id: 24
+  env_state:
+    feedback: This might come as a shock to you, but you've just entered a workshop.
+      I guess you better just go and list everything you see here. You don't like
+      doors? Why not try going south, that entranceway is unguarded. There is an unblocked
+      exit to the west.
+    location: Workshop
+    description: This might come as a shock to you, but you've just entered a workshop.
+      I guess you better just go and list everything you see here. You don't like
+      doors? Why not try going south, that entranceway is unguarded. There is an unblocked
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = workshop
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      cookery: rooms = {west = gloomy attic, east = workshop, south = ?}
+      workshop: rooms = {west = ?, south = cookery}
+    thought: The scripted route has been followed correctly so far; after the last
+      completed step "go east" we are in the workshop, and the next instruction in
+      the route is "go south," which is available from here, so we should continue
+      south.
+    action: go south
+- step_id: 25
+  env_state:
+    feedback: If you're wondering why everything seems so ordinary all of a sudden,
+      it's because you've just sauntered into the bathroom. There is an exit to the
+      north. Don't worry, it is unguarded. There is an unguarded exit to the south.
+    location: Bathroom
+    description: If you're wondering why everything seems so ordinary all of a sudden,
+      it's because you've just sauntered into the bathroom. There is an exit to the
+      north. Don't worry, it is unguarded. There is an unguarded exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = bathroom
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      bathroom: rooms = {north = ?, south = workshop}
+      workshop: rooms = {west = ?, south = cookery, north = bathroom}
+    thought: We are on the scripted path and have just completed the first of three
+      consecutive south moves in this segment; from the bathroom the next instruction
+      is another go south, and the room description confirms a south exit is available,
+      so continuing south is the best next step.
+    action: go south
+- step_id: 26
+  env_state:
+    feedback: You find yourself in a bar. A normal kind of place. There is an exit
+      to the north. Don't worry, it is unblocked. You don't like doors? Why not try
+      going south, that entranceway is unblocked.
+    location: Bar
+    description: You find yourself in a bar. A normal kind of place. There is an exit
+      to the north. Don't worry, it is unblocked. You don't like doors? Why not try
+      going south, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = bar
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      bathroom: rooms = {north = bar, south = workshop}
+      bar: rooms = {north = ?, south = bathroom}
+    thought: We are still following the exact scripted route; at step 24 the instruction
+      was to go south, step 25 executed that to reach the bathroom, and the next listed
+      move is another go south. The bathroom connected north to the bar and south
+      to the workshop, and now from the bar the description confirms a south exit,
+      so continuing south is the correct recovery onto the route.
+    action: go south
+- step_id: 27
+  env_state:
+    feedback: I am stoked to announce that you are now in the scullery. You start
+      to take note of what's in the room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked.
+    location: Scullery
+    description: I am stoked to announce that you are now in the scullery. You start
+      to take note of what's in the room. There is an exit to the east. Don't worry,
+      it is unguarded. You don't like doors? Why not try going north, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = scullery
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      scullery: rooms = {east = ?, north = ?}
+      bar: rooms = {north = scullery, south = bathroom}
+      workshop: rooms = {west = ?, south = bar, north = bathroom}
+    thought: 'We have completed 24 scripted moves and are now at the scullery after
+      the corrective south. The next move in the route is step 25: go east. The scullery
+      description explicitly offers an east exit, so we should continue east to stay
+      on the instructed path toward the forgotten closet.'
+    action: go east
+- step_id: 28
+  env_state:
+    feedback: You've entered a pantry. You begin to take stock of what's here. There
+      is an unblocked exit to the north. There is an unguarded exit to the west.
+    location: Pantry
+    description: You've entered a pantry. You begin to take stock of what's here.
+      There is an unblocked exit to the north. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = pantry
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      scullery: rooms = {east = pantry, north = ?}
+      pantry: rooms = {north = ?, west = scullery}
+    thought: We are on the scripted path and have completed the east move to reach
+      the pantry; the next required move is go north, and the pantry description confirms
+      an unblocked north exit, so continuing north is the best next step.
+    action: go north
+- step_id: 29
+  env_state:
+    feedback: You have stumbled into a scullery. Not the scullery you'd expect. No,
+      this is a steamy scullery. There is an exit to the north. Don't worry, it is
+      unguarded. You need an unblocked exit? You should try going south.
+    location: Steamy Scullery
+    description: You have stumbled into a scullery. Not the scullery you'd expect.
+      No, this is a steamy scullery. There is an exit to the north. Don't worry, it
+      is unguarded. You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = steamy scullery
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      steamy scullery: rooms = {north = ?, south = pantry}
+      pantry: rooms = {north = steamy scullery, west = scullery}
+    thought: 'We should continue strictly along the scripted route: after reaching
+      the steamy scullery from the pantry, the next required move is go north, and
+      the room description confirms a north exit is available, so advancing north
+      is the best next step.'
+    action: go north
+- step_id: 30
+  env_state:
+    feedback: You find yourself in a canteen. A typical kind of place. You can barely
+      contain your excitement. There is an exit to the south. Don't worry, it is unguarded.
+      You don't like doors? Why not try going west, that entranceway is unblocked.
+    location: Canteen
+    description: You find yourself in a canteen. A typical kind of place. You can
+      barely contain your excitement. There is an exit to the south. Don't worry,
+      it is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = canteen
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      steamy scullery: rooms = {north = canteen, south = pantry}
+      canteen: rooms = {south = steamy scullery, west = ?}
+    thought: We are following a fixed navigation script, and after the completed moves
+      up to the canteen, the next required step in the route is go west; the canteen
+      description confirms a west exit is available, so the best next action is to
+      continue west.
+    action: go west
+- step_id: 31
+  env_state:
+    feedback: You arrive in a kitchen. A normal kind of place. Okay, just remember
+      what you're here to do, and everything will go great. There is an unblocked
+      exit to the east. There is an unguarded exit to the north.
+    location: Kitchen
+    description: You arrive in a kitchen. A normal kind of place. Okay, just remember
+      what you're here to do, and everything will go great. There is an unblocked
+      exit to the east. There is an unguarded exit to the north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = kitchen
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      canteen: rooms = {south = steamy scullery, west = kitchen}
+      kitchen: rooms = {south = ?, north = ?, east = canteen}
+    thought: 'We should continue the prescribed route: from the kitchen, the next
+      required move is north, and the room description confirms a north exit is available,
+      so advancing north keeps us on track toward the forgotten closet and the coin.'
+    action: go north
+- step_id: 32
+  env_state:
+    feedback: Well, here we are in a closet. You need an unguarded exit? You should
+      try going east. You need an unguarded exit? You should try going south.
+    location: Closet
+    description: Well, here we are in a closet. You need an unguarded exit? You should
+      try going east. You need an unguarded exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = closet
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'closet: rooms = {east = ?, south = ?}'
+    thought: We are at step 32 in the closet after correctly going north from the
+      kitchen; matching the prescribed route, the next move is east, and the room
+      description confirms east is available, so we should continue east to stay on
+      the path toward the forgotten closet and coin.
+    action: go east
+- step_id: 33
+  env_state:
+    feedback: You've just shown up in an upsettingly hot canteen. There is an exit
+      to the south. Don't worry, it is unblocked. You don't like doors? Why not try
+      going west, that entranceway is unblocked.
+    location: Upsettingly Hot Canteen
+    description: You've just shown up in an upsettingly hot canteen. There is an exit
+      to the south. Don't worry, it is unblocked. You don't like doors? Why not try
+      going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = upsettingly hot canteen
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'canteen: rooms = {south = steamy scullery, west = kitchen}'
+    thought: We have completed route step 31 and are now in the upsettingly hot canteen
+      after going east from the closet; the prescribed next move is south, and the
+      room description confirms south is available, so continue south to stay on the
+      route.
+    action: go south
+- step_id: 34
+  env_state:
+    feedback: You find yourself in a cookhouse. A balmy one. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unguarded.
+    location: Balmy Cookhouse
+    description: You find yourself in a cookhouse. A balmy one. You need an unblocked
+      exit? You should try going east. You don't like doors? Why not try going north,
+      that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = balmy cookhouse
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'balmy cookhouse: rooms = {north = ?, east = ?}'
+    thought: We’re at route step 31 completed and already executed the next prescribed
+      south move, landing in the balmy cookhouse. The next route instruction is to
+      go east, and the current room description explicitly says east is available,
+      so we should continue east to stay on the required path toward the forgotten
+      closet.
+    action: go east
+- step_id: 35
+  env_state:
+    feedback: You've entered an office. You need an unblocked exit? You should try
+      going north. There is an unblocked exit to the west.
+    location: Office
+    description: You've entered an office. You need an unblocked exit? You should
+      try going north. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = office
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      balmy cookhouse: rooms = {north = upsettingly hot canteen, east = office}
+      office: rooms = {north = ?, west = balmy cookhouse}
+    thought: We have correctly followed the route through the balmy cookhouse into
+      the office; according to the remaining scripted path, the next required move
+      is north, and the office description explicitly confirms north is available,
+      so continuing north is the best next step.
+    action: go north
+- step_id: 36
+  env_state:
+    feedback: Fancy seeing you here. Here, by the way, being the stuffed cellar. There
+      is an exit to the north. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going south.
+    location: Stuffed Cellar
+    description: Fancy seeing you here. Here, by the way, being the stuffed cellar.
+      There is an exit to the north. Don't worry, it is unguarded. You need an unguarded
+      exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = stuffed cellar
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'stuffed cellar: rooms = {north = ?, south = ?}'
+    thought: We are on the scripted path and have completed the first 34 moves; after
+      entering the office and then going north, we are now in the stuffed cellar,
+      so the next required move in the remaining sequence is another go north.
+    action: go north
+- step_id: 37
+  env_state:
+    feedback: You find yourself in a bedchamber. A normal kind of place. The room
+      is well lit. There is an unblocked exit to the east. There is an exit to the
+      south. Don't worry, it is unblocked.
+    location: Bedchamber
+    description: You find yourself in a bedchamber. A normal kind of place. The room
+      is well lit. There is an unblocked exit to the east. There is an exit to the
+      south. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = bedchamber
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      bedchamber: rooms = {east = ?, south = office}
+      office: rooms = {north = bedchamber, west = balmy cookhouse}
+    thought: 'We should ignore the prior mistaken room-name mismatch and continue
+      from the actual current state: at step 37 we are in the bedchamber after the
+      last successful move north, and according to the scripted route the next required
+      move is go east.'
+    action: go east
+- step_id: 38
+  env_state:
+    feedback: Well I'll be, you are in the place we're calling the recreation zone.
+      There is an exit to the east. Don't worry, it is unguarded. There is an unblocked
+      exit to the west.
+    location: Recreation Zone
+    description: Well I'll be, you are in the place we're calling the recreation zone.
+      There is an exit to the east. Don't worry, it is unguarded. There is an unblocked
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = recreation zone
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      bedchamber: rooms = {east = recreation zone, south = office}
+      recreation zone: rooms = {east = ?, west = bedchamber}
+    thought: We are on the scripted path and the last completed move was the first
+      of two consecutive east moves here; from the recreation zone the route’s next
+      required step is another go east, so we should continue east before handling
+      the following south/west sequence toward the forgotten closet.
+    action: go east
+- step_id: 39
+  env_state:
+    feedback: You are in a spare room. A typical one. You need an unguarded exit?
+      You should try going south. You need an unguarded exit? You should try going
+      west.
+    location: Spare Room
+    description: You are in a spare room. A typical one. You need an unguarded exit?
+      You should try going south. You need an unguarded exit? You should try going
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = spare room
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'spare room: rooms = {south = ?, west = ?}'
+    thought: We should keep following the scripted route exactly. From the spare room,
+      the next planned move after the two east moves is go south; the room description
+      confirms south is available, so the best next step is to head south and continue
+      toward the forgotten closet and coin.
+    action: go south
+- step_id: 40
+  env_state:
+    feedback: You arrive in a pantry. An ugly kind of place. There is an unblocked
+      exit to the north. You need an unguarded exit? You should try going west.
+    location: Ugly Pantry
+    description: You arrive in a pantry. An ugly kind of place. There is an unblocked
+      exit to the north. You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = ugly pantry
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      pantry: rooms = {north = steamy scullery, west = scullery}
+      spare room: rooms = {south = pantry, west = recreation zone}
+    thought: We are on the scripted path and just completed the south move into the
+      ugly pantry. The next remaining route step is go west; the description explicitly
+      says west is available, so we should continue west.
+    action: go west
+- step_id: 41
+  env_state:
+    feedback: You are in a cellar. A spacious kind of place. The room is well lit.
+      You need an unblocked exit? You should try going east. You need an unguarded
+      exit? You should try going west.
+    location: Spacious Cellar
+    description: You are in a cellar. A spacious kind of place. The room is well lit.
+      You need an unblocked exit? You should try going east. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = spacious cellar
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'spacious cellar: rooms = {east = ?, west = ?}'
+    thought: We are still following the scripted route; after the completed south
+      then west, the next required move is another go west, and the current cellar
+      description explicitly says west is available, so continue west.
+    action: go west
+- step_id: 42
+  env_state:
+    feedback: This might come as a shock to you, but you've just fallen into a cubicle.
+      There is an unguarded exit to the east. There is an unguarded exit to the west.
+    location: Cubicle
+    description: This might come as a shock to you, but you've just fallen into a
+      cubicle. There is an unguarded exit to the east. There is an unguarded exit
+      to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = cubicle
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      cubicle: rooms = {east = ?, west = spacious cellar}
+      spacious cellar: rooms = {east = cubicle, west = ?}
+    thought: We must keep following the scripted path exactly; per the plan, from
+      the cubicle the next required move is go west, and the description confirms
+      west is available, so continue west.
+    action: go west
+- step_id: 43
+  env_state:
+    feedback: You arrive in a study. An ordinary kind of place. There is an unblocked
+      exit to the east. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Study
+    description: You arrive in a study. An ordinary kind of place. There is an unblocked
+      exit to the east. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = study
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      study: rooms = {east = cubicle, west = ?}
+      cubicle: rooms = {east = study, west = spacious cellar}
+    thought: 'We need only reasoning single line.
+
+      We are still following the fixed route; after the completed west move to reach
+      the study, the next unchecked step is go west again, and the study description
+      explicitly says there is an unguarded exit to the west, so continue west.'
+    action: go west
+- step_id: 44
+  env_state:
+    feedback: You arrive in a lounge. A normal one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. There is an unblocked exit to
+      the north.
+    location: Lounge
+    description: You arrive in a lounge. A normal one. You don't like doors? Why not
+      try going east, that entranceway is unblocked. There is an unblocked exit to
+      the north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = lounge
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      study: rooms = {east = cubicle, west = lounge}
+      lounge: rooms = {east = study, north = ?, west = ?}
+    thought: We are still executing the prescribed path; from the lounge, the next
+      remaining move in the route is go north, and the description confirms an unblocked
+      exit north, so continue north.
+    action: go north
+- step_id: 45
+  env_state:
+    feedback: You've just sauntered into a shower. You need an unblocked exit? You
+      should try going south. You need an unblocked exit? You should try going west.
+    location: Shower
+    description: You've just sauntered into a shower. You need an unblocked exit?
+      You should try going south. You need an unblocked exit? You should try going
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = shower
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'shower: rooms = {south = ?, west = ?}'
+    thought: We are still following the scripted route; after reaching the shower,
+      the next remaining move in the sequence is go west, and the room description
+      explicitly says west is an unblocked exit, so continue west.
+    action: go west
+- step_id: 46
+  env_state:
+    feedback: You are in a spare room. A forgotten one. You need an unguarded exit?
+      You should try going east. There is an unguarded exit to the north.
+    location: Forgotten Spare Room
+    description: You are in a spare room. A forgotten one. You need an unguarded exit?
+      You should try going east. There is an unguarded exit to the north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = forgotten spare room
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'forgotten spare room: rooms = {north = ?, east = ?}'
+    thought: We are on-script and have completed the “go west” from the shower to
+      the Forgotten Spare Room; the next remaining move in the given route is go north,
+      and the room description confirms an exit to the north, so continue north.
+    action: go north
+- step_id: 47
+  env_state:
+    feedback: Well, here we are in the studio. You try to gain information on your
+      surroundings by using a technique you call "looking." There is an exit to the
+      north. Don't worry, it is unguarded. You need an unblocked exit? You should
+      try going south.
+    location: Studio
+    description: Well, here we are in the studio. You try to gain information on your
+      surroundings by using a technique you call "looking." There is an exit to the
+      north. Don't worry, it is unguarded. You need an unblocked exit? You should
+      try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = studio
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      studio: rooms = {north = ?, south = forgotten spare room}
+      forgotten spare room: rooms = {north = studio, east = ?}
+    thought: From the studio, the scripted route still calls for three moves in sequence—north,
+      then north, then west—and the description explicitly says there is an exit to
+      the north, so the best next step is to continue north.
+    action: go north
+- step_id: 48
+  env_state:
+    feedback: You are in a washroom. A spotless one. You don't like doors? Why not
+      try going north, that entranceway is unguarded. There is an exit to the south.
+      Don't worry, it is unguarded.
+    location: Spotless Washroom
+    description: You are in a washroom. A spotless one. You don't like doors? Why
+      not try going north, that entranceway is unguarded. There is an exit to the
+      south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = spotless washroom
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'spotless washroom: rooms = {north = ?, south = ?}'
+    thought: 'The route after reaching the spotless washroom still has four moves
+      left before the pickup: north, then west, then south, then west. The current
+      room explicitly allows moving north, so the best next step is to continue north
+      and stay on the scripted path toward the forgotten closet.'
+    action: go north
+- step_id: 49
+  env_state:
+    feedback: You've entered a steam room. You begin to take stock of what's in the
+      room. There is an unblocked exit to the south. You don't like doors? Why not
+      try going west, that entranceway is unblocked.
+    location: Steam Room
+    description: You've entered a steam room. You begin to take stock of what's in
+      the room. There is an unblocked exit to the south. You don't like doors? Why
+      not try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = steam room
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      steam room: rooms = {south = spotless washroom, west = ?}
+      spotless washroom: rooms = {north = steam room, south = ?}
+    thought: 'The scripted path has three navigation moves left before the pickup:
+      from the steam room go west, then south, then west to reach the forgotten closet.
+      The current room explicitly says west is available, so the best next step is
+      to continue west along the route.'
+    action: go west
+- step_id: 50
+  env_state:
+    feedback: You arrive in a restroom. A standard one. You begin to take stock of
+      what's here. You don't like doors? Why not try going east, that entranceway
+      is unguarded. You don't like doors? Why not try going south, that entranceway
+      is unblocked.
+    location: Restroom
+    description: You arrive in a restroom. A standard one. You begin to take stock
+      of what's here. You don't like doors? Why not try going east, that entranceway
+      is unguarded. You don't like doors? Why not try going south, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = restroom
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      steam room: rooms = {south = spotless washroom, west = restroom}
+      restroom: rooms = {east = steam room, south = ?}
+    thought: 'From the scripted route and current state, only two navigation moves
+      remain before the pickup: from the restroom go south, then west to reach the
+      forgotten closet. The room description confirms south is available, so the best
+      next action is to continue south.
+
+      From the scripted route and current state, only two navigation moves remain
+      before the pickup: from the restroom go south, then west to reach the forgotten
+      closet. The room description confirms south is available, so the best next action
+      is to continue south.'
+    action: go south
+- step_id: 51
+  env_state:
+    feedback: You are in a steamy canteen. There is an unblocked exit to the north.
+      There is an exit to the west. Don't worry, it is unguarded.
+    location: Steamy Canteen
+    description: You are in a steamy canteen. There is an unblocked exit to the north.
+      There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = steamy canteen
+    plan: |-
+      - [ ] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: 'steamy canteen: rooms = {north = ?, west = ?}'
+    thought: 'We have one scripted move left before the pickup: from the steamy canteen,
+      go west to reach the forgotten closet. The description explicitly says there
+      is an unguarded exit to the west, so continuing west is the best next step.'
+    action: go west
+- step_id: 52
+  env_state:
+    feedback: You arrive in a closet. A forgotten one. There is an unguarded exit
+      to the east. There is a coin on the floor.
+    location: Forgotten Closet
+    description: You arrive in a closet. A forgotten one. There is an unguarded exit
+      to the east. There is a coin on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = forgotten closet
+    plan: |-
+      - [x] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+      - [ ] Take the coin in the forgotten closet
+        - [ ] Take the coin from the floor
+    memory: |-
+      forgotten closet: rooms = {east = ?, south = steamy canteen}
+      steamy canteen: rooms = {north = forgotten closet, west = ?}
+      coin: location = {room = forgotten closet, on = floor}
+    thought: We have reached the forgotten closet and the objective item is visible
+      here on the floor; no further navigation is needed, so the best next step is
+      to pick up the coin directly.
+    action: take coin from floor
+- step_id: 53
+  env_state:
+    feedback: You pick up the coin from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 53 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Forgotten Closet
+    description: You arrive in a closet. A forgotten one. There is an unguarded exit
+      to the east.
+    inventory: 'You are carrying: a coin.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take coin from floor → inventory += coin; score += 1
+    plan: |-
+      - [x] Follow the route to the forgotten closet
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go south
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go west
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+      - [x] Take the coin in the forgotten closet
+        - [x] Take the coin from the floor
+    memory: 'coin: location = inventory'
+    thought: 'The task is complete: score is 1/1, done is true, and the game is prompting
+      for QUIT, so the correct next step is to quit rather than issue any navigation
+      or object action.'
+    action: quit

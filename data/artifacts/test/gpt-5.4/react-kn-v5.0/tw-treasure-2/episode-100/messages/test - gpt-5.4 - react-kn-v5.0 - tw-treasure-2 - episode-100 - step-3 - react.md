@@ -1,0 +1,51 @@
+--- user ---
+Task: Welcome to TextWorld! Here is how to play! First of all, you could, like, open the passageway. After that, make an effort to head south. If you can get through with that, look and see that the hatch in the bedroom is opened. Then, move south. Following that, make an effort to go to the west. With that done, make an attempt to go to the west. Then, head south. And then, move east. And then, try to head east. Once you accomplish that, retrieve the broccoli from the floor of the bedchamber. Alright, thanks!
+Step: 1 of 20
+Environment:
+  Location: Canteen
+  Description: Well, here we are in a canteen. You make out a fridge. Hmmm... what else, what else? You scan the room for a rack, and you find a rack. But there isn't a thing on it. Oh! Why couldn't there just be stuff on it? You see a gleam over in a corner, where you can see a plate. Why don't you take a picture of it, it'll last longer! The plate is ordinary. The plate appears to be empty. There is a closed passageway leading south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The goal starts by opening the passageway from the canteen, which is the closed door leading south.
+Action: open passageway
+
+--- user ---
+Step: 2 of 20
+Environment:
+  Feedback: You open passageway.
+  Location: Canteen
+  Description: Well, here we are in a canteen. You make out a fridge. Hmmm... what else, what else? You scan the room for a rack, and you find a rack. But there isn't a thing on it. Oh! Why couldn't there just be stuff on it? You see a gleam over in a corner, where you can see a plate. Why don't you take a picture of it, it'll last longer! The plate is ordinary. The plate appears to be empty. There is an open passageway leading south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The next instructed step is to head south through the now open passageway.
+Action: go south
+
+--- user ---
+Step: 3 of 20
+Environment:
+  Feedback: I just think it's great that you've just entered a bedroom. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an open passageway leading north. There is a closed hatch leading south.
+  Location: Bedroom
+  Description: I just think it's great that you've just entered a bedroom. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an open passageway leading north. There is a closed hatch leading south.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+Thought: The goal says to ensure the hatch in the bedroom is opened, so I should open the closed hatch to the south.
+Action: open hatch
+

@@ -1,0 +1,38 @@
+--- user ---
+Task: Who's got a virtual machine and is about to play through an life changing round of TextWorld? You do! Here is your task for today. First of all, try to go to the east. Following that, go south. With that over with, head west. If you can get around to doing that, make an effort to venture west. With that over with, go west. And then, take a trip south. And then, move south. With that accomplished, try to move east. After that, go to the north. That done, attempt to go to the east. Following that, venture east. Next, head east. And then, make an effort to venture north. And then, lift the loaf of bread from the floor of the cellar. Once that's all handled, you can stop!
+
+History:
+  Step 1: start → location = laundry place
+  Step 2: go east → location = spare room
+  Step 3: go south → location = shower
+  Step 4: go west → location = bedchamber
+  Step 5: go west → location = salon
+  Step 6: go west → location = playroom
+  Step 7: go south → location = pantry
+  Step 8: go south → location = lounge
+  Step 9: go east → location = laundromat
+  Step 10: go north → location = cookery
+  Step 11: go east → location = cubicle
+  Step 12: go east → location = cookhouse
+  Step 13: go east → location = steam room
+
+Step: 13 of 21
+Agent:
+  Thought: The route says that after the third consecutive east move, the next required move is north; from the steam room there is an unblocked north exit, so we should go north to continue following the prescribed path toward the cellar and the loaf of bread.
+  Action: go north
+
+Step: 14 of 21
+Environment:
+  Feedback: Ah, the cellar. This is some kind of cellar, really great typical vibes in this place, a wonderful typical atmosphere. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an open gateway leading north. There is an exit to the south. Don't worry, it is unguarded. There is an exit to the west. Don't worry, it is unblocked. There is a loaf of bread on the floor.
+  Location: Cellar
+  Description: Ah, the cellar. This is some kind of cellar, really great typical vibes in this place, a wonderful typical atmosphere. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an open gateway leading north. There is an exit to the south. Don't worry, it is unguarded. There is an exit to the west. Don't worry, it is unblocked. There is a loaf of bread on the floor.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+
+
+
+--- assistant ---
+go north → location = cellar
+

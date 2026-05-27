@@ -1,0 +1,50 @@
+Finding result files...
+Found 240 result files
+Loading results...
+Including 8 models: 
+- glm-5
+- gpt-5.4
+- kimi-k2.5
+- gpt-5.2
+- claude-sonnet-4-6
+- gemini-3.1-pro
+- gpt-5.5
+- qwen3.6-plus
+Loaded 1,600 task rows for react-kn and modular-full
+Paired task groups: 800
+Task text matches across pairs: True
+====================================================================================================
+OVERALL
+====================================================================================================
+Paired tasks: 800
+accuracy
+  react-kn: 83.62%
+  modular-full: 83.12%
+  difference (modular-full - react-kn): -0.50%
+  95% paired bootstrap CI: [-2.62%, 1.50%]
+  exact McNemar p-value: 0.7239
+  discordant pairs: react-kn-only successes = 38, modular-full-only successes = 34
+reward-per-task
+  react-kn: 0.8424
+  modular-full: 0.8340
+  mean difference (modular-full - react-kn): -0.0084
+  95% paired bootstrap CI: [-0.0285, 0.0108]
+  Wilcoxon signed-rank p-value: 0.2446
+reward-per-step
+  react-kn: 0.1205
+  modular-full: 0.1196
+  mean difference (modular-full - react-kn): -0.0010
+  95% paired bootstrap CI: [-0.0020, -0.0000]
+  Wilcoxon signed-rank p-value: 0.0820
+steps-per-task
+  react-kn: 30.6950
+  modular-full: 31.4988
+  mean difference (modular-full - react-kn): 0.8037
+  95% paired bootstrap CI: [0.2938, 1.3344]
+  Wilcoxon signed-rank p-value: 0.0082
+tokens-per-task
+  react-kn: 293701.6400
+  modular-full: 1227247.1950
+  mean difference (modular-full - react-kn): 933545.5550
+  95% paired bootstrap CI: [860680.6083, 1007515.8144]
+  Wilcoxon signed-rank p-value: <0.0001

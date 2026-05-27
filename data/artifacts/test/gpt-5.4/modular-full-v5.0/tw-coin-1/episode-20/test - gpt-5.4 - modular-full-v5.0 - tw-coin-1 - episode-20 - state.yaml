@@ -1,0 +1,1023 @@
+task_state:
+  task: Hey, thanks for coming over to the TextWorld today, there is something I need
+    you to do for me. First step, try to go to the west. With that accomplished, make
+    an effort to venture south. Then, head east. Then, move south. And then, go south.
+    And then, move south. Okay, and then, make an attempt to go to the east. And then,
+    make an effort to take a trip east. And then, make an attempt to venture south.
+    That done, attempt to head west. Once you get around to doing that, move north.
+    With that over with, move north. After that, attempt to travel east. Then, move
+    east. And then, venture north. And then, attempt to move west. Once you do that,
+    make an attempt to head north. With that accomplished, try to venture east. Then,
+    move east. Then, pick-up the coin from the floor of the pantry. And once you've
+    done that, you win!
+  step_id: 21
+  max_steps: 30
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Follow the route to the pantry\n  - [x] Go west\n  - [x] Go south\n \
+  \ - [x] Go east\n  - [x] Go south\n  - [x] Go south\n  - [x] Go south\n  - [x] Go\
+  \ east\n  - [x] Go east\n  - [x] Go south\n  - [x] Go west\n  - [x] Go north\n \
+  \ - [x] Go north\n  - [x] Go east\n  - [x] Go east\n  - [x] Go north\n  - [x] Go\
+  \ west\n  - [x] Go north\n  - [x] Go east\n  - [x] Go east\n- [x] Take the coin\
+  \ in the pantry\n  - [x] Take the coin"
+memories:
+  cookhouse: rooms = {west = laundry place}
+  laundry place: rooms = {east = cookhouse, south = garage, west = ?}
+  garage: rooms = {east = closet, north = laundry place}
+  closet: rooms = {south = bathroom, west = ?, north = garage}
+  bathroom: rooms = {north = closet, south = basement}
+  basement: rooms = {north = bathroom, south = canteen}
+  canteen: rooms = {north = ?, east = kitchenette, south = basement}
+  kitchenette: rooms = {west = canteen, east = vault}
+  vault: rooms = {south = workshop, west = kitchenette}
+  workshop: rooms = {north = cubicle, west = ?}
+  cubicle: rooms = {north = steam room, east = ?, west = ?}
+  steam room: rooms = {north = cellar, south = cubicle}
+  cellar: rooms = {north = attic, east = ?, south = ?, west = steam room}
+  attic: rooms = {east = shower, west = cellar}
+  shower: rooms = {north = ?, west = studio, south = attic}
+  studio: rooms = {south = office, west = ?}
+  office: rooms = {north = scullery, east = studio}
+  scullery: rooms = {east = spare room, south = ?, west = office}
+  spare room: rooms = {east = pantry, west = scullery}
+  pantry: rooms = {west = spare room}
+  coin: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Cookhouse
+    description: Okay, so you're in a cookhouse, cool, but is it normal? You better
+      believe it is. There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = cookhouse
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: 'cookhouse: rooms = {west = ?}'
+    thought: The task is a fixed navigation sequence ending with taking a coin, and
+      the first instructed move is west. The current room has an unguarded exit to
+      the west, so the best next step is to go west and begin following the route
+      exactly.
+    action: go west
+- step_id: 2
+  env_state:
+    feedback: You make a grand eccentric entrance into a laundry place. The room is
+      well lit. You don't like doors? Why not try going east, that entranceway is
+      unblocked. You need an unblocked exit? You should try going south.
+    location: Laundry Place
+    description: You make a grand eccentric entrance into a laundry place. The room
+      is well lit. You don't like doors? Why not try going east, that entranceway
+      is unblocked. You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = laundry place
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      cookhouse: rooms = {west = laundry place}
+      laundry place: rooms = {east = cookhouse, south = ?, west = ?}
+    thought: The route is fixed and we’ve completed the first move; from the laundry
+      place the next instructed step is south, and that exit is available, so we should
+      continue by going south.
+    action: go south
+- step_id: 3
+  env_state:
+    feedback: If you're wondering why everything seems so normal all of a sudden,
+      it's because you've just shown up in the garage. You don't like doors? Why not
+      try going east, that entranceway is unguarded. You don't like doors? Why not
+      try going north, that entranceway is unblocked.
+    location: Garage
+    description: If you're wondering why everything seems so normal all of a sudden,
+      it's because you've just shown up in the garage. You don't like doors? Why not
+      try going east, that entranceway is unguarded. You don't like doors? Why not
+      try going north, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = garage
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      laundry place: rooms = {east = cookhouse, south = garage, west = ?}
+      garage: rooms = {east = ?, north = laundry place}
+    thought: We are following the given path exactly; from the garage the next required
+      move is east, and that exit is available, so the best next action is to go east.
+    action: go east
+- step_id: 4
+  env_state:
+    feedback: Well, here we are in the closet. There is an unguarded exit to the south.
+      There is an exit to the west. Don't worry, it is unguarded.
+    location: Closet
+    description: Well, here we are in the closet. There is an unguarded exit to the
+      south. There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = closet
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      closet: rooms = {south = ?, west = ?, north = garage}
+      garage: rooms = {east = closet, north = laundry place}
+    thought: We are in the closet after completing west, south, east; the prescribed
+      route says the next move is south, and the closet has an available south exit,
+      so we should continue south.
+    action: go south
+- step_id: 5
+  env_state:
+    feedback: You are in a bathroom. A standard kind of place. The room seems oddly
+      familiar, as though it were only superficially different from the other rooms
+      in the building. There is an unblocked exit to the north. There is an unblocked
+      exit to the south.
+    location: Bathroom
+    description: You are in a bathroom. A standard kind of place. The room seems oddly
+      familiar, as though it were only superficially different from the other rooms
+      in the building. There is an unblocked exit to the north. There is an unblocked
+      exit to the south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = bathroom
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      bathroom: rooms = {north = closet, south = ?}
+      closet: rooms = {south = bathroom, west = ?, north = garage}
+    thought: 'We have to continue route.
+
+      We are in the bathroom and have completed the first four moves of the prescribed
+      path; the next required move is another south, and the bathroom has a south
+      exit, so the best next step is to go south and continue following the route
+      exactly.'
+    action: go south
+- step_id: 6
+  env_state:
+    feedback: You are in a basement. A normal one. There is an unblocked exit to the
+      north. You need an unblocked exit? You should try going south.
+    location: Basement
+    description: You are in a basement. A normal one. There is an unblocked exit to
+      the north. You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = basement
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      bathroom: rooms = {north = closet, south = basement}
+      basement: rooms = {north = bathroom, south = ?}
+    thought: We are at step 6 in the basement after completing west, south, east,
+      south, south; the scripted route says the next move is another south, and the
+      basement description explicitly suggests an unblocked exit to the south, so
+      we should continue south to stay on the required path.
+    action: go south
+- step_id: 7
+  env_state:
+    feedback: You're now in the canteen. You can barely contain your excitement. There
+      is an exit to the east. Don't worry, it is unblocked. You don't like doors?
+      Why not try going north, that entranceway is unguarded.
+    location: Canteen
+    description: You're now in the canteen. You can barely contain your excitement.
+      There is an exit to the east. Don't worry, it is unblocked. You don't like doors?
+      Why not try going north, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = canteen
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      basement: rooms = {north = bathroom, south = canteen}
+      canteen: rooms = {north = ?, east = ?, south = basement}
+    thought: We are in the canteen after completing the first six moves of the scripted
+      path; the next required move is east, and the room description confirms an unblocked
+      exit east, so the best next action is to go east.
+    action: go east
+- step_id: 8
+  env_state:
+    feedback: You've just shown up in a kitchenette. You don't like doors? Why not
+      try going east, that entranceway is unguarded. There is an exit to the west.
+      Don't worry, it is unblocked.
+    location: Kitchenette
+    description: You've just shown up in a kitchenette. You don't like doors? Why
+      not try going east, that entranceway is unguarded. There is an exit to the west.
+      Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = kitchenette
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      canteen: rooms = {north = ?, east = kitchenette, south = basement}
+      kitchenette: rooms = {west = canteen, east = ?}
+    thought: We are following a fixed route from the task text; after the first required
+      east from the canteen, we are now in the kitchenette, so the next required step
+      is to go east again, and the description confirms an unblocked exit east.
+    action: go east
+- step_id: 9
+  env_state:
+    feedback: You find yourself in a vault. A normal kind of place. You don't like
+      doors? Why not try going south, that entranceway is unguarded. You don't like
+      doors? Why not try going west, that entranceway is unblocked.
+    location: Vault
+    description: You find yourself in a vault. A normal kind of place. You don't like
+      doors? Why not try going south, that entranceway is unguarded. You don't like
+      doors? Why not try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = vault
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      kitchenette: rooms = {west = canteen, east = vault}
+      vault: rooms = {south = ?, west = kitchenette}
+    thought: We are still following the exact route from the task, and after the two
+      east moves we are now in the vault; the next required move is south, and the
+      room description explicitly confirms an open exit south, so the best next step
+      is to go south.
+    action: go south
+- step_id: 10
+  env_state:
+    feedback: You've just shown up in a workshop. You need an unguarded exit? You
+      should try going north. There is an exit to the west. Don't worry, it is unguarded.
+    location: Workshop
+    description: You've just shown up in a workshop. You need an unguarded exit? You
+      should try going north. There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = workshop
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      workshop: rooms = {north = ?, west = ?}
+      vault: rooms = {south = workshop, west = kitchenette}
+    thought: We are on the prescribed path and have completed the south move into
+      the workshop; the next required move in the task sequence is west, and the workshop
+      description confirms an open exit west, so the best next step is to go west.
+    action: go west
+- step_id: 11
+  env_state:
+    feedback: You find yourself in a cubicle. There is an unblocked exit to the east.
+      You need an unguarded exit? You should try going north.
+    location: Cubicle
+    description: You find yourself in a cubicle. There is an unblocked exit to the
+      east. You need an unguarded exit? You should try going north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = cubicle
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      cubicle: rooms = {north = ?, east = ?}
+      workshop: rooms = {north = cubicle, west = ?}
+    thought: 'From the given task sequence, after reaching the cubicle via west from
+      the workshop, the next required move is north. The cubicle description explicitly
+      says there is an unguarded exit north, so continuing the prescribed route means
+      going north now.
+
+      We are following the instructed route exactly; after the successful west move
+      into the cubicle, the next required step is to go north, and the room description
+      confirms a north exit, so the best next action is to move north.'
+    action: go north
+- step_id: 12
+  env_state:
+    feedback: You've just walked into a steam room. The room seems oddly familiar,
+      as though it were only superficially different from the other rooms in the building.
+      You need an unguarded exit? You should try going north. You need an unguarded
+      exit? You should try going south.
+    location: Steam Room
+    description: You've just walked into a steam room. The room seems oddly familiar,
+      as though it were only superficially different from the other rooms in the building.
+      You need an unguarded exit? You should try going north. You need an unguarded
+      exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = steam room
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      cubicle: rooms = {north = steam room, east = ?, west = ?}
+      steam room: rooms = {north = ?, south = cubicle}
+    thought: We are still following the prescribed navigation sequence exactly. We
+      have completed west, north from the workshop/cubicle, and are now in the steam
+      room; the next listed step is another north. The room description confirms a
+      north exit, so the best next action is to go north.
+    action: go north
+- step_id: 13
+  env_state:
+    feedback: Well how about that, you are in the place we're calling the cellar.
+      There is an unblocked exit to the east. You don't like doors? Why not try going
+      south, that entranceway is unblocked.
+    location: Cellar
+    description: Well how about that, you are in the place we're calling the cellar.
+      There is an unblocked exit to the east. You don't like doors? Why not try going
+      south, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = cellar
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      steam room: rooms = {north = cellar, south = cubicle}
+      cellar: rooms = {east = ?, south = ?, south = ?, west = steam room}
+    thought: We have completed the two north moves after reaching cubicle/steam room
+      and are now in the cellar. The prescribed route says the next move is east,
+      and the cellar description confirms an east exit, so we should continue by going
+      east.
+    action: go east
+- step_id: 14
+  env_state:
+    feedback: Look around you. Take it all in. It's not every day someone gets to
+      be in an attic. There is an unguarded exit to the east. You don't like doors?
+      Why not try going west, that entranceway is unblocked.
+    location: Attic
+    description: Look around you. Take it all in. It's not every day someone gets
+      to be in an attic. There is an unguarded exit to the east. You don't like doors?
+      Why not try going west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = attic
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      attic: rooms = {east = ?, west = cellar}
+      cellar: rooms = {north = attic, east = ?, south = ?, west = steam room}
+    thought: We are on the scripted path and just completed the first east after the
+      two north moves; now in the attic, the route says the next move is east, and
+      the attic description confirms there is an east exit, so continue by going east.
+    action: go east
+- step_id: 15
+  env_state:
+    feedback: You are in a shower. A typical one. You don't like doors? Why not try
+      going north, that entranceway is unguarded. There is an unguarded exit to the
+      west.
+    location: Shower
+    description: You are in a shower. A typical one. You don't like doors? Why not
+      try going north, that entranceway is unguarded. There is an unguarded exit to
+      the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = shower
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      attic: rooms = {east = shower, west = cellar}
+      shower: rooms = {north = ?, west = ?, south = attic}
+    thought: We have followed the scripted route through the second east and are now
+      in the shower; the task’s next required move is north, and the shower description
+      explicitly shows a north exit, so the best next action is to go north.
+    action: go north
+- step_id: 16
+  env_state:
+    feedback: I am sorry to announce that you are now in the studio. You need an unblocked
+      exit? You should try going south. You don't like doors? Why not try going west,
+      that entranceway is unguarded.
+    location: Studio
+    description: I am sorry to announce that you are now in the studio. You need an
+      unblocked exit? You should try going south. You don't like doors? Why not try
+      going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = studio
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      shower: rooms = {north = ?, west = studio, south = attic}
+      studio: rooms = {south = ?, west = ?}
+    thought: We are one step ahead of the written plan due to the prior move north
+      succeeding into the studio; from the original route after north the next required
+      move is west, and the studio description confirms a west exit, so the best next
+      action is to go west.
+    action: go west
+- step_id: 17
+  env_state:
+    feedback: Look at you, bigshot, walking into an office like it isn't some huge
+      deal. You need an unblocked exit? You should try going east. There is an exit
+      to the north. Don't worry, it is unguarded.
+    location: Office
+    description: Look at you, bigshot, walking into an office like it isn't some huge
+      deal. You need an unblocked exit? You should try going east. There is an exit
+      to the north. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = office
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      office: rooms = {north = ?, east = studio}
+      studio: rooms = {south = office, west = ?}
+    thought: The route after reaching the studio was west, which succeeded into the
+      office; from the scripted sequence after going west, the next required move
+      is north, and the office description explicitly confirms an unblocked north
+      exit, so we should go north now.
+    action: go north
+- step_id: 18
+  env_state:
+    feedback: You find yourself in a scullery. A standard one. Okay, just remember
+      what you're here to do, and everything will go great. There is an unblocked
+      exit to the east. There is an exit to the south. Don't worry, it is unguarded.
+    location: Scullery
+    description: You find yourself in a scullery. A standard one. Okay, just remember
+      what you're here to do, and everything will go great. There is an unblocked
+      exit to the east. There is an exit to the south. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = scullery
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      office: rooms = {north = scullery, east = studio}
+      scullery: rooms = {east = ?, south = ?, south = ?, west = office}
+    thought: We are at step 18 in the scripted route. After the successful moves through
+      office to scullery, the remaining required path is east, then east, then take
+      the coin in the pantry. The scullery description confirms an unblocked exit
+      to the east, so the best next action is to go east.
+    action: go east
+- step_id: 19
+  env_state:
+    feedback: You are in a spare room. An ordinary kind of place. You don't like doors?
+      Why not try going east, that entranceway is unguarded. There is an exit to the
+      west. Don't worry, it is unguarded.
+    location: Spare Room
+    description: You are in a spare room. An ordinary kind of place. You don't like
+      doors? Why not try going east, that entranceway is unguarded. There is an exit
+      to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = spare room
+    plan: |-
+      - [ ] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      scullery: rooms = {east = spare room, south = ?, west = office}
+      spare room: rooms = {east = ?, west = scullery}
+    thought: 'The scripted route has one remaining movement before the pickup: from
+      the spare room, go east. The room description explicitly says there is an unguarded
+      exit to the east, and the plan shows this is the final required travel step
+      before reaching the pantry and taking the coin.'
+    action: go east
+- step_id: 20
+  env_state:
+    feedback: If you're wondering why everything seems so ordinary all of a sudden,
+      it's because you've just walked into the pantry. You can barely contain your
+      excitement. You don't like doors? Why not try going west, that entranceway is
+      unblocked. There is a coin on the floor.
+    location: Pantry
+    description: If you're wondering why everything seems so ordinary all of a sudden,
+      it's because you've just walked into the pantry. You can barely contain your
+      excitement. You don't like doors? Why not try going west, that entranceway is
+      unblocked. There is a coin on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = pantry
+    plan: |-
+      - [x] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+      - [ ] Take the coin in the pantry
+        - [ ] Take the coin
+    memory: |-
+      spare room: rooms = {east = pantry, west = scullery}
+      pantry: rooms = {west = spare room}
+      coin: location = {room = pantry, on = floor}
+    thought: We are in the pantry and the goal says to pick up the coin from the floor
+      here to win. The description confirms there is a coin on the floor, so the best
+      next action is to take the coin from the floor.
+    action: take coin
+- step_id: 21
+  env_state:
+    feedback: You pick up the coin from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 21 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Pantry
+    description: If you're wondering why everything seems so ordinary all of a sudden,
+      it's because you've just walked into the pantry. You can barely contain your
+      excitement. You don't like doors? Why not try going west, that entranceway is
+      unblocked.
+    inventory: 'You are carrying: a coin.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take coin → inventory += coin; score += 1
+    plan: |-
+      - [x] Follow the route to the pantry
+        - [x] Go west
+        - [x] Go south
+        - [x] Go east
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+      - [x] Take the coin in the pantry
+        - [x] Take the coin
+    memory: 'coin: location = inventory'
+    thought: 'The task is complete: Done is true, score is 1/1, and the game is prompting
+      for QUIT/RESTART/UNDO. The correct next action is to quit.'
+    action: quit

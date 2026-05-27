@@ -1,0 +1,260 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 10
+  max_steps: 20
+  max_items: 10
+  max_score: 4
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a carrot and a parsley.
+      You can see an oven. The oven is empty! What a waste of a day! You make out
+      a table. The table is massive. On the table you can make out a knife. You can
+      make out a counter. The counter is vast. On the counter you see a yellow apple
+      and a cookbook. If you haven't noticed it already, there seems to be something
+      there by the wall, it's a stove. But oh no! there's nothing on this piece of
+      trash.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the required meal, I first need to learn the recipe from the
+      cookbook that is on the counter, so I should examine it.
+    action: 'examine cookbook
+
+      Thought: To cook the required meal, I first need to learn the recipe from the
+      cookbook that is on the counter, so I should examine it.
+
+      Action: examine cookbook'
+- step_id: 2
+  env_state:
+    feedback: You can't see any such thing.
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a carrot and a parsley.
+      You can see an oven. The oven is empty! What a waste of a day! You make out
+      a table. The table is massive. On the table you can make out a knife. You can
+      make out a counter. The counter is vast. On the counter you see a yellow apple
+      and a cookbook. If you haven't noticed it already, there seems to be something
+      there by the wall, it's a stove. But oh no! there's nothing on this piece of
+      trash.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The cookbook is on the counter, so I should refer to it with its supporter
+      to read the recipe.
+    action: examine cookbook from counter
+- step_id: 3
+  env_state:
+    feedback: I only understood you as far as wanting to examine the cookbook.
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a carrot and a parsley.
+      You can see an oven. The oven is empty! What a waste of a day! You make out
+      a table. The table is massive. On the table you can make out a knife. You can
+      make out a counter. The counter is vast. On the counter you see a yellow apple
+      and a cookbook. If you haven't noticed it already, there seems to be something
+      there by the wall, it's a stove. But oh no! there's nothing on this piece of
+      trash.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Since examining the cookbook failed, I should take it from the counter
+      first and then inspect it in inventory.
+    action: take cookbook from counter
+- step_id: 4
+  env_state:
+    feedback: You take the cookbook from the counter.
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a carrot and a parsley.
+      You can see an oven. The oven is empty! What a waste of a day! You make out
+      a table. The table is massive. On the table you can make out a knife. You can
+      make out a counter. The counter is vast. On the counter you see a yellow apple.
+      If you haven't noticed it already, there seems to be something there by the
+      wall, it's a stove. But oh no! there's nothing on this piece of trash.
+    inventory: 'You are carrying: a cookbook.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now that the cookbook is in my inventory, I should examine it to learn
+      the recipe.
+    action: examine cookbook
+- step_id: 5
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: carrot Directions: dice
+      the carrot prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a carrot and a parsley.
+      You can see an oven. The oven is empty! What a waste of a day! You make out
+      a table. The table is massive. On the table you can make out a knife. You can
+      make out a counter. The counter is vast. On the counter you see a yellow apple.
+      If you haven't noticed it already, there seems to be something there by the
+      wall, it's a stove. But oh no! there's nothing on this piece of trash.
+    inventory: 'You are carrying: a cookbook.'
+    items: 1
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe requires a diced carrot, so I should first take the carrot
+      from the open fridge.
+    action: take carrot from fridge
+- step_id: 6
+  env_state:
+    feedback: You take the carrot from the fridge. Your score has just gone up by
+      one point.
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a parsley. You can see
+      an oven. The oven is empty! What a waste of a day! You make out a table. The
+      table is massive. On the table you can make out a knife. You can make out a
+      counter. The counter is vast. On the counter you see a yellow apple. If you
+      haven't noticed it already, there seems to be something there by the wall, it's
+      a stove. But oh no! there's nothing on this piece of trash.
+    inventory: 'You are carrying: a carrot and a cookbook.'
+    items: 2
+    score: 1
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To dice the carrot as required by the recipe, I need the knife from the
+      table.
+    action: take knife from table
+- step_id: 7
+  env_state:
+    feedback: You take the knife from the table.
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a parsley. You can see
+      an oven. The oven is empty! What a waste of a day! You make out a table. The
+      table is massive. Looks like someone's already been here and taken everything
+      off it, though. You can make out a counter. The counter is vast. On the counter
+      you see a yellow apple. If you haven't noticed it already, there seems to be
+      something there by the wall, it's a stove. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a knife, a carrot and a cookbook.'
+    items: 3
+    score: 1
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have both the carrot and the knife, so I should dice the carrot
+      to satisfy the recipe.
+    action: dice carrot with knife
+- step_id: 8
+  env_state:
+    feedback: You dice the carrot. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a parsley. You can see
+      an oven. The oven is empty! What a waste of a day! You make out a table. The
+      table is massive. Looks like someone's already been here and taken everything
+      off it, though. You can make out a counter. The counter is vast. On the counter
+      you see a yellow apple. If you haven't noticed it already, there seems to be
+      something there by the wall, it's a stove. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a knife, a diced carrot and a cookbook.'
+    items: 3
+    score: 2
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe says to prepare the meal after dicing the carrot, and I have
+      the diced carrot in my inventory, so I should do that now.
+    action: prepare meal
+- step_id: 9
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a parsley. You can see
+      an oven. The oven is empty! What a waste of a day! You make out a table. The
+      table is massive. Looks like someone's already been here and taken everything
+      off it, though. You can make out a counter. The counter is vast. On the counter
+      you see a yellow apple. If you haven't noticed it already, there seems to be
+      something there by the wall, it's a stove. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a meal, a knife and a cookbook.'
+    items: 3
+    score: 3
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared and the goal says to enjoy it, so I should eat the
+      meal.
+    action: eat meal
+- step_id: 10
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 4 out of a possible 4, in 8 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. An usual one. Let's see what's in here.
+      You can make out an opened fridge. The fridge contains a parsley. You can see
+      an oven. The oven is empty! What a waste of a day! You make out a table. The
+      table is massive. Looks like someone's already been here and taken everything
+      off it, though. You can make out a counter. The counter is vast. On the counter
+      you see a yellow apple. If you haven't noticed it already, there seems to be
+      something there by the wall, it's a stove. But oh no! there's nothing on this
+      piece of trash.
+    inventory: 'You are carrying: a knife and a cookbook.'
+    items: 2
+    score: 4
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The task is complete with full score, so I should quit the game.
+    action: quit

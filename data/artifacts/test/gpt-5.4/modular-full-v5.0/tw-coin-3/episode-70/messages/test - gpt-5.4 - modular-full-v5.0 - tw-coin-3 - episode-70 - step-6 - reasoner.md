@@ -1,0 +1,118 @@
+--- user ---
+Task: Welcome to another profound episode of TextWorld! Here is how to play! First off, if it's not too much trouble, I need you to make an effort to venture south. Next, go east. With that over with, make an attempt to travel south. With that accomplished, make an effort to venture west. Then, make an attempt to move south. Then, make an attempt to venture south. With that accomplished, make an attempt to go to the west. And then, move north. After that, take a trip north. Okay, and then, move west. With that over with, head north. If you can succeed at that, make an effort to head west. Then, make an effort to move north. Then, make an attempt to head east. Then, head east. After that, attempt to take a trip south. After that, make an attempt to venture west. And then, head north. After that, make an effort to move east. If you can get through with that, go to the north. And then, move west. And then, attempt to go to the north. After that, venture east. After that, go to the north. And then, attempt to take a trip west. With that over with, try to take a trip west. And then, make an effort to head south. With that done, go to the east. Following that, try to move east. That done, make an attempt to go to the east. Then, take a trip east. Then, go to the east. That done, try to move north. Then, make an attempt to go west. Following that, make an attempt to head south. With that over with, attempt to go east. After that, go east. If you can succeed at that, move east. And then, try to go to the east. With that done, head east. With that over with, travel north. Then, try to move east. And then, go east. With that done, make an effort to travel south. Then, move south. Okay, and then, try to go east. That done, make an attempt to go to the east. And then, head south. If you can finish that, travel east. With that over with, go to the south. With that over with, take a trip south. Then, try to head east. With that accomplished, make an effort to move south. And then, travel south. And then, move east. If you can get through with that, make an effort to move north. Then, take a trip north. After that, attempt to go west. Then, travel south. Then, venture east. Then, take a trip east. Then, go south. Once you manage that, move east. With that done, venture south. And then, make an attempt to go west. Then, travel north. With that accomplished, go to the west. Following that, go to the west. With that accomplished, make an attempt to move south. And then, pick-up the coin from the floor of the spotless washroom. Got that? Good!
+
+History:
+  Step 1: start → location = cookery
+  Step 2: go south → location = cubicle
+  Step 3: go east → location = sauna
+  Step 4: go south → location = study
+
+Step: 5 of 100
+Environment:
+  Feedback: Fancy seeing you here. Here, by the way, being the austere cubicle. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an exit to the south. Don't worry, it is unguarded. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Austere Cubicle
+  Description: Fancy seeing you here. Here, by the way, being the austere cubicle. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an exit to the south. Don't worry, it is unguarded. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: We’ve just executed the scripted west move and arrived in the austere cubicle. According to the required route, the next move after west is south, and the room description confirms there is an unguarded exit to the south, so the best next action is to continue by going south.
+  Action: go south
+
+Step: 6 of 100
+Environment:
+  Feedback: Well, here we are in the damp steam room. You start to take note of what's in the room. There is an unblocked exit to the east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Damp Steam Room
+  Description: Well, here we are in the damp steam room. You start to take note of what's in the room. There is an unblocked exit to the east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  cookery: rooms = {east = ?, south = cubicle, west = ?}
+  cubicle: rooms = {north = cookery, east = sauna, south = ?, west = ?}
+  sauna: rooms = {north = study, east = ?, south = ?, west = ?}
+  study: rooms = {north = ?, east = ?, south = ?, west = sauna}
+  austere cubicle: rooms = {east = damp steam room}
+  damp steam room: rooms = {north = ?, east = ?, south = ?, west = austere cubicle}
+
+Plan:
+  - [ ] Follow the route to the spotless washroom
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go south
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+  - [ ] Take the coin
+    - [ ] Take coin
+
+
+
+--- assistant ---
+We are following a fixed navigation script, and from the current position in the damp steam room the next required move is another south. The room description explicitly says there is an unblocked exit to the south, so we should continue the route by going south.
+

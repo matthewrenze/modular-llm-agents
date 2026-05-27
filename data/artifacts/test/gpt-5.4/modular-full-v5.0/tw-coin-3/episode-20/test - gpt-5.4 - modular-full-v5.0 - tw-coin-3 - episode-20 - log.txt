@@ -1,0 +1,1767 @@
+--- Starting test - gpt-5.4 - modular-full-v5.0 - tw-coin-3 - episode-20 ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First step, try to go to the west. With that accomplished, make an effort to venture south. Then, head east. Then, move south. And then, go south. And then, move south. Okay, and then, make an attempt to go to the east. And then, make an effort to take a trip east. And then, make an attempt to venture south. That done, attempt to head west. Once you get around to doing that, move north. With that over with, move north. After that, attempt to travel east. Then, move east. And then, venture north. And then, attempt to move west. Once you do that, make an attempt to head north. With that accomplished, try to venture east. Then, move east. Then, pick-up the coin from the floor of the steam room. And once you've done that, you win!
+Step: 1 of 30
+History: N/A
+Memories: N/A
+Plan: N/A.
+Environment:
+  Location: Cookhouse
+  Description: You've just walked into a cookhouse. The room seems oddly familiar, as though it were only superficially different from the other rooms in the building. There is an unblocked exit to the east. There is an exit to the north. Don't worry, it is unblocked. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: start → location = cookhouse
+  Memory:
+    cookhouse: rooms = {north = ?, east = ?, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [ ] Go west
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: The task is a fixed navigation sequence ending with taking the coin, and the first required move from the cookhouse is west; that exit is available, so the best next step is to go west.
+  Action: go west
+
+Step: 2 of 30
+History:
+  Step 1: start → location = cookhouse
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You are in a laundry place. An usual one. You don't like doors? Why not try going east, that entranceway is unblocked. There is an exit to the north. Don't worry, it is unguarded. You need an unblocked exit? You should try going south. You need an unguarded exit? You should try going west.
+  Location: Laundry Place
+  Description: You are in a laundry place. An usual one. You don't like doors? Why not try going east, that entranceway is unblocked. There is an exit to the north. Don't worry, it is unguarded. You need an unblocked exit? You should try going south. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go west → location = laundry place
+  Memory:
+    cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+    laundry place: rooms = {north = ?, east = ?, south = ?, west = cookhouse}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We must continue the fixed route; after the completed west move, the next instructed step is to go south from the laundry place, and that exit is available.
+  Action: go south
+
+Step: 3 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = ?, east = ?, south = ?, west = cookhouse}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: This is going to sound unbelievable, but you've just entered a bathroom. You start to take note of what's in the room. There is an exit to the east. Don't worry, it is unblocked. There is an exit to the north. Don't worry, it is unblocked. There is an exit to the south. Don't worry, it is unguarded. You need an unguarded exit? You should try going west.
+  Location: Bathroom
+  Description: This is going to sound unbelievable, but you've just entered a bathroom. You start to take note of what's in the room. There is an exit to the east. Don't worry, it is unblocked. There is an exit to the north. Don't worry, it is unblocked. There is an exit to the south. Don't worry, it is unguarded. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go south → location = bathroom
+  Memory:
+    laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+    bathroom: rooms = {north = ?, east = ?, south = ?, west = laundry place}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are following the prescribed path exactly; from the bathroom, the next required move is east, and the description confirms an east exit is available.
+  Action: go east
+
+Step: 4 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = ?, east = ?, south = ?, west = laundry place}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You arrive in a lounge. An ordinary kind of place. There is an unblocked exit to the east. There is an exit to the north. Don't worry, it is unguarded. You don't like doors? Why not try going south, that entranceway is unblocked. You need an unguarded exit? You should try going west.
+  Location: Lounge
+  Description: You arrive in a lounge. An ordinary kind of place. There is an unblocked exit to the east. There is an exit to the north. Don't worry, it is unguarded. You don't like doors? Why not try going south, that entranceway is unblocked. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go east → location = lounge
+  Memory:
+    lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+    bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are executing the fixed route; after west, south, east, the next required move is south, and the lounge description shows a south exit is available.
+  Action: go south
+
+Step: 5 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: Well, here we are in a launderette. There is an unguarded exit to the east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Launderette
+  Description: Well, here we are in a launderette. There is an unguarded exit to the east. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go south → location = launderette
+  Memory:
+    launderette: rooms = {north = ?, east = ?, south = ?, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [ ] Go south
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are following the prescribed path exactly. From the lounge we already moved south into the launderette, and the next required move in the route is another south; the launderette description confirms a south exit is available, so continuing south is the best next step.
+  Action: go south
+
+Step: 6 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = ?, east = ?, south = ?, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: Guess what, you are in the place we're calling the cookery. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the north. Don't worry, it is unguarded. There is an unblocked exit to the south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Cookery
+  Description: Guess what, you are in the place we're calling the cookery. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the north. Don't worry, it is unguarded. There is an unblocked exit to the south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go south → location = cookery
+  Memory:
+    cookery: rooms = {north = ?, east = ?, south = launderette, west = ?}
+    launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [ ] Go south
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are still following the given navigation sequence exactly. So far we have completed west, south, east, south, south, and just arrived in the cookery; the next required move is another south, and the cookery description confirms there is a south exit available, so continuing south is the best next step.
+  Action: go south
+
+Step: 7 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: Guess what, you are in a place we're calling a roomy vault. Let's see what's in here. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unguarded. There is an exit to the south. Don't worry, it is unblocked. You need an unguarded exit? You should try going west.
+  Location: Roomy Vault
+  Description: Guess what, you are in a place we're calling a roomy vault. Let's see what's in here. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unguarded. There is an exit to the south. Don't worry, it is unblocked. You need an unguarded exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go south → location = roomy vault
+  Memory:
+    roomy vault: rooms = {north = ?, east = ?, south = ?, west = cookery}
+    cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We have completed the first six moves in the required route and are now at the roomy vault; the next instruction in the sequence is to go east, and the room description confirms an east exit is available, so the best next step is to continue east.
+  Action: go east
+
+Step: 8 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = ?, south = ?, west = cookery}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You've entered a sweaty cookery. There is an exit to the east. Don't worry, it is unguarded. You need an unblocked exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an unblocked exit to the west.
+  Location: Sweaty Cookery
+  Description: You've entered a sweaty cookery. There is an exit to the east. Don't worry, it is unguarded. You need an unblocked exit? You should try going north. There is an exit to the south. Don't worry, it is unblocked. There is an unblocked exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go east → location = sweaty cookery
+  Memory:
+    sweaty cookery: rooms = {north = ?, east = ?, south = ?, west = roomy vault}
+    roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [ ] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are following the scripted path; after reaching the sweaty cookery via the first required east move, the next instruction is to go east again, and the room description confirms an east exit is available, so we should continue east.
+  Action: go east
+
+Step: 9 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = ?, south = ?, west = roomy vault}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You make another one of your grand eccentric entrances into a kitchen. You begin looking for stuff. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going north, that entranceway is unguarded. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Kitchen
+  Description: You make another one of your grand eccentric entrances into a kitchen. You begin looking for stuff. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going north, that entranceway is unguarded. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go east → location = kitchen
+  Memory:
+    kitchen: rooms = {north = ?, east = ?, south = ?, west = sweaty cookery}
+    sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [ ] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are strictly following the given route; after the completed second east move, the next required step is to go south, and the kitchen description confirms there is a south exit, so the best next action is to continue south.
+  Action: go south
+
+Step: 10 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = sweaty cookery}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You are in a kitchenette. A steamy kind of place. You decide to just list off a complete list of everything you see in the room, because hey, why not? You don't like doors? Why not try going east, that entranceway is unguarded. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Location: Steamy Kitchenette
+  Description: You are in a kitchenette. A steamy kind of place. You decide to just list off a complete list of everything you see in the room, because hey, why not? You don't like doors? Why not try going east, that entranceway is unguarded. You need an unguarded exit? You should try going north. There is an exit to the south. Don't worry, it is unguarded. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go south → location = steamy kitchenette
+  Memory:
+    steamy kitchenette: rooms = {north = ?, east = ?, south = ?, west = ?}
+    kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We must continue the prescribed route from step 10: after go south, the next required move is go west, and the current room description confirms a west exit, so the best next action is to go west.
+  Action: go west
+
+Step: 11 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = ?, east = ?, south = ?, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You're now in the cellar. You decide to just list off a complete list of everything you see in the room, because hey, why not? You don't like doors? Why not try going east, that entranceway is unguarded. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Cellar
+  Description: You're now in the cellar. You decide to just list off a complete list of everything you see in the room, because hey, why not? You don't like doors? Why not try going east, that entranceway is unguarded. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go west → location = cellar
+  Memory:
+    cellar: rooms = {north = ?, east = ?, south = steamy kitchenette, west = ?}
+    steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [ ] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are at the cellar after completing the required west move; according to the prescribed route the next step is go north, and the room description confirms a north exit, so we should continue north.
+  Action: go north
+
+Step: 12 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = ?, south = steamy kitchenette, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You've just shown up in a studio. There is an exit to the east. Don't worry, it is unblocked. You don't like doors? Why not try going north, that entranceway is unblocked. You need an unblocked exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Studio
+  Description: You've just shown up in a studio. There is an exit to the east. Don't worry, it is unblocked. You don't like doors? Why not try going north, that entranceway is unblocked. You need an unblocked exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go north → location = studio
+  Memory:
+    studio: rooms = {north = ?, east = cellar, south = ?, west = ?}
+    cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We have followed the route correctly up to studio; from the scripted path after west then north then north, the next required move now is another north, and the studio description confirms a north exit, so continue north.
+  Action: go north
+
+Step: 13 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You are in a spare room. A standard one. You start to take note of what's in the room. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unguarded. You don't like doors? Why not try going south, that entranceway is unblocked. There is an unguarded exit to the west.
+  Location: Spare Room
+  Description: You are in a spare room. A standard one. You start to take note of what's in the room. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unguarded. You don't like doors? Why not try going south, that entranceway is unblocked. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go north → location = spare room
+  Memory:
+    spare room: rooms = {north = ?, east = studio, south = ?, west = ?}
+    studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: From the required sequence, after the two north moves the next move is east, and the spare room description confirms an east exit back toward the route, so proceed east.
+  Action: go east
+
+Step: 14 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = ?, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You arrive in a pantry. A standard kind of place. The room is well lit. There is an unblocked exit to the east. You need an unblocked exit? You should try going north. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Pantry
+  Description: You arrive in a pantry. A standard kind of place. The room is well lit. There is an unblocked exit to the east. You need an unblocked exit? You should try going north. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go east → location = pantry
+  Memory:
+    pantry: rooms = {north = ?, east = ?, south = ?, west = spare room}
+    spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [ ] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We just completed the first east move in the scripted path: from spare room to pantry. The next required move is another east, and the pantry description confirms an east exit, so continue east to stay on the route toward the steam room.
+  Action: go east
+
+Step: 15 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+  Step 14: go east → location = pantry
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  pantry: rooms = {north = ?, east = ?, south = ?, west = spare room}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: Okay, so you're in a closet, cool, but is it typical? You better believe it is. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the north. Don't worry, it is unguarded. You need an unblocked exit? You should try going south. You need an unblocked exit? You should try going west.
+  Location: Closet
+  Description: Okay, so you're in a closet, cool, but is it typical? You better believe it is. You don't like doors? Why not try going east, that entranceway is unguarded. There is an exit to the north. Don't worry, it is unguarded. You need an unblocked exit? You should try going south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go east → location = closet
+  Memory:
+    closet: rooms = {north = ?, east = pantry, south = ?, west = ?}
+    pantry: rooms = {north = ?, east = closet, south = ?, west = spare room}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [x] Go east
+      - [ ] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are in the closet after the second required east move from pantry. Following the scripted route, the next move is north, and the closet description confirms there is a north exit, so we should continue north.
+  Action: go north
+
+Step: 16 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+  Step 14: go east → location = pantry
+  Step 15: go east → location = closet
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  pantry: rooms = {north = ?, east = closet, south = ?, west = spare room}
+  closet: rooms = {north = ?, east = pantry, south = ?, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You are in a garage. A normal one. You start to take note of what's in the room. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going north, that entranceway is unblocked. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unguarded.
+  Location: Garage
+  Description: You are in a garage. A normal one. You start to take note of what's in the room. You don't like doors? Why not try going east, that entranceway is unblocked. You don't like doors? Why not try going north, that entranceway is unblocked. You need an unguarded exit? You should try going south. There is an exit to the west. Don't worry, it is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go north → location = garage
+  Memory:
+    closet: rooms = {north = ?, east = pantry, south = ?, west = garage}
+    garage: rooms = {north = ?, east = ?, south = ?, west = closet}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+      - [ ] Go north
+      - [ ] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are on the scripted path and have just completed the required north move to the garage. The next instructed move is west; the garage description confirms a west exit, so we should continue west to stay on route toward the steam room.
+  Action: go west
+
+Step: 17 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+  Step 14: go east → location = pantry
+  Step 15: go east → location = closet
+  Step 16: go north → location = garage
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  pantry: rooms = {north = ?, east = closet, south = ?, west = spare room}
+  closet: rooms = {north = ?, east = pantry, south = ?, west = garage}
+  garage: rooms = {north = ?, east = ?, south = ?, west = closet}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You're now in the kitchenette. You begin looking for stuff. There is an exit to the east. Don't worry, it is unguarded. There is an unblocked exit to the north. You need an unguarded exit? You should try going south. You need an unblocked exit? You should try going west.
+  Location: Kitchenette
+  Description: You're now in the kitchenette. You begin looking for stuff. There is an exit to the east. Don't worry, it is unguarded. There is an unblocked exit to the north. You need an unguarded exit? You should try going south. You need an unblocked exit? You should try going west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go west → location = kitchenette
+  Memory:
+    garage: rooms = {north = kitchenette, east = ?, south = ?, west = closet}
+    kitchenette: rooms = {north = ?, east = ?, south = garage, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+      - [x] Go north
+      - [x] Go west
+      - [ ] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We need provide reasoning single line.
+We have followed the scripted route correctly through the garage and kitchenette; according to the remaining instructions after going west, the next required move is north, and the kitchenette description confirms there is an unblocked north exit, so we should go north to stay on the path toward the steam room.
+  Action: go north
+
+Step: 18 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+  Step 14: go east → location = pantry
+  Step 15: go east → location = closet
+  Step 16: go north → location = garage
+  Step 17: go west → location = kitchenette
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  pantry: rooms = {north = ?, east = closet, south = ?, west = spare room}
+  closet: rooms = {north = ?, east = pantry, south = ?, west = garage}
+  garage: rooms = {north = kitchenette, east = ?, south = ?, west = closet}
+  kitchenette: rooms = {north = ?, east = ?, south = garage, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: Fancy seeing you here. Here, by the way, being the vault. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unblocked. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Location: Vault
+  Description: Fancy seeing you here. Here, by the way, being the vault. You decide to start listing off everything you see in the room, as if you were in a text adventure. There is an exit to the east. Don't worry, it is unguarded. There is an exit to the north. Don't worry, it is unblocked. There is an unguarded exit to the south. You don't like doors? Why not try going west, that entranceway is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go north → location = vault
+  Memory:
+    vault: rooms = {north = ?, east = ?, south = kitchenette, west = ?}
+    kitchenette: rooms = {north = vault, east = ?, south = garage, west = ?}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+      - [x] Go north
+      - [x] Go west
+      - [x] Go north
+      - [ ] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We have completed the move north after going west, and the next scripted instruction is to go east; the vault description confirms an east exit, so the best next step is to go east and continue the required route toward the steam room.
+  Action: go east
+
+Step: 19 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+  Step 14: go east → location = pantry
+  Step 15: go east → location = closet
+  Step 16: go north → location = garage
+  Step 17: go west → location = kitchenette
+  Step 18: go north → location = vault
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  pantry: rooms = {north = ?, east = closet, south = ?, west = spare room}
+  closet: rooms = {north = ?, east = pantry, south = ?, west = garage}
+  garage: rooms = {north = kitchenette, east = ?, south = ?, west = closet}
+  kitchenette: rooms = {north = vault, east = ?, south = garage, west = ?}
+  vault: rooms = {north = ?, east = ?, south = kitchenette, west = ?}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [ ] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You arrive in a cubicle. A typical one. Let's see what's in here. You need an unblocked exit? You should try going east. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Location: Cubicle
+  Description: You arrive in a cubicle. A typical one. Let's see what's in here. You need an unblocked exit? You should try going east. There is an unblocked exit to the north. You don't like doors? Why not try going south, that entranceway is unblocked. There is an exit to the west. Don't worry, it is unblocked.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go east → location = cubicle
+  Memory:
+    vault: rooms = {north = ?, east = cubicle, south = kitchenette, west = ?}
+    cubicle: rooms = {north = ?, east = ?, south = ?, west = vault}
+  Plan:
+    - [ ] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+      - [x] Go north
+      - [x] Go west
+      - [x] Go north
+      - [x] Go east
+      - [ ] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We are following a fixed route from the task; after step 18’s required east move, the next required move is another east. We are now in the cubicle and its description confirms an east exit, so the best next action is to go east to continue toward the steam room.
+  Action: go east
+
+Step: 20 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+  Step 14: go east → location = pantry
+  Step 15: go east → location = closet
+  Step 16: go north → location = garage
+  Step 17: go west → location = kitchenette
+  Step 18: go north → location = vault
+  Step 19: go east → location = cubicle
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  pantry: rooms = {north = ?, east = closet, south = ?, west = spare room}
+  closet: rooms = {north = ?, east = pantry, south = ?, west = garage}
+  garage: rooms = {north = kitchenette, east = ?, south = ?, west = closet}
+  kitchenette: rooms = {north = vault, east = ?, south = garage, west = ?}
+  vault: rooms = {north = ?, east = cubicle, south = kitchenette, west = ?}
+  cubicle: rooms = {north = ?, east = ?, south = ?, west = vault}
+Plan:
+  - [ ] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go east
+    - [ ] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You arrive in a steam room. An usual kind of place. You don't like doors? Why not try going east, that entranceway is unblocked. You need an unblocked exit? You should try going south. There is an unblocked exit to the west. There is a coin on the floor.
+  Location: Steam Room
+  Description: You arrive in a steam room. An usual kind of place. You don't like doors? Why not try going east, that entranceway is unblocked. You need an unblocked exit? You should try going south. There is an unblocked exit to the west. There is a coin on the floor.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Summary: go east → location = steam room
+  Memory:
+    cubicle: rooms = {north = ?, east = steam room, south = ?, west = vault}
+    steam room: rooms = {east = ?, south = ?, west = cubicle}
+    coin: location = {room = steam room, on = floor}
+  Plan:
+    - [x] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+      - [x] Go north
+      - [x] Go west
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+    - [ ] Take the coin in the steam room
+      - [ ] Take the coin
+  Thought: We have completed the required movement route and are now in the steam room, which matches the task’s destination. The coin is explicitly on the floor here, and taking it is the final winning condition, so the best next action is to take the coin.
+  Action: take coin
+
+Step: 21 of 30
+History:
+  Step 1: start → location = cookhouse
+  Step 2: go west → location = laundry place
+  Step 3: go south → location = bathroom
+  Step 4: go east → location = lounge
+  Step 5: go south → location = launderette
+  Step 6: go south → location = cookery
+  Step 7: go south → location = roomy vault
+  Step 8: go east → location = sweaty cookery
+  Step 9: go east → location = kitchen
+  Step 10: go south → location = steamy kitchenette
+  Step 11: go west → location = cellar
+  Step 12: go north → location = studio
+  Step 13: go north → location = spare room
+  Step 14: go east → location = pantry
+  Step 15: go east → location = closet
+  Step 16: go north → location = garage
+  Step 17: go west → location = kitchenette
+  Step 18: go north → location = vault
+  Step 19: go east → location = cubicle
+  Step 20: go east → location = steam room
+Memories:
+  cookhouse: rooms = {north = ?, east = ?, west = laundry place}
+  laundry place: rooms = {north = bathroom, east = ?, south = ?, west = cookhouse}
+  bathroom: rooms = {north = lounge, east = ?, south = ?, west = laundry place}
+  lounge: rooms = {north = ?, east = ?, south = ?, west = bathroom}
+  launderette: rooms = {north = cookery, east = ?, south = ?, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = launderette, west = roomy vault}
+  roomy vault: rooms = {north = ?, east = sweaty cookery, south = ?, west = cookery}
+  sweaty cookery: rooms = {north = ?, east = kitchen, south = ?, west = roomy vault}
+  kitchen: rooms = {north = ?, east = ?, south = ?, west = steamy kitchenette}
+  steamy kitchenette: rooms = {north = cellar, east = ?, south = ?, west = ?}
+  cellar: rooms = {north = ?, east = studio, south = steamy kitchenette, west = ?}
+  studio: rooms = {north = ?, east = cellar, south = ?, west = spare room}
+  spare room: rooms = {north = ?, east = studio, south = pantry, west = ?}
+  pantry: rooms = {north = ?, east = closet, south = ?, west = spare room}
+  closet: rooms = {north = ?, east = pantry, south = ?, west = garage}
+  garage: rooms = {north = kitchenette, east = ?, south = ?, west = closet}
+  kitchenette: rooms = {north = vault, east = ?, south = garage, west = ?}
+  vault: rooms = {north = ?, east = cubicle, south = kitchenette, west = ?}
+  cubicle: rooms = {north = ?, east = steam room, south = ?, west = vault}
+  steam room: rooms = {east = ?, south = ?, west = cubicle}
+  coin: location = {room = steam room, on = floor}
+Plan:
+  - [x] Follow the route to the steam room
+    - [x] Go west
+    - [x] Go south
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go east
+    - [x] Go east
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+    - [x] Go north
+    - [x] Go west
+    - [x] Go north
+    - [x] Go east
+    - [x] Go east
+  - [ ] Take the coin in the steam room
+    - [ ] Take the coin
+Environment:
+  Feedback: You pick up the coin from the ground. Your score has just gone up by one point. *** The End *** You scored 1 out of a possible 1, in 21 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+  Location: Steam Room
+  Description: You arrive in a steam room. An usual kind of place. You don't like doors? Why not try going east, that entranceway is unblocked. You need an unblocked exit? You should try going south. There is an unblocked exit to the west.
+  Inventory: You are carrying: a coin.
+  Capacity: 1 of 10 items
+  Score: 1 of 1
+  Done: True
+Agent:
+  Summary: take coin → inventory += coin; score += 1
+  Memory:
+    coin: location = inventory
+  Plan:
+    - [x] Follow the route to the steam room
+      - [x] Go west
+      - [x] Go south
+      - [x] Go east
+      - [x] Go south
+      - [x] Go south
+      - [x] Go south
+      - [x] Go east
+      - [x] Go east
+      - [x] Go south
+      - [x] Go west
+      - [x] Go north
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+      - [x] Go north
+      - [x] Go west
+      - [x] Go north
+      - [x] Go east
+      - [x] Go east
+    - [x] Take the coin in the steam room
+      - [x] Take the coin
+  Thought: The task is complete: score is maxed, done is true, and the game is prompting for QUIT/RESTART options. The correct next step is to quit to end the episode cleanly.
+  Action: quit
+Reward: 1.0
+Success: True
+--- End of task ---
+

@@ -1,0 +1,87 @@
+--- user ---
+Task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!
+Step: 1 of 20
+Environment:
+  Location: Kitchen
+  Description: You arrive in a kitchen. An usual one. Let's see what's in here. You can make out an opened fridge. The fridge contains a carrot and a parsley. You can see an oven. The oven is empty! What a waste of a day! You make out a table. The table is massive. On the table you can make out a knife. You can make out a counter. The counter is vast. On the counter you see a yellow apple and a cookbook. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. But oh no! there's nothing on this piece of trash.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 4
+  Done: False
+
+
+
+--- assistant ---
+Thought: To cook the required meal, I first need to learn the recipe from the cookbook that is on the counter, so I should examine it.
+Action: examine cookbook
+Thought: To cook the required meal, I first need to learn the recipe from the cookbook that is on the counter, so I should examine it.
+Action: examine cookbook
+
+--- user ---
+Step: 2 of 20
+Environment:
+  Feedback: You can't see any such thing.
+  Location: Kitchen
+  Description: You arrive in a kitchen. An usual one. Let's see what's in here. You can make out an opened fridge. The fridge contains a carrot and a parsley. You can see an oven. The oven is empty! What a waste of a day! You make out a table. The table is massive. On the table you can make out a knife. You can make out a counter. The counter is vast. On the counter you see a yellow apple and a cookbook. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. But oh no! there's nothing on this piece of trash.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 4
+  Done: False
+
+
+
+--- assistant ---
+Thought: The cookbook is on the counter, so I should refer to it with its supporter to read the recipe.
+Action: examine cookbook from counter
+
+--- user ---
+Step: 3 of 20
+Environment:
+  Feedback: I only understood you as far as wanting to examine the cookbook.
+  Location: Kitchen
+  Description: You arrive in a kitchen. An usual one. Let's see what's in here. You can make out an opened fridge. The fridge contains a carrot and a parsley. You can see an oven. The oven is empty! What a waste of a day! You make out a table. The table is massive. On the table you can make out a knife. You can make out a counter. The counter is vast. On the counter you see a yellow apple and a cookbook. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. But oh no! there's nothing on this piece of trash.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 4
+  Done: False
+
+
+
+--- assistant ---
+Thought: Since examining the cookbook failed, I should take it from the counter first and then inspect it in inventory.
+Action: take cookbook from counter
+
+--- user ---
+Step: 4 of 20
+Environment:
+  Feedback: You take the cookbook from the counter.
+  Location: Kitchen
+  Description: You arrive in a kitchen. An usual one. Let's see what's in here. You can make out an opened fridge. The fridge contains a carrot and a parsley. You can see an oven. The oven is empty! What a waste of a day! You make out a table. The table is massive. On the table you can make out a knife. You can make out a counter. The counter is vast. On the counter you see a yellow apple. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. But oh no! there's nothing on this piece of trash.
+  Inventory: You are carrying: a cookbook.
+  Capacity: 1 of 10 items
+  Score: 0 of 4
+  Done: False
+
+
+
+--- assistant ---
+Thought: Now that the cookbook is in my inventory, I should examine it to learn the recipe.
+Action: examine cookbook
+
+--- user ---
+Step: 5 of 20
+Environment:
+  Feedback: You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: carrot Directions: dice the carrot prepare meal
+  Location: Kitchen
+  Description: You arrive in a kitchen. An usual one. Let's see what's in here. You can make out an opened fridge. The fridge contains a carrot and a parsley. You can see an oven. The oven is empty! What a waste of a day! You make out a table. The table is massive. On the table you can make out a knife. You can make out a counter. The counter is vast. On the counter you see a yellow apple. If you haven't noticed it already, there seems to be something there by the wall, it's a stove. But oh no! there's nothing on this piece of trash.
+  Inventory: You are carrying: a cookbook.
+  Capacity: 1 of 10 items
+  Score: 0 of 4
+  Done: False
+
+
+
+--- assistant ---
+Thought: The recipe requires a diced carrot, so I should first take the carrot from the open fridge.
+Action: take carrot from fridge
+

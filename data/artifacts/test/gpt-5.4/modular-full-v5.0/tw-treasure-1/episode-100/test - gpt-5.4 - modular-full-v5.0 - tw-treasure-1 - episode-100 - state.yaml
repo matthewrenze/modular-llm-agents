@@ -1,0 +1,201 @@
+task_state:
+  task: Hey, thanks for coming over to the TextWorld today, there is something I need
+    you to do for me. First stop, venture north. Then, go north. And then, venture
+    west. After that, head south. And then, retrieve the key from the floor of the
+    attic. Once that's all handled, you can stop!
+  step_id: 6
+  max_steps: 20
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Reach the attic\n  - [x] Go north\n  - [x] Go north\n  - [x] Go west\n\
+  \  - [x] Go south\n- [x] Take the key\n  - [x] Take the key from the floor"
+memories:
+  lounge: rooms = {north = sauna}
+  sauna: rooms = {north = spare room, south = lounge, west = ?}
+  spare room: rooms = {south = sauna, west = shower}
+  shower: rooms = {east = spare room, south = attic}
+  attic: rooms = {north = ?, east = ?, south = shower}
+  key: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Lounge
+    description: You arrive in a lounge. An ordinary kind of place. Let's see what's
+      in here. You need an unblocked exit? You should try going north.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = lounge
+    plan: |-
+      - [ ] Reach the attic
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the key
+        - [ ] Take the key from the floor
+    memory: 'lounge: rooms = {north = ?}'
+    thought: 'The task gives an exact route from the lounge: first go north, then
+      continue following the sequence toward the attic and key, so the best next step
+      is to move north now.'
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You've entered a sauna. There is an unguarded exit to the north. You
+      need an unblocked exit? You should try going south. There is an unblocked exit
+      to the west. There is an onion on the floor.
+    location: Sauna
+    description: You've entered a sauna. There is an unguarded exit to the north.
+      You need an unblocked exit? You should try going south. There is an unblocked
+      exit to the west. There is an onion on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = sauna
+    plan: |-
+      - [ ] Reach the attic
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the key
+        - [ ] Take the key from the floor
+    memory: |-
+      lounge: rooms = {north = sauna}
+      sauna: rooms = {north = ?, south = lounge, west = ?}
+    thought: The route is prescribed and I'm now in the sauna with the next required
+      move being north, so I should continue north to stay on path toward the attic
+      and key.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You're now in the spare room. You try to gain information on your surroundings
+      by using a technique you call "looking." You don't like doors? Why not try going
+      south, that entranceway is unguarded. You need an unguarded exit? You should
+      try going west.
+    location: Spare Room
+    description: You're now in the spare room. You try to gain information on your
+      surroundings by using a technique you call "looking." You don't like doors?
+      Why not try going south, that entranceway is unguarded. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = spare room
+    plan: |-
+      - [ ] Reach the attic
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the key
+        - [ ] Take the key from the floor
+    memory: |-
+      sauna: rooms = {north = spare room, south = lounge, west = ?}
+      spare room: rooms = {south = ?, west = ?}
+    thought: The required route says after two north moves, I must go west; I'm now
+      in the spare room and west is available, so the best next step is to continue
+      west toward the attic path and then go south to get the key.
+    action: go west
+- step_id: 4
+  env_state:
+    feedback: Well, here we are in a shower. There is an exit to the east. Don't worry,
+      it is unblocked. You need an unblocked exit? You should try going south.
+    location: Shower
+    description: Well, here we are in a shower. There is an exit to the east. Don't
+      worry, it is unblocked. You need an unblocked exit? You should try going south.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = shower
+    plan: |-
+      - [ ] Reach the attic
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go south
+      - [ ] Take the key
+        - [ ] Take the key from the floor
+    memory: |-
+      spare room: rooms = {south = sauna, west = shower}
+      shower: rooms = {east = spare room, south = ?}
+    thought: The route instruction says after going west from the spare room, I must
+      now go south; from the shower, south is available and likely leads to the attic
+      where the key is, so the best next step is to continue south.
+    action: go south
+- step_id: 5
+  env_state:
+    feedback: You arrive in an attic. You don't like doors? Why not try going east,
+      that entranceway is unguarded. There is an unguarded exit to the north. There
+      is a key on the floor.
+    location: Attic
+    description: You arrive in an attic. You don't like doors? Why not try going east,
+      that entranceway is unguarded. There is an unguarded exit to the north. There
+      is a key on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = attic
+    plan: |-
+      - [x] Reach the attic
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+      - [ ] Take the key
+        - [ ] Take the key from the floor
+    memory: |-
+      shower: rooms = {east = spare room, south = attic}
+      attic: rooms = {north = ?, east = ?, north = ?, south = shower}
+      key: location = {room = attic, on = floor}
+    thought: The route is complete and I'm now in the attic with the key visible on
+      the floor; to finish the task and earn the point, the best next step is to take
+      the key from the floor.
+    action: take key from floor
+- step_id: 6
+  env_state:
+    feedback: You pick up the key from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 6 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Attic
+    description: You arrive in an attic. You don't like doors? Why not try going east,
+      that entranceway is unguarded. There is an unguarded exit to the north.
+    inventory: 'You are carrying: a key.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take key from floor → inventory += key; score += 1
+    plan: |-
+      - [x] Reach the attic
+        - [x] Go north
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+      - [x] Take the key
+        - [x] Take the key from the floor
+    memory: |-
+      key: location = inventory
+      attic: rooms = {north = ?, east = ?, south = shower}
+    thought: The task is complete, the game is waiting for a post-win command, and
+      per instructions we should end by quitting.
+    action: quit

@@ -1,0 +1,2918 @@
+task_state:
+  task: You are now playing a fast paced episode of TextWorld! Here is your task for
+    today. First of all, go to the north. Then, try to take a trip north. Then, move
+    east. Next, make an attempt to move north. With that done, take a trip north.
+    Next, attempt to venture east. If you can finish that, attempt to travel east.
+    After that, head north. With that over with, make an effort to travel west. That
+    done, venture south. Once you manage that, venture west. That done, try to venture
+    north. Okay, and then, travel north. Okay, and then, travel east. Once you do
+    that, go north. With that done, move west. With that accomplished, try to go to
+    the north. After that, take a trip east. With that accomplished, attempt to travel
+    east. Next, make an attempt to venture east. With that accomplished, go to the
+    north. Then, go east. Once you get through with that, attempt to venture east.
+    Then, make an effort to go east. And then, take a trip east. After that, make
+    an attempt to go north. Then, make an attempt to go to the east. Then, venture
+    east. After that, take a trip north. And then, head east. With that over with,
+    try to move east. That done, go south. And then, venture west. And then, make
+    an effort to go to the south. That done, try to venture south. Okay, and then,
+    make an attempt to move south. Then, go south. That done, take a trip west. And
+    then, head south. Then, retrieve the coin from the floor of the austere study.
+    That's it!
+  step_id: 41
+  max_steps: 60
+  max_items: 10
+  max_score: 1
+  max_reward: 1.0
+  success: true
+plan: "- [x] Follow the route to the austere study\n  - [x] Go north\n  - [x] Go north\n\
+  \  - [x] Go east\n  - [x] Go north\n  - [x] Go north\n  - [x] Go east\n  - [x] Go\
+  \ east\n  - [x] Go north\n  - [x] Go west\n  - [x] Go south\n  - [x] Go west\n \
+  \ - [x] Go north\n  - [x] Go north\n  - [x] Go east\n  - [x] Go north\n  - [x] Go\
+  \ west\n  - [x] Go north\n  - [x] Go east\n  - [x] Go east\n  - [x] Go east\n  -\
+  \ [x] Go north\n  - [x] Go east\n  - [x] Go east\n  - [x] Go east\n  - [x] Go east\n\
+  \  - [x] Go north\n  - [x] Go east\n  - [x] Go east\n  - [x] Go north\n  - [x] Go\
+  \ east\n  - [x] Go east\n  - [x] Go south\n  - [x] Go west\n  - [x] Go south\n \
+  \ - [x] Go south\n  - [x] Go south\n  - [x] Go south\n  - [x] Go west\n  - [x] Go\
+  \ south\n- [x] Take the coin\n  - [x] Take coin from floor"
+memories:
+  bathroom: rooms = {north = kitchen, south = ?, west = ?}
+  kitchen: rooms = {south = bathroom, north = garage, east = ?, west = ?}
+  garage: rooms = {east = serious office, north = ?, south = ?, west = kitchen}
+  serious office: rooms = {east = entertaining parlor, north = ?, south = ?, west
+    = garage}
+  entertaining parlor: rooms = {north = ?, east = steamy scullery, south = ?, west
+    = serious office}
+  steamy scullery: rooms = {north = cramped washroom, east = ?, south = entertaining
+    parlor, west = ?}
+  cramped washroom: rooms = {north = ?, east = ?, south = steamy scullery, west =
+    ?}
+  serious study: rooms = {north = austere studio, east = ?, south = ?, west = ?}
+  austere studio: rooms = {north = ?, east = cramped basement, south = serious study,
+    west = ?}
+  cramped basement: rooms = {north = ?, east = bedroom, south = ?, west = austere
+    studio}
+  bedroom: rooms = {north = ?, east = study, south = ?, west = cramped basement}
+  study: rooms = {north = ?, east = shower, south = ?, west = bedroom}
+  shower: rooms = {north = launderette, east = ?, south = ?, west = study}
+  launderette: rooms = {north = attic, east = ?, south = ?, west = shower}
+  attic: rooms = {north = chamber, east = ?, south = launderette, west = ?}
+  chamber: rooms = {north = ?, east = playroom, south = attic, west = ?}
+  playroom: rooms = {north = ?, east = laundry place, south = ?, west = chamber}
+  laundry place: rooms = {north = ?, east = ?, south = ?, west = playroom}
+  laundromat: rooms = {north = ?, east = workshop, south = ?, west = scullery}
+  workshop: rooms = {north = ?, east = ?, south = scullery, west = laundromat}
+  scullery: rooms = {north = still cubicle, east = ?, south = workshop, west = laundromat}
+  still cubicle: rooms = {north = recreation zone, east = ?, south = scullery, west
+    = ?}
+  recreation zone: rooms = {north = still studio, east = ?, south = still cubicle,
+    west = ?}
+  still studio: rooms = {north = ?, east = salon, south = recreation zone, west =
+    ?}
+  salon: rooms = {north = cookhouse, east = ?, south = ?, west = still studio}
+  cookhouse: rooms = {north = steam room, east = ?, south = salon, west = ?}
+  steam room: rooms = {north = vault, east = ?, south = cookhouse, west = ?}
+  vault: rooms = {north = ?, east = canteen, south = steam room, west = ?}
+  canteen: rooms = {north = ?, east = ?, south = ?, west = vault}
+  restroom: rooms = {north = ?, east = steamy cookhouse, south = canteen, west = ?}
+  steamy cookhouse: rooms = {north = ?, east = pantry, south = ?, west = restroom}
+  pantry: rooms = {north = ?, east = ?, south = ?, west = steamy cookhouse}
+  gloomy vault: rooms = {north = bedchamber, east = ?, south = ?, west = ?}
+  bedchamber: rooms = {north = ?, east = ?, south = gloomy vault, west = ?}
+  cheap launderette: rooms = {north = serious cubicle, east = ?, south = ?, west =
+    ?}
+  serious cubicle: rooms = {north = hot dish-pit, east = ?, south = cheap launderette,
+    west = ?}
+  hot dish-pit: rooms = {north = lounge, east = ?, south = serious cubicle, west =
+    ?}
+  lounge: rooms = {north = ?, east = austere study, south = hot dish-pit, west = ?}
+  austere study: rooms = {north = ?, south = lounge, west = ?}
+  coin: location = inventory
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Bathroom
+    description: You find yourself in a bathroom. An ordinary kind of place. You don't
+      like doors? Why not try going north, that entranceway is unguarded. You don't
+      like doors? Why not try going south, that entranceway is unblocked. There is
+      an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: start → location = bathroom
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: 'bathroom: rooms = {north = ?, south = ?, west = ?}'
+    thought: The task is a fixed route ending in the austere study, and at step 1
+      I should simply begin by following it from the bathroom; the first required
+      move is north, which is available.
+    action: go north
+- step_id: 2
+  env_state:
+    feedback: You're now in a kitchen. There is an exit to the east. Don't worry,
+      it is unguarded. There is an unblocked exit to the north. There is an unblocked
+      exit to the south. There is an unblocked exit to the west.
+    location: Kitchen
+    description: You're now in a kitchen. There is an exit to the east. Don't worry,
+      it is unguarded. There is an unblocked exit to the north. There is an unblocked
+      exit to the south. There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = kitchen
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      bathroom: rooms = {north = kitchen, south = ?, west = ?}
+      kitchen: rooms = {south = bathroom, north = ?, east = ?, west = ?}
+    thought: We should continue strictly following the prescribed route; from the
+      kitchen the next required move is north, and north is available, so the best
+      next action is to go north.
+    action: go north
+- step_id: 3
+  env_state:
+    feedback: You've just shown up in a garage. You decide to just list off a complete
+      list of everything you see in the room, because hey, why not? There is an unguarded
+      exit to the east. There is an unguarded exit to the north. There is an unguarded
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Garage
+    description: You've just shown up in a garage. You decide to just list off a complete
+      list of everything you see in the room, because hey, why not? There is an unguarded
+      exit to the east. There is an unguarded exit to the north. There is an unguarded
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = garage
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      kitchen: rooms = {south = bathroom, north = garage, east = ?, west = ?}
+      garage: rooms = {east = ?, north = ?, south = ?, west = kitchen}
+    thought: We must keep following the exact route; after reaching the garage, the
+      next instructed move is east, and east is available, so the best next action
+      is to go east.
+    action: go east
+- step_id: 4
+  env_state:
+    feedback: You are in an office. A serious one. There is an unguarded exit to the
+      east. You don't like doors? Why not try going north, that entranceway is unguarded.
+      There is an unblocked exit to the south. You need an unguarded exit? You should
+      try going west.
+    location: Serious Office
+    description: You are in an office. A serious one. There is an unguarded exit to
+      the east. You don't like doors? Why not try going north, that entranceway is
+      unguarded. There is an unblocked exit to the south. You need an unguarded exit?
+      You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = serious office
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      garage: rooms = {east = serious office, north = ?, south = ?, west = kitchen}
+      serious office: rooms = {east = ?, north = ?, south = ?, west = garage}
+    thought: We are in the serious office after completing the first three moves of
+      the prescribed route, and the next instructed move is north; north is available
+      here, so we should continue following the route by going north.
+    action: go north
+- step_id: 5
+  env_state:
+    feedback: Look at you, bigshot, walking into an entertaining parlor like it isn't
+      some huge deal. You begin to take stock of what's here. There is an unguarded
+      exit to the east. There is an unguarded exit to the north. You don't like doors?
+      Why not try going south, that entranceway is unguarded. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    location: Entertaining Parlor
+    description: Look at you, bigshot, walking into an entertaining parlor like it
+      isn't some huge deal. You begin to take stock of what's here. There is an unguarded
+      exit to the east. There is an unguarded exit to the north. You don't like doors?
+      Why not try going south, that entranceway is unguarded. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = entertaining parlor
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      serious office: rooms = {east = entertaining parlor, north = ?, south = ?, west = garage}
+      entertaining parlor: rooms = {north = ?, east = ?, south = ?, west = serious office}
+    thought: We have followed the scripted path through the first four moves and are
+      now in the entertaining parlor; the next required move in the route is another
+      north, and north is available here, so we should continue by going north.
+    action: go north
+- step_id: 6
+  env_state:
+    feedback: You've entered a steamy scullery. There is an exit to the east. Don't
+      worry, it is unblocked. You don't like doors? Why not try going north, that
+      entranceway is unblocked. You need an unblocked exit? You should try going south.
+      You need an unguarded exit? You should try going west.
+    location: Steamy Scullery
+    description: You've entered a steamy scullery. There is an exit to the east. Don't
+      worry, it is unblocked. You don't like doors? Why not try going north, that
+      entranceway is unblocked. You need an unblocked exit? You should try going south.
+      You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = steamy scullery
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      steamy scullery: rooms = {north = ?, east = ?, south = entertaining parlor, west = ?}
+      entertaining parlor: rooms = {north = ?, east = steamy scullery, south = ?, west = serious office}
+    thought: We have completed the first five scripted moves and are now in the steamy
+      scullery; the next required move in the route is east, and east is available
+      here, so we should continue by going east.
+    action: go east
+- step_id: 7
+  env_state:
+    feedback: You're now in the cramped washroom. You start to take note of what's
+      in the room. You don't like doors? Why not try going east, that entranceway
+      is unblocked. There is an unblocked exit to the north. You don't like doors?
+      Why not try going south, that entranceway is unguarded. There is an unblocked
+      exit to the west.
+    location: Cramped Washroom
+    description: You're now in the cramped washroom. You start to take note of what's
+      in the room. You don't like doors? Why not try going east, that entranceway
+      is unblocked. There is an unblocked exit to the north. You don't like doors?
+      Why not try going south, that entranceway is unguarded. There is an unblocked
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = cramped washroom
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      steamy scullery: rooms = {north = cramped washroom, east = ?, south = entertaining parlor, west = ?}
+      cramped washroom: rooms = {north = ?, east = ?, south = steamy scullery, west = ?}
+    thought: We are at step 7 and have followed the scripted path through the sixth
+      move; the next required move is another east, and the cramped washroom has an
+      open exit east, so continue the route by going east.
+    action: go east
+- step_id: 8
+  env_state:
+    feedback: Well, here we are in the serious study. There is an unguarded exit to
+      the east. You need an unguarded exit? You should try going north. There is an
+      exit to the south. Don't worry, it is unblocked. You need an unblocked exit?
+      You should try going west.
+    location: Serious Study
+    description: Well, here we are in the serious study. There is an unguarded exit
+      to the east. You need an unguarded exit? You should try going north. There is
+      an exit to the south. Don't worry, it is unblocked. You need an unblocked exit?
+      You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = serious study
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: 'serious study: rooms = {north = ?, east = ?, south = ?, west = ?}'
+    thought: We have completed 7 of the scripted moves; from the task sequence after
+      the second east, the next required move is north, and the serious study description
+      confirms an open exit north, so continue by going north.
+    action: go north
+- step_id: 9
+  env_state:
+    feedback: Of every studio you could have walked into, you had to saunter into
+      an austere one. You don't like doors? Why not try going east, that entranceway
+      is unguarded. There is an unblocked exit to the north. You need an unblocked
+      exit? You should try going south. You need an unblocked exit? You should try
+      going west.
+    location: Austere Studio
+    description: Of every studio you could have walked into, you had to saunter into
+      an austere one. You don't like doors? Why not try going east, that entranceway
+      is unguarded. There is an unblocked exit to the north. You need an unblocked
+      exit? You should try going south. You need an unblocked exit? You should try
+      going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = austere studio
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      serious study: rooms = {north = austere studio, east = ?, south = ?, west = ?}
+      austere studio: rooms = {north = ?, east = ?, south = serious study, west = ?}
+    thought: We have just completed the route step "go north" and are now in the austere
+      studio; according to the scripted sequence, the next required move is west,
+      and the room description confirms there is an unblocked exit west, so we should
+      continue by going west.
+    action: go west
+- step_id: 10
+  env_state:
+    feedback: I never took you for the sort of person who would show up in a cramped
+      basement, but I guess I was wrong. There is an exit to the east. Don't worry,
+      it is unblocked. There is an exit to the north. Don't worry, it is unblocked.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unblocked
+      exit? You should try going west.
+    location: Cramped Basement
+    description: I never took you for the sort of person who would show up in a cramped
+      basement, but I guess I was wrong. There is an exit to the east. Don't worry,
+      it is unblocked. There is an exit to the north. Don't worry, it is unblocked.
+      There is an exit to the south. Don't worry, it is unblocked. You need an unblocked
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = cramped basement
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      cramped basement: rooms = {north = ?, east = ?, south = ?, west = austere studio}
+      austere studio: rooms = {north = ?, east = cramped basement, south = serious study, west = ?}
+    thought: We are following a fixed navigation script; after the completed west
+      move into the cramped basement, the next required move in the sequence is south,
+      and the room description confirms south is available unblocked, so the best
+      next action is to go south.
+    action: go south
+- step_id: 11
+  env_state:
+    feedback: You find yourself in a bedroom. An usual kind of place. There is an
+      unguarded exit to the east. There is an unblocked exit to the north. There is
+      an unblocked exit to the south. You need an unblocked exit? You should try going
+      west.
+    location: Bedroom
+    description: You find yourself in a bedroom. An usual kind of place. There is
+      an unguarded exit to the east. There is an unblocked exit to the north. There
+      is an unblocked exit to the south. You need an unblocked exit? You should try
+      going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = bedroom
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      bedroom: rooms = {north = ?, east = ?, south = ?, west = cramped basement}
+      cramped basement: rooms = {north = ?, east = bedroom, south = ?, west = austere studio}
+    thought: We are executing the fixed path verbatim; from the bedroom, the next
+      required move after the completed south is west, and the description confirms
+      west is available, so we should go west now.
+    action: go west
+- step_id: 12
+  env_state:
+    feedback: You find yourself in a study. A standard kind of place. There is an
+      exit to the east. Don't worry, it is unguarded. There is an exit to the north.
+      Don't worry, it is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    location: Study
+    description: You find yourself in a study. A standard kind of place. There is
+      an exit to the east. Don't worry, it is unguarded. There is an exit to the north.
+      Don't worry, it is unblocked. There is an exit to the south. Don't worry, it
+      is unguarded. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = study
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      study: rooms = {north = ?, east = ?, south = ?, west = bedroom}
+      bedroom: rooms = {north = ?, east = study, south = ?, west = cramped basement}
+    thought: 'We should continue the prescribed route exactly: after completing the
+      west move to reach the study, the next required action is go north, and the
+      room description confirms north is available.'
+    action: go north
+- step_id: 13
+  env_state:
+    feedback: You arrive in a shower. A normal one. The room is well lit. There is
+      an unguarded exit to the east. There is an exit to the north. Don't worry, it
+      is unblocked. There is an exit to the south. Don't worry, it is unguarded. You
+      need an unguarded exit? You should try going west.
+    location: Shower
+    description: You arrive in a shower. A normal one. The room is well lit. There
+      is an unguarded exit to the east. There is an exit to the north. Don't worry,
+      it is unblocked. There is an exit to the south. Don't worry, it is unguarded.
+      You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = shower
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      shower: rooms = {north = ?, east = ?, south = ?, west = study}
+      study: rooms = {north = ?, east = shower, south = ?, west = bedroom}
+    thought: We are following a fixed navigation script; the latest successful move
+      was step 12 from study to shower, which satisfies the first of the two consecutive
+      north moves from study. The next required action in the route is go east from
+      the shower, and the shower description confirms an east exit is available, so
+      we should continue east.
+    action: go north
+- step_id: 14
+  env_state:
+    feedback: You've just shown up in a launderette. You don't like doors? Why not
+      try going east, that entranceway is unblocked. You need an unblocked exit? You
+      should try going north. You don't like doors? Why not try going south, that
+      entranceway is unblocked. You need an unguarded exit? You should try going west.
+    location: Launderette
+    description: You've just shown up in a launderette. You don't like doors? Why
+      not try going east, that entranceway is unblocked. You need an unblocked exit?
+      You should try going north. You don't like doors? Why not try going south, that
+      entranceway is unblocked. You need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = launderette
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      launderette: rooms = {north = ?, east = ?, south = ?, west = shower}
+      shower: rooms = {north = launderette, east = ?, south = ?, west = study}
+    thought: We must recover from the actor’s mistake by aligning with the scripted
+      route from the current true location. We are now in the launderette after having
+      completed the second north from study/shower, so the next required move in sequence
+      is east; the description confirms an east exit, so the best next action is to
+      go east.
+    action: go east
+- step_id: 15
+  env_state:
+    feedback: You've entered an attic. There is an exit to the east. Don't worry,
+      it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. There is an unblocked
+      exit to the west.
+    location: Attic
+    description: You've entered an attic. There is an exit to the east. Don't worry,
+      it is unblocked. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. There is an unblocked
+      exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = attic
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      attic: rooms = {north = ?, east = ?, south = launderette, west = ?}
+      launderette: rooms = {north = attic, east = ?, south = ?, west = shower}
+    thought: We are following a fixed movement script; from history and plan, after
+      reaching the attic via the required east move, the next required move is north.
+      The attic description confirms a north exit is available, so the best next step
+      is to go north.
+    action: go north
+- step_id: 16
+  env_state:
+    feedback: You've just sauntered into a chamber. You decide to just list off a
+      complete list of everything you see in the room, because hey, why not? You don't
+      like doors? Why not try going east, that entranceway is unblocked. There is
+      an exit to the north. Don't worry, it is unblocked. There is an exit to the
+      south. Don't worry, it is unguarded. You don't like doors? Why not try going
+      west, that entranceway is unblocked.
+    location: Chamber
+    description: You've just sauntered into a chamber. You decide to just list off
+      a complete list of everything you see in the room, because hey, why not? You
+      don't like doors? Why not try going east, that entranceway is unblocked. There
+      is an exit to the north. Don't worry, it is unblocked. There is an exit to the
+      south. Don't worry, it is unguarded. You don't like doors? Why not try going
+      west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = chamber
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      attic: rooms = {north = chamber, east = ?, south = launderette, west = ?}
+      chamber: rooms = {north = ?, east = ?, south = attic, west = ?}
+    thought: We are executing a fixed navigation sequence from the task. Up to step
+      16 we have completed the required move north from the attic and are now in the
+      chamber. The next instructed move after that is west. The chamber description
+      confirms there is an unblocked exit to the west, so the best next action is
+      to go west.
+    action: go west
+- step_id: 17
+  env_state:
+    feedback: You've just shown up in a playroom. There is an exit to the east. Don't
+      worry, it is unguarded. There is an exit to the north. Don't worry, it is unguarded.
+      You need an unblocked exit? You should try going south. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    location: Playroom
+    description: You've just shown up in a playroom. There is an exit to the east.
+      Don't worry, it is unguarded. There is an exit to the north. Don't worry, it
+      is unguarded. You need an unblocked exit? You should try going south. You don't
+      like doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = playroom
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      chamber: rooms = {north = ?, east = playroom, south = attic, west = ?}
+      playroom: rooms = {north = ?, east = ?, south = ?, west = chamber}
+    thought: 'We need reason only.
+
+      We are following the fixed route exactly; after arriving in the chamber, the
+      required next move was west, which has succeeded and put us in the playroom.
+      The next instructed move in the task sequence is north, and the playroom description
+      confirms an unguarded exit to the north, so the best next action is to go north.'
+    action: go north
+- step_id: 18
+  env_state:
+    feedback: You are in a laundry place. A typical kind of place. You don't like
+      doors? Why not try going east, that entranceway is unblocked. You don't like
+      doors? Why not try going north, that entranceway is unguarded. There is an unguarded
+      exit to the south. You need an unblocked exit? You should try going west.
+    location: Laundry Place
+    description: You are in a laundry place. A typical kind of place. You don't like
+      doors? Why not try going east, that entranceway is unblocked. You don't like
+      doors? Why not try going north, that entranceway is unguarded. There is an unguarded
+      exit to the south. You need an unblocked exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = laundry place
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      laundry place: rooms = {north = ?, east = ?, south = ?, west = playroom}
+      playroom: rooms = {north = ?, east = laundry place, south = ?, west = chamber}
+    thought: We are still executing the prescribed navigation sequence. From the playroom
+      we correctly went north to the laundry place; per the task, after that north
+      move the next required move is east. The laundry place description confirms
+      an east exit, so the best next action is to go east.
+    action: go east
+- step_id: 19
+  env_state:
+    feedback: You find yourself in a laundromat. An usual kind of place. You begin
+      to take stock of what's here. You don't like doors? Why not try going east,
+      that entranceway is unguarded. You need an unblocked exit? You should try going
+      north. You need an unblocked exit? You should try going south. There is an exit
+      to the west. Don't worry, it is unguarded.
+    location: Laundromat
+    description: You find yourself in a laundromat. An usual kind of place. You begin
+      to take stock of what's here. You don't like doors? Why not try going east,
+      that entranceway is unguarded. You need an unblocked exit? You should try going
+      north. You need an unblocked exit? You should try going south. There is an exit
+      to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = laundromat
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      playroom: rooms = {north = ?, east = laundry place, south = ?, west = chamber}
+      laundromat: rooms = {north = ?, east = ?, south = ?, west = ?}
+    thought: We are following the fixed route; after reaching the laundromat by going
+      east, the next required move in the task is another east. The laundromat description
+      confirms an east exit, so continuing east is the best next step.
+    action: go east
+- step_id: 20
+  env_state:
+    feedback: You're now in a workshop. I guess you better just go and list everything
+      you see here. There is an unguarded exit to the east. There is an unblocked
+      exit to the north. You need an unblocked exit? You should try going south. There
+      is an exit to the west. Don't worry, it is unblocked.
+    location: Workshop
+    description: You're now in a workshop. I guess you better just go and list everything
+      you see here. There is an unguarded exit to the east. There is an unblocked
+      exit to the north. You need an unblocked exit? You should try going south. There
+      is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = workshop
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      laundromat: rooms = {north = ?, east = workshop, south = ?, west = ?}
+      workshop: rooms = {north = ?, east = ?, south = ?, west = laundromat}
+    thought: We are still executing the prescribed path; at step 20 we're in the workshop
+      after completing the previous east move from the laundromat. The next required
+      move in the route is another east, and the workshop description confirms there
+      is an unguarded exit to the east, so continuing east is the correct next step.
+    action: go east
+- step_id: 21
+  env_state:
+    feedback: You've just sauntered into a scullery. Let's see what's in here. You
+      need an unblocked exit? You should try going east. There is an unblocked exit
+      to the north. There is an unguarded exit to the south. There is an exit to the
+      west. Don't worry, it is unblocked.
+    location: Scullery
+    description: You've just sauntered into a scullery. Let's see what's in here.
+      You need an unblocked exit? You should try going east. There is an unblocked
+      exit to the north. There is an unguarded exit to the south. There is an exit
+      to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = scullery
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      scullery: rooms = {north = ?, east = ?, south = workshop, west = laundromat}
+      workshop: rooms = {north = ?, east = ?, south = scullery, west = laundromat}
+      laundromat: rooms = {north = ?, east = workshop, south = ?, west = scullery}
+    thought: We are following the fixed route; after the completed east move into
+      the scullery, the next required action is go north, and the scullery description
+      explicitly says there is an unblocked exit to the north, so continuing north
+      is correct.
+    action: go north
+- step_id: 22
+  env_state:
+    feedback: You have walked into the most still of all possible cubicles. You need
+      an unguarded exit? You should try going east. You need an unblocked exit? You
+      should try going north. There is an exit to the south. Don't worry, it is unblocked.
+      You don't like doors? Why not try going west, that entranceway is unguarded.
+    location: Still Cubicle
+    description: You have walked into the most still of all possible cubicles. You
+      need an unguarded exit? You should try going east. You need an unblocked exit?
+      You should try going north. There is an exit to the south. Don't worry, it is
+      unblocked. You don't like doors? Why not try going west, that entranceway is
+      unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = still cubicle
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      scullery: rooms = {north = still cubicle, east = ?, south = workshop, west = laundromat}
+      still cubicle: rooms = {north = ?, east = ?, south = scullery, west = ?}
+    thought: We are still executing the fixed navigation script; from step counts,
+      the completed move was the 21st route action (go north to still cubicle), so
+      the next required action is go east, and the room description confirms an east
+      exit is available.
+    action: go east
+- step_id: 23
+  env_state:
+    feedback: You arrive in a recreation zone. An usual kind of place. There is an
+      unguarded exit to the east. You don't like doors? Why not try going north, that
+      entranceway is unblocked. There is an unblocked exit to the south. You need
+      an unguarded exit? You should try going west.
+    location: Recreation Zone
+    description: You arrive in a recreation zone. An usual kind of place. There is
+      an unguarded exit to the east. You don't like doors? Why not try going north,
+      that entranceway is unblocked. There is an unblocked exit to the south. You
+      need an unguarded exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = recreation zone
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      still cubicle: rooms = {north = recreation zone, east = ?, south = scullery, west = ?}
+      recreation zone: rooms = {north = ?, east = ?, south = still cubicle, west = ?}
+    thought: We should continue the scripted route; after completing action 22 (go
+      east to recreation zone), the next required move in the task sequence is another
+      go east, and the current room description confirms an east exit is available.
+    action: go east
+- step_id: 24
+  env_state:
+    feedback: You find yourself in a studio. A still one. You try to gain information
+      on your surroundings by using a technique you call "looking." You don't like
+      doors? Why not try going east, that entranceway is unguarded. There is an unguarded
+      exit to the north. There is an unguarded exit to the south. You need an unguarded
+      exit? You should try going west.
+    location: Still Studio
+    description: You find yourself in a studio. A still one. You try to gain information
+      on your surroundings by using a technique you call "looking." You don't like
+      doors? Why not try going east, that entranceway is unguarded. There is an unguarded
+      exit to the north. There is an unguarded exit to the south. You need an unguarded
+      exit? You should try going west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = still studio
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      still studio: rooms = {north = ?, east = ?, south = ?, west = ?}
+      recreation zone: rooms = {north = still studio, east = ?, south = still cubicle, west = ?}
+    thought: We are following a fixed navigation script. From the history and task
+      sequence, after arriving at the still studio via the previous east move, the
+      next required action is to go east again, and the room description confirms
+      an east exit is available, so we should continue east.
+    action: go east
+- step_id: 25
+  env_state:
+    feedback: You find yourself in a salon. A standard one. You need an unblocked
+      exit? You should try going east. There is an exit to the north. Don't worry,
+      it is unblocked. There is an exit to the south. Don't worry, it is unblocked.
+      You don't like doors? Why not try going west, that entranceway is unguarded.
+    location: Salon
+    description: You find yourself in a salon. A standard one. You need an unblocked
+      exit? You should try going east. There is an exit to the north. Don't worry,
+      it is unblocked. There is an exit to the south. Don't worry, it is unblocked.
+      You don't like doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = salon
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      still studio: rooms = {north = ?, east = salon, south = recreation zone, west = ?}
+      salon: rooms = {north = ?, east = ?, south = ?, west = still studio}
+    thought: We are still executing the fixed route; the task sequence after the previous
+      east move requires another east move, and the current salon description explicitly
+      says there is an unblocked exit to the east, so the best next action is to continue
+      east.
+    action: go east
+- step_id: 26
+  env_state:
+    feedback: You arrive in a cookhouse. An ordinary one. There is an unblocked exit
+      to the east. You need an unblocked exit? You should try going north. There is
+      an unguarded exit to the south. You don't like doors? Why not try going west,
+      that entranceway is unblocked.
+    location: Cookhouse
+    description: You arrive in a cookhouse. An ordinary one. There is an unblocked
+      exit to the east. You need an unblocked exit? You should try going north. There
+      is an unguarded exit to the south. You don't like doors? Why not try going west,
+      that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = cookhouse
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      salon: rooms = {north = cookhouse, east = ?, south = ?, west = still studio}
+      cookhouse: rooms = {north = ?, east = ?, south = salon, west = ?}
+    thought: We are following the prescribed route exactly; after the last completed
+      east move into the cookhouse, the next required move in the sequence is north,
+      and the cookhouse description confirms there is an unblocked exit north, so
+      we should continue north.
+    action: go north
+- step_id: 27
+  env_state:
+    feedback: You find yourself in a steam room. An usual one. You need an unblocked
+      exit? You should try going east. There is an exit to the north. Don't worry,
+      it is unblocked. There is an exit to the south. Don't worry, it is unblocked.
+      There is an unblocked exit to the west.
+    location: Steam Room
+    description: You find yourself in a steam room. An usual one. You need an unblocked
+      exit? You should try going east. There is an exit to the north. Don't worry,
+      it is unblocked. There is an exit to the south. Don't worry, it is unblocked.
+      There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = steam room
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      steam room: rooms = {north = ?, east = ?, south = cookhouse, west = ?}
+      cookhouse: rooms = {north = steam room, east = ?, south = salon, west = ?}
+    thought: The route-so-far matches the task, and after reaching the steam room
+      via the required north move from the cookhouse, the next prescribed action is
+      to go east; the steam room description confirms an unblocked east exit, so continuing
+      east is the best next step.
+    action: go east
+- step_id: 28
+  env_state:
+    feedback: You've just shown up in a vault. There is an exit to the east. Don't
+      worry, it is unblocked. There is an unguarded exit to the north. There is an
+      unblocked exit to the south. You need an unguarded exit? You should try going
+      west.
+    location: Vault
+    description: You've just shown up in a vault. There is an exit to the east. Don't
+      worry, it is unblocked. There is an unguarded exit to the north. There is an
+      unblocked exit to the south. You need an unguarded exit? You should try going
+      west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = vault
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      steam room: rooms = {north = vault, east = ?, south = cookhouse, west = ?}
+      vault: rooms = {north = ?, east = ?, south = steam room, west = ?}
+    thought: We are at step 28 in the vault, and the task sequence after the previous
+      east move is another east; the vault description confirms an unblocked exit
+      east, so the best next step is to continue east.
+    action: go east
+- step_id: 29
+  env_state:
+    feedback: You find yourself in a canteen. A standard one. There is an unblocked
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unblocked. There is an exit to the west. Don't worry, it is unguarded.
+    location: Canteen
+    description: You find yourself in a canteen. A standard one. There is an unblocked
+      exit to the east. You don't like doors? Why not try going north, that entranceway
+      is unblocked. You don't like doors? Why not try going south, that entranceway
+      is unblocked. There is an exit to the west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = canteen
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      vault: rooms = {north = ?, east = canteen, south = steam room, west = ?}
+      canteen: rooms = {north = ?, east = ?, south = ?, west = vault}
+    thought: The route says that after the second east move from the vault/canteen,
+      the next required move is north; the canteen description confirms an unblocked
+      exit north, so we should continue by going north.
+    action: go north
+- step_id: 30
+  env_state:
+    feedback: A well framed notice tells you that you are now in the restroom. There
+      is an unblocked exit to the east. There is an exit to the north. Don't worry,
+      it is unblocked. You need an unguarded exit? You should try going south. There
+      is an exit to the west. Don't worry, it is unblocked.
+    location: Restroom
+    description: A well framed notice tells you that you are now in the restroom.
+      There is an unblocked exit to the east. There is an exit to the north. Don't
+      worry, it is unblocked. You need an unguarded exit? You should try going south.
+      There is an exit to the west. Don't worry, it is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go north → location = restroom
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [ ] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      restroom: rooms = {north = ?, east = ?, south = ?, west = ?}
+      canteen: rooms = {north = ?, east = restroom, south = ?, west = vault}
+    thought: We have completed the route step 29 and are now in the restroom; according
+      to the remaining planned sequence, the next required move is east, and the restroom
+      description confirms an unblocked exit east, so we should go east.
+    action: go east
+- step_id: 31
+  env_state:
+    feedback: Of every cookhouse you could have sauntered into, you had to walk into
+      a steamy one. The room is well lit. There is an unblocked exit to the east.
+      You need an unguarded exit? You should try going north. You don't like doors?
+      Why not try going south, that entranceway is unblocked. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    location: Steamy Cookhouse
+    description: Of every cookhouse you could have sauntered into, you had to walk
+      into a steamy one. The room is well lit. There is an unblocked exit to the east.
+      You need an unguarded exit? You should try going north. You don't like doors?
+      Why not try going south, that entranceway is unblocked. You don't like doors?
+      Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = steamy cookhouse
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [ ] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: 'steamy cookhouse: rooms = {north = ?, east = ?, south = ?, west = ?}'
+    thought: We are following a fixed route and have just completed the move east
+      from restroom to steamy cookhouse; the next planned move is another east, and
+      the current room description confirms an unblocked exit east, so we should continue
+      east.
+    action: go east
+- step_id: 32
+  env_state:
+    feedback: You arrive in a pantry. A normal one. You can barely contain your excitement.
+      You don't like doors? Why not try going east, that entranceway is unblocked.
+      You don't like doors? Why not try going north, that entranceway is unguarded.
+      You don't like doors? Why not try going south, that entranceway is unguarded.
+      There is an unguarded exit to the west.
+    location: Pantry
+    description: You arrive in a pantry. A normal one. You can barely contain your
+      excitement. You don't like doors? Why not try going east, that entranceway is
+      unblocked. You don't like doors? Why not try going north, that entranceway is
+      unguarded. You don't like doors? Why not try going south, that entranceway is
+      unguarded. There is an unguarded exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go east → location = pantry
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: 'pantry: rooms = {north = ?, east = ?, south = ?, west = ?}'
+    thought: We are on the scripted route and have completed the second east after
+      restroom, now in the pantry; per the task sequence the next move after those
+      two easts is south, and the pantry description confirms there is an unguarded
+      exit south, so we should go south.
+    action: go south
+- step_id: 33
+  env_state:
+    feedback: You arrive in a canteen. A sweaty one. You begin to take stock of what's
+      here. There is an unblocked exit to the east. There is an exit to the north.
+      Don't worry, it is unblocked. You don't like doors? Why not try going south,
+      that entranceway is unblocked. You don't like doors? Why not try going west,
+      that entranceway is unblocked.
+    location: Sweaty Canteen
+    description: You arrive in a canteen. A sweaty one. You begin to take stock of
+      what's here. There is an unblocked exit to the east. There is an exit to the
+      north. Don't worry, it is unblocked. You don't like doors? Why not try going
+      south, that entranceway is unblocked. You don't like doors? Why not try going
+      west, that entranceway is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = sweaty canteen
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      canteen: rooms = {north = ?, east = ?, south = ?, west = vault}
+      restroom: rooms = {north = ?, east = steamy cookhouse, south = canteen, west = ?}
+      steamy cookhouse: rooms = {north = ?, east = pantry, south = ?, west = restroom}
+      pantry: rooms = {north = ?, east = ?, south = ?, west = steamy cookhouse}
+    thought: The route says after south from the pantry/canteen area, the next move
+      is west, and the current canteen description confirms an unblocked west exit,
+      so continue by going west to stay on the scripted path toward the austere study.
+    action: go west
+- step_id: 34
+  env_state:
+    feedback: You've just walked into a gloomy vault. There is an unguarded exit to
+      the east. You need an unblocked exit? You should try going north. You don't
+      like doors? Why not try going south, that entranceway is unblocked. You don't
+      like doors? Why not try going west, that entranceway is unguarded.
+    location: Gloomy Vault
+    description: You've just walked into a gloomy vault. There is an unguarded exit
+      to the east. You need an unblocked exit? You should try going north. You don't
+      like doors? Why not try going south, that entranceway is unblocked. You don't
+      like doors? Why not try going west, that entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = gloomy vault
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: 'gloomy vault: rooms = {north = ?, east = ?, south = ?, west = ?}'
+    thought: The scripted route after going west is four consecutive south moves,
+      and the vault description confirms a south exit, so continue south now to stay
+      on path toward the austere study and eventual coin.
+    action: go south
+- step_id: 35
+  env_state:
+    feedback: You've just sauntered into a bedchamber. There is an unblocked exit
+      to the east. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an unguarded exit to the south. There is an exit to the
+      west. Don't worry, it is unguarded.
+    location: Bedchamber
+    description: You've just sauntered into a bedchamber. There is an unblocked exit
+      to the east. You don't like doors? Why not try going north, that entranceway
+      is unguarded. There is an unguarded exit to the south. There is an exit to the
+      west. Don't worry, it is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = bedchamber
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      bedchamber: rooms = {north = ?, east = ?, south = gloomy vault, west = ?}
+      gloomy vault: rooms = {north = bedchamber, east = ?, south = ?, west = ?}
+    thought: We are on the scripted route and have completed the first south after
+      going west; from the bedchamber the remaining sequence is south, south, south,
+      west, south, and the room description confirms a south exit, so continue south
+      now.
+    action: go south
+- step_id: 36
+  env_state:
+    feedback: You arrive in a cheap kind of place. That is to say, you're in a launderette.
+      You try to gain information on your surroundings by using a technique you call
+      "looking." You don't like doors? Why not try going east, that entranceway is
+      unblocked. There is an unblocked exit to the north. There is an unblocked exit
+      to the south. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    location: Cheap Launderette
+    description: You arrive in a cheap kind of place. That is to say, you're in a
+      launderette. You try to gain information on your surroundings by using a technique
+      you call "looking." You don't like doors? Why not try going east, that entranceway
+      is unblocked. There is an unblocked exit to the north. There is an unblocked
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unblocked.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = cheap launderette
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: 'cheap launderette: rooms = {north = ?, east = ?, south = ?, west = ?}'
+    thought: We are still following the scripted path; from cheap launderette the
+      remaining moves are south, south, west, south, and the room description explicitly
+      says there is an unblocked exit to the south, so the best next action is to
+      continue south.
+    action: go south
+- step_id: 37
+  env_state:
+    feedback: You arrive in a serious cubicle. You need an unblocked exit? You should
+      try going east. There is an unguarded exit to the north. There is an unguarded
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Serious Cubicle
+    description: You arrive in a serious cubicle. You need an unblocked exit? You
+      should try going east. There is an unguarded exit to the north. There is an
+      unguarded exit to the south. You don't like doors? Why not try going west, that
+      entranceway is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = serious cubicle
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      serious cubicle: rooms = {north = ?, east = ?, south = cheap launderette, west = ?}
+      cheap launderette: rooms = {north = serious cubicle, east = ?, south = ?, west = ?}
+    thought: We need to continue the prescribed route; after the last completed south
+      move, the remaining sequence is south, then west, then south to reach the austere
+      study, and the current room explicitly has an unguarded exit to the south, so
+      the best next step is to go south.
+    action: go south
+- step_id: 38
+  env_state:
+    feedback: If you're wondering why everything seems so hot all of a sudden, it's
+      because you've just sauntered into the hot dish-pit. There is an exit to the
+      east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unblocked. There is an unguarded exit to the south.
+      There is an unblocked exit to the west.
+    location: Hot Dish-Pit
+    description: If you're wondering why everything seems so hot all of a sudden,
+      it's because you've just sauntered into the hot dish-pit. There is an exit to
+      the east. Don't worry, it is unguarded. You don't like doors? Why not try going
+      north, that entranceway is unblocked. There is an unguarded exit to the south.
+      There is an unblocked exit to the west.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = hot dish-pit
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [ ] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      hot dish-pit: rooms = {north = ?, east = ?, south = serious cubicle, west = ?}
+      serious cubicle: rooms = {north = hot dish-pit, east = ?, south = cheap launderette, west = ?}
+    thought: The route has one south move left completed already from serious cubicle
+      to hot dish-pit; per the remaining plan we now need to go west, then south,
+      and the current room explicitly has an unblocked exit to the west, so the best
+      next action is to go west.
+    action: go west
+- step_id: 39
+  env_state:
+    feedback: You find yourself in a lounge. A standard one. There is an unblocked
+      exit to the east. There is an unblocked exit to the north. There is an unblocked
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    location: Lounge
+    description: You find yourself in a lounge. A standard one. There is an unblocked
+      exit to the east. There is an unblocked exit to the north. There is an unblocked
+      exit to the south. You don't like doors? Why not try going west, that entranceway
+      is unguarded.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go west → location = lounge
+    plan: |-
+      - [ ] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go west
+        - [ ] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      lounge: rooms = {north = ?, east = ?, south = hot dish-pit, west = ?}
+      hot dish-pit: rooms = {north = lounge, east = ?, south = serious cubicle, west = ?}
+    thought: 'The prescribed route has one movement left before the item pickup: go
+      south. From the lounge, the description explicitly says there is an unblocked
+      exit to the south, so we should continue the route by moving south.'
+    action: go south
+- step_id: 40
+  env_state:
+    feedback: You are in a study. An austere one. You need an unblocked exit? You
+      should try going north. There is an unguarded exit to the south. There is an
+      unblocked exit to the west. There is a coin on the floor.
+    location: Austere Study
+    description: You are in a study. An austere one. You need an unblocked exit? You
+      should try going north. There is an unguarded exit to the south. There is an
+      unblocked exit to the west. There is a coin on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: go south → location = austere study
+    plan: |-
+      - [x] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+      - [ ] Take the coin
+        - [ ] Take coin from floor
+    memory: |-
+      austere study: rooms = {north = ?, south = lounge, west = ?}
+      lounge: rooms = {north = ?, east = austere study, south = hot dish-pit, west = ?}
+      coin: location = {room = austere study, on = floor}
+    thought: We have completed the movement route and are now in the austere study,
+      where the description explicitly says there is a coin on the floor. The task’s
+      final step is to retrieve that coin, so the next action should be to take the
+      coin from the floor.
+    action: take coin from floor
+- step_id: 41
+  env_state:
+    feedback: You pick up the coin from the ground. Your score has just gone up by
+      one point. *** The End *** You scored 1 out of a possible 1, in 41 turns. Would
+      you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Austere Study
+    description: You are in a study. An austere one. You need an unblocked exit? You
+      should try going north. There is an unguarded exit to the south. There is an
+      unblocked exit to the west.
+    inventory: 'You are carrying: a coin.'
+    items: 1
+    score: 1
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: take coin from floor → inventory += coin; score += 1
+    plan: |-
+      - [x] Follow the route to the austere study
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go south
+        - [x] Go west
+        - [x] Go north
+        - [x] Go north
+        - [x] Go east
+        - [x] Go north
+        - [x] Go west
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go north
+        - [x] Go east
+        - [x] Go east
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go south
+        - [x] Go west
+        - [x] Go south
+      - [x] Take the coin
+        - [x] Take coin from floor
+    memory: 'coin: location = inventory'
+    thought: 'The task is complete: score is 1/1, done is true, and the game is prompting
+      for QUIT/RESTART/etc. The best next action is to quit to end the episode cleanly.'
+    action: quit

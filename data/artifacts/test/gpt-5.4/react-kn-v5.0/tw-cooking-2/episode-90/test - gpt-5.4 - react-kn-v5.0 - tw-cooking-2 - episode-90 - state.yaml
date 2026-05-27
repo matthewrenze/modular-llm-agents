@@ -1,0 +1,825 @@
+task_state:
+  task: You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen
+    for the recipe. Once done, enjoy your meal!
+  step_id: 28
+  max_steps: 61
+  max_items: 5
+  max_score: 16
+  max_reward: 1.0
+  success: true
+plan: ''
+memories: {}
+step_history:
+- step_id: 1
+  env_state:
+    feedback: ''
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out a
+      closed fridge. You can make out an oven. As if things weren't amazing enough
+      already, you can even see a table. On the table you can make out a cookbook.
+      Suddenly, you bump your head on the ceiling, but it's not such a bad bump that
+      it's going to prevent you from looking at objects and even things. You rest
+      your hand against a wall, but you miss the wall and fall onto a counter. The
+      counter is vast. On the counter you make out a red hot pepper, a green hot pepper,
+      a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw
+      purple potato and a knife. You smell an interesting smell, and follow it to
+      a stove. You wonder idly who left that here. The stove is conventional. But
+      the thing is empty, unfortunately.
+    inventory: 'You are carrying: a red onion and a white onion.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To cook the correct meal, I should first read the cookbook on the table
+      to learn the recipe and required preparation steps.
+    action: examine cookbook
+- step_id: 2
+  env_state:
+    feedback: 'You open the copy of "Cooking: A Modern Approach (3rd Ed.)" and start
+      reading: Recipe #1 --------- Gather all following ingredients and follow the
+      directions to prepare this tasty meal. Ingredients: white tuna red hot pepper
+      block of cheese red onion green hot pepper Directions: chop the white tuna fry
+      the white tuna dice the red hot pepper fry the red hot pepper slice the block
+      of cheese fry the block of cheese slice the red onion roast the red onion chop
+      the green hot pepper roast the green hot pepper prepare meal'
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out a
+      closed fridge. You can make out an oven. As if things weren't amazing enough
+      already, you can even see a table. On the table you can make out a cookbook.
+      Suddenly, you bump your head on the ceiling, but it's not such a bad bump that
+      it's going to prevent you from looking at objects and even things. You rest
+      your hand against a wall, but you miss the wall and fall onto a counter. The
+      counter is vast. On the counter you make out a red hot pepper, a green hot pepper,
+      a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw
+      purple potato and a knife. You smell an interesting smell, and follow it to
+      a stove. You wonder idly who left that here. The stove is conventional. But
+      the thing is empty, unfortunately.
+    inventory: 'You are carrying: a red onion and a white onion.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe needs white tuna and a block of cheese, which are likely in
+      the fridge, so I should open the fridge first.
+    action: open fridge
+- step_id: 3
+  env_state:
+    feedback: You open the fridge, revealing a block of cheese, a raw white tuna and
+      a yellow onion.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a block of cheese, a raw white tuna and a
+      yellow onion. Huh, weird. You can make out an oven. As if things weren't amazing
+      enough already, you can even see a table. On the table you can make out a cookbook.
+      Suddenly, you bump your head on the ceiling, but it's not such a bad bump that
+      it's going to prevent you from looking at objects and even things. You rest
+      your hand against a wall, but you miss the wall and fall onto a counter. The
+      counter is vast. On the counter you make out a red hot pepper, a green hot pepper,
+      a yellow apple, a tomato, a raw yellow potato, an orange bell pepper, a raw
+      purple potato and a knife. You smell an interesting smell, and follow it to
+      a stove. You wonder idly who left that here. The stove is conventional. But
+      the thing is empty, unfortunately.
+    inventory: 'You are carrying: a red onion and a white onion.'
+    items: 2
+    score: 0
+    reward: 0.0
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the white tuna for the recipe, and I have room, so I should take
+      the raw white tuna from the fridge.
+    action: take raw white tuna from fridge
+- step_id: 4
+  env_state:
+    feedback: You take the white tuna from the fridge. Your score has just gone up
+      by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a block of cheese and a yellow onion. Huh,
+      weird. You can make out an oven. As if things weren't amazing enough already,
+      you can even see a table. On the table you can make out a cookbook. Suddenly,
+      you bump your head on the ceiling, but it's not such a bad bump that it's going
+      to prevent you from looking at objects and even things. You rest your hand against
+      a wall, but you miss the wall and fall onto a counter. The counter is vast.
+      On the counter you make out a red hot pepper, a green hot pepper, a yellow apple,
+      a tomato, a raw yellow potato, an orange bell pepper, a raw purple potato and
+      a knife. You smell an interesting smell, and follow it to a stove. You wonder
+      idly who left that here. The stove is conventional. But the thing is empty,
+      unfortunately.
+    inventory: 'You are carrying: a raw white tuna, a red onion and a white onion.'
+    items: 3
+    score: 1
+    reward: 0.0625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I also need the block of cheese for the recipe, so I should take it from
+      the fridge while I still have space.
+    action: take block of cheese from fridge
+- step_id: 5
+  env_state:
+    feedback: You take the block of cheese from the fridge. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a red hot pepper, a green hot pepper, a yellow apple, a tomato,
+      a raw yellow potato, an orange bell pepper, a raw purple potato and a knife.
+      You smell an interesting smell, and follow it to a stove. You wonder idly who
+      left that here. The stove is conventional. But the thing is empty, unfortunately.
+    inventory: 'You are carrying: a block of cheese, a raw white tuna, a red onion
+      and a white onion.'
+    items: 4
+    score: 2
+    reward: 0.125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe also needs the red hot pepper, and I have one inventory slot
+      left, so I should take it now.
+    action: take red hot pepper from counter
+- step_id: 6
+  env_state:
+    feedback: You take the red hot pepper from the counter. Your score has just gone
+      up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a green hot pepper, a yellow apple, a tomato, a raw yellow potato,
+      an orange bell pepper, a raw purple potato and a knife. You smell an interesting
+      smell, and follow it to a stove. You wonder idly who left that here. The stove
+      is conventional. But the thing is empty, unfortunately.
+    inventory: 'You are carrying: a red hot pepper, a block of cheese, a raw white
+      tuna, a red onion and a white onion.'
+    items: 5
+    score: 3
+    reward: 0.1875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: My inventory is full, and the extra white onion is not in the recipe,
+      so I should drop it to free space for the green hot pepper.
+    action: drop white onion
+- step_id: 7
+  env_state:
+    feedback: You drop the white onion on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a green hot pepper, a yellow apple, a tomato, a raw yellow potato,
+      an orange bell pepper, a raw purple potato and a knife. You smell an interesting
+      smell, and follow it to a stove. You wonder idly who left that here. The stove
+      is conventional. But the thing is empty, unfortunately. There is a white onion
+      on the floor.
+    inventory: 'You are carrying: a red hot pepper, a block of cheese, a raw white
+      tuna and a red onion.'
+    items: 4
+    score: 3
+    reward: 0.1875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I have space, so I should take the green hot pepper, the last required
+      ingredient not yet in inventory.
+    action: take green hot pepper from counter
+- step_id: 8
+  env_state:
+    feedback: You take the green hot pepper from the counter. Your score has just
+      gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper,
+      a raw purple potato and a knife. You smell an interesting smell, and follow
+      it to a stove. You wonder idly who left that here. The stove is conventional.
+      But the thing is empty, unfortunately. There is a white onion on the floor.
+    inventory: 'You are carrying: a green hot pepper, a red hot pepper, a block of
+      cheese, a raw white tuna and a red onion.'
+    items: 5
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need the knife to do all the chopping, slicing, and dicing, so I should
+      free a slot by dropping the extra non-recipe white onion already on the floor
+      is enough; now I should drop nothing else needed least urgently? Actually all
+      carried items are recipe items, so I should first use the inventory items that
+      can be processed without taking the knife? No, I need the knife. I should drop
+      the green hot pepper temporarily since it will be used later and can be picked
+      up again after taking the knife.
+    action: drop green hot pepper
+- step_id: 9
+  env_state:
+    feedback: You drop the green hot pepper on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper,
+      a raw purple potato and a knife. You smell an interesting smell, and follow
+      it to a stove. You wonder idly who left that here. The stove is conventional.
+      But the thing is empty, unfortunately. There is a green hot pepper and a white
+      onion on the floor.
+    inventory: 'You are carrying: a red hot pepper, a block of cheese, a raw white
+      tuna and a red onion.'
+    items: 4
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With one free slot, I should take the knife so I can start preparing
+      the ingredients according to the recipe.
+    action: take knife from counter
+- step_id: 10
+  env_state:
+    feedback: You take the knife from the counter.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a red hot pepper, a block of cheese, a
+      raw white tuna and a red onion.'
+    items: 5
+    score: 4
+    reward: 0.25
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I can begin the recipe; the first prep step is to chop the white
+      tuna with the knife.
+    action: chop white tuna with knife
+- step_id: 11
+  env_state:
+    feedback: You chop the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a red hot pepper, a block of cheese, a
+      chopped raw white tuna and a red onion.'
+    items: 5
+    score: 5
+    reward: 0.3125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next recipe step for the tuna is to fry it, and the stove is the
+      appropriate tool for frying.
+    action: cook chopped raw white tuna with stove
+- step_id: 12
+  env_state:
+    feedback: You fried the white tuna. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a red hot pepper, a block of cheese, a
+      chopped fried white tuna and a red onion.'
+    items: 5
+    score: 6
+    reward: 0.375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next, I need to dice the red hot pepper with the knife.
+    action: dice red hot pepper with knife
+- step_id: 13
+  env_state:
+    feedback: You dice the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a diced red hot pepper, a block of cheese,
+      a chopped fried white tuna and a red onion.'
+    items: 5
+    score: 7
+    reward: 0.4375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The recipe says to fry the diced red hot pepper next, using the stove.
+    action: cook diced red hot pepper with stove
+- step_id: 14
+  env_state:
+    feedback: You fried the red hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a block of
+      cheese, a chopped fried white tuna and a red onion.'
+    items: 5
+    score: 8
+    reward: 0.5
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Next in the recipe, I must slice the block of cheese with the knife.
+    action: slice block of cheese with knife
+- step_id: 15
+  env_state:
+    feedback: You slice the block of cheese. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a sliced
+      block of cheese, a chopped fried white tuna and a red onion.'
+    items: 5
+    score: 9
+    reward: 0.5625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The sliced cheese now needs to be fried on the stove according to the
+      recipe.
+    action: cook sliced block of cheese with stove
+- step_id: 16
+  env_state:
+    feedback: You fried the block of cheese. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a sliced
+      fried block of cheese, a chopped fried white tuna and a red onion.'
+    items: 5
+    score: 10
+    reward: 0.625
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The next step is to slice the red onion with the knife.
+    action: slice red onion with knife
+- step_id: 17
+  env_state:
+    feedback: You slice the red onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a sliced
+      fried block of cheese, a chopped fried white tuna and a sliced red onion.'
+    items: 5
+    score: 11
+    reward: 0.6875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: After slicing the red onion, the recipe says to roast it, which should
+      be done with the oven.
+    action: cook sliced red onion with oven
+- step_id: 18
+  env_state:
+    feedback: You roasted the red onion. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a green hot pepper and a white onion
+      on the floor.
+    inventory: 'You are carrying: a knife, a diced fried red hot pepper, a sliced
+      fried block of cheese, a chopped fried white tuna and a sliced roasted red onion.'
+    items: 5
+    score: 12
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I still need the green hot pepper, so I should free space by dropping
+      the knife now that all cutting tasks for carried ingredients are done.
+    action: drop knife
+- step_id: 19
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a knife, a green hot pepper and a white
+      onion on the floor.
+    inventory: 'You are carrying: a diced fried red hot pepper, a sliced fried block
+      of cheese, a chopped fried white tuna and a sliced roasted red onion.'
+    items: 4
+    score: 12
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With space available, I should pick up the green hot pepper so I can
+      complete its preparation steps.
+    action: take green hot pepper from floor
+- step_id: 20
+  env_state:
+    feedback: You pick up the green hot pepper from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a knife and a white onion on the floor.
+    inventory: 'You are carrying: a green hot pepper, a diced fried red hot pepper,
+      a sliced fried block of cheese, a chopped fried white tuna and a sliced roasted
+      red onion.'
+    items: 5
+    score: 12
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: To chop the green hot pepper as required, I need the knife again, so
+      I should free one slot by dropping a fully prepared ingredient temporarily.
+    action: drop diced fried red hot pepper
+- step_id: 21
+  env_state:
+    feedback: You drop the red hot pepper on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a diced fried red hot pepper, a knife
+      and a white onion on the floor.
+    inventory: 'You are carrying: a green hot pepper, a sliced fried block of cheese,
+      a chopped fried white tuna and a sliced roasted red onion.'
+    items: 4
+    score: 12
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: Now I have space to pick up the knife so I can chop the green hot pepper.
+    action: take knife from floor
+- step_id: 22
+  env_state:
+    feedback: You pick up the knife from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a diced fried red hot pepper and a white
+      onion on the floor.
+    inventory: 'You are carrying: a knife, a green hot pepper, a sliced fried block
+      of cheese, a chopped fried white tuna and a sliced roasted red onion.'
+    items: 5
+    score: 12
+    reward: 0.75
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: With the knife in hand and the green hot pepper in inventory, I can now
+      chop it as the recipe requires.
+    action: chop green hot pepper with knife
+- step_id: 23
+  env_state:
+    feedback: You chop the green hot pepper. Your score has just gone up by one point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a diced fried red hot pepper and a white
+      onion on the floor.
+    inventory: 'You are carrying: a knife, a chopped green hot pepper, a sliced fried
+      block of cheese, a chopped fried white tuna and a sliced roasted red onion.'
+    items: 5
+    score: 13
+    reward: 0.8125
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The chopped green hot pepper must now be roasted, which I can do with
+      the oven.
+    action: cook chopped green hot pepper with oven
+- step_id: 24
+  env_state:
+    feedback: You roasted the green hot pepper. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a diced fried red hot pepper and a white
+      onion on the floor.
+    inventory: 'You are carrying: a knife, a chopped roasted green hot pepper, a sliced
+      fried block of cheese, a chopped fried white tuna and a sliced roasted red onion.'
+    items: 5
+    score: 14
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: All ingredients are prepared, but I dropped the diced fried red hot pepper,
+      so I should free space by dropping the knife and then retrieve the pepper.
+    action: drop knife
+- step_id: 25
+  env_state:
+    feedback: You drop the knife on the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a knife, a diced fried red hot pepper
+      and a white onion on the floor.
+    inventory: 'You are carrying: a chopped roasted green hot pepper, a sliced fried
+      block of cheese, a chopped fried white tuna and a sliced roasted red onion.'
+    items: 4
+    score: 14
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I need all prepared recipe ingredients in inventory before making the
+      meal, so I should pick up the diced fried red hot pepper.
+    action: take diced fried red hot pepper from floor
+- step_id: 26
+  env_state:
+    feedback: You pick up the red hot pepper from the ground.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a knife and a white onion on the floor.
+    inventory: 'You are carrying: a diced fried red hot pepper, a chopped roasted
+      green hot pepper, a sliced fried block of cheese, a chopped fried white tuna
+      and a sliced roasted red onion.'
+    items: 5
+    score: 14
+    reward: 0.875
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I now have all five correctly prepared ingredients in inventory, so I
+      should combine them into the meal.
+    action: prepare meal
+- step_id: 27
+  env_state:
+    feedback: Adding the meal to your inventory. Your score has just gone up by one
+      point.
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a knife and a white onion on the floor.
+    inventory: 'You are carrying: a meal.'
+    items: 1
+    score: 15
+    reward: 0.9375
+    is_done: false
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: The meal is prepared, and the goal says to enjoy it, so I should eat
+      the meal.
+    action: eat meal
+- step_id: 28
+  env_state:
+    feedback: You eat the meal. Not bad. Your score has just gone up by one point.
+      *** The End *** You scored 16 out of a possible 16, in 28 turns. Would you like
+      to RESTART, RESTORE a saved game, QUIT or UNDO the last command? >
+    location: Kitchen
+    description: You arrive in a kitchen. A typical kind of place. You make out an
+      opened fridge. The fridge contains a yellow onion. Huh, weird. You can make
+      out an oven. As if things weren't amazing enough already, you can even see a
+      table. On the table you can make out a cookbook. Suddenly, you bump your head
+      on the ceiling, but it's not such a bad bump that it's going to prevent you
+      from looking at objects and even things. You rest your hand against a wall,
+      but you miss the wall and fall onto a counter. The counter is vast. On the counter
+      you make out a yellow apple, a tomato, a raw yellow potato, an orange bell pepper
+      and a raw purple potato. You smell an interesting smell, and follow it to a
+      stove. You wonder idly who left that here. The stove is conventional. But the
+      thing is empty, unfortunately. There is a knife and a white onion on the floor.
+    inventory: You are carrying nothing.
+    items: 0
+    score: 16
+    reward: 1.0
+    is_done: true
+  agent_state:
+    summary: ''
+    plan: ''
+    memory: ''
+    thought: I completed the task with a perfect score, so I should quit the game.
+    action: quit

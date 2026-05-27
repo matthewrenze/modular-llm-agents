@@ -1,0 +1,154 @@
+--- user ---
+Task: Hey, thanks for coming over to the TextWorld today, there is something I need you to do for me. First stop, attempt to go east. With that over with, move south. With that done, travel south. Once you finish that, try to venture south. After that, go west. Then, attempt to go north. Once you accomplish that, head north. And then, make an effort to head north. If you can get through with that, make an attempt to take a trip west. Then, go to the north. And then, venture north. After that, go to the north. Then, move west. With that over with, try to take a trip north. Following that, go west. Once you manage that, head north. And then, make an attempt to take a trip north. Then, venture west. With that done, attempt to venture north. That done, make an effort to travel north. Next, make an effort to venture west. Then, take a trip south. And then, attempt to venture west. Then, take a trip south. Then, head east. Then, attempt to go to the south. With that accomplished, try to go to the east. That done, make an attempt to go north. Following that, try to go east. After that, attempt to venture north. With that done, venture west. And then, venture west. Then, go south. And then, venture south. After that, head east. And then, take a trip east. Then, attempt to head east. And then, go north. Then, make an attempt to take a trip north. Then, venture east. And then, try to venture east. Okay, and then, take a trip north. With that done, try to travel north. With that done, attempt to travel west. And then, make an attempt to move south. And then, move east. Then, try to go to the east. After that, make an attempt to go north. And then, go to the north. Then, make an effort to move north. After that, venture north. That done, make an effort to take a trip north. After that, make an attempt to go west. And then, travel north. If you can finish that, take a trip east. And then, try to go north. With that accomplished, make an effort to go east. With that done, try to move north. And then, go to the west. After that, move west. Then, make an attempt to take a trip north. And then, go north. After that, make an effort to go to the west. After that, venture south. And then, make an attempt to go to the east. Next, go south. That done, make an attempt to head west. With that done, head west. Then, make an attempt to move south. Then, make an effort to move east. Once you accomplish that, go south. After that, go east. And then, try to go north. After that, venture east. Then, head east. If you can get around to doing that, take a trip south. Then, attempt to take a trip east. After that, head north. Okay, and then, head west. And then, venture north. Then, attempt to venture east. And then, go to the north. Then, travel west. Following that, make an attempt to head north. And then, make an attempt to travel west. And then, make an attempt to take a trip west. With that accomplished, attempt to go to the north. Then, try to go to the north. After that, make an attempt to take a trip east. And then, go south. Okay, and then, go to the east. After that, travel south. Then, head west. And then, try to travel south. Following that, head east. Next, take a trip north. Then, venture north. And then, make an attempt to head west. Once you do that, move north. With that over with, pick up the coin from the floor of the stuffed basement. Alright, thanks!
+
+History:
+  Step 1: start → location = sauna
+  Step 2: go east → location = spare room
+  Step 3: go south → location = basement
+  Step 4: go south → location = exciting recreation zone
+  Step 5: go south → location = restroom
+  Step 6: go west → location = cramped washroom
+  Step 7: go north → location = washroom
+
+Step: 8 of 100
+Environment:
+  Feedback: You've entered a bathroom. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an unguarded exit to the south. There is an unguarded exit to the west.
+  Location: Bathroom
+  Description: You've entered a bathroom. You don't like doors? Why not try going east, that entranceway is unguarded. You don't like doors? Why not try going north, that entranceway is unblocked. There is an unguarded exit to the south. There is an unguarded exit to the west.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Agent:
+  Thought: We are at step 8 in the bathroom after successfully completing the prior north move from the washroom; the scripted route’s next required action is another north, and the bathroom description explicitly says there is an unblocked exit to the north, so the best next step is to continue following the route by going north.
+  Action: go north
+
+Step: 9 of 100
+Environment:
+  Feedback: You are in a cookery. A normal one. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an exit to the east. Don't worry, it is unblocked. You need an unguarded exit? You should try going north. You need an unblocked exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Location: Cookery
+  Description: You are in a cookery. A normal one. You decide to just list off a complete list of everything you see in the room, because hey, why not? There is an exit to the east. Don't worry, it is unblocked. You need an unguarded exit? You should try going north. You need an unblocked exit? You should try going south. You don't like doors? Why not try going west, that entranceway is unguarded.
+  Inventory: You are carrying nothing.
+  Capacity: 0 of 10 items
+  Score: 0 of 1
+  Done: False
+Memories:
+  sauna: rooms = {north = ?, east = spare room, west = ?}
+  spare room: rooms = {east = ?, north = ?, south = basement, west = sauna}
+  basement: rooms = {north = exciting recreation zone, east = ?, south = ?, west = spare room}
+  exciting recreation zone: rooms = {north = restroom, east = ?, south = basement, west = ?}
+  restroom: rooms = {north = cramped washroom, east = ?, south = exciting recreation zone, west = ?}
+  cramped washroom: rooms = {north = washroom, east = ?, south = restroom, west = ?}
+  washroom: rooms = {north = bathroom, east = ?, south = cramped washroom, west = ?}
+  bathroom: rooms = {north = cookery, east = ?, south = washroom, west = ?}
+  cookery: rooms = {north = ?, east = ?, south = bathroom, west = ?}
+
+Plan:
+  - [ ] Follow the route to the stuffed basement
+    - [x] Go east
+    - [x] Go south
+    - [x] Go south
+    - [x] Go south
+    - [x] Go west
+    - [x] Go north
+    - [x] Go north
+    - [x] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go west
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go south
+    - [ ] Go west
+    - [ ] Go south
+    - [ ] Go east
+    - [ ] Go north
+    - [ ] Go north
+    - [ ] Go west
+    - [ ] Go north
+  - [ ] Take the coin in the stuffed basement
+    - [ ] Take the coin from the floor
+
+
+
+--- assistant ---
+go west
+
